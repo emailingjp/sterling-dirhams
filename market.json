@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T13:39:18Z",
- "headline": "Sterling is about 1.3082 dollars on Monday morning, a little below Friday's close near 1.3096, after the dollar firmed as Asian markets opened. The dollar is near a 20-month high on bets of a December Fed rise and money flowing into US AI shares, while expectations of a Bank of England rise in December are limiting the pound's falls.",
+ "updated": "2026-11-30T15:39:29Z",
+ "headline": "Sterling is about 1.3028 dollars on Monday evening, down from Friday's close near 1.3096, after the dollar firmed through the day on month-end demand and a strong Chicago factory survey. The dollar is near a 20-month high on bets of a December Fed rise and money flowing into US AI shares, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
    "title": "The Fed",
@@ -29,6 +29,24 @@
  ],
  "watch": "There are no major US or UK figures today. The week's US labour market figures begin with the ISM manufacturing survey and JOLTS job openings at 19:00 Dubai on Tuesday 1 December (forecasts 55.2 and 7.49 million), and end with the jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 92,000 after 165,000; weaker figures than forecast would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "US Chicago PMI (Nov) 57.4 vs. Exp. 55 (Prev. 55.3)",
+   "site": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/us-chicago-pmi-nov-574-vs-exp-55-prev-553",
+   "date": "30 Nov"
+  },
+  {
+   "title": "Chicago PMI and Treasury auctions kick off jobs week on Wall Street",
+   "site": "TipRanks",
+   "url": "https://www.tipranks.com/news/chicago-pmi-and-treasury-auctions-kick-off-jobs-week-on-wall-street",
+   "date": "30 Nov"
+  },
+  {
+   "title": "USD and equities bid at month-end",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/usd-and-equities-bid-at-month-end-202611301228",
+   "date": "30 Nov"
+  },
   {
    "title": "Germany November preliminary CPI +2.6% vs +2.7% y/y expected",
    "site": "investingLive",
@@ -82,24 +100,6 @@
    "site": "Business Recorder",
    "url": "https://www.brecorder.com/news/40451235/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites",
    "date": "29 Nov"
-  },
-  {
-   "title": "Economic calendar, week of 30 November",
-   "site": "Forex Factory",
-   "url": "https://www.forexfactory.com/calendar",
-   "date": "30 Nov"
-  },
-  {
-   "title": "Treasury yields rise as investors look ahead to payroll data",
-   "site": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/27/treasury-yields-bonds-fed.html",
-   "date": "27 Nov"
-  },
-  {
-   "title": "EUR/USD slips to 1.0951 as US 10 year yield rebounds to 4.92%",
-   "site": "FinScans",
-   "url": "https://finscans.com/news/2026/11/27/eurusd-slips-to-10951-as-us-10-year-yield-rebounds-to-492",
-   "date": "27 Nov"
   }
  ],
  "calendar": [
@@ -192,8 +192,15 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-11-30T13:39:18Z",
+ "calendarUpdated": "2026-11-30T15:39:29Z",
  "feed": [
+  {
+   "title": "The dollar firmed briefly after a strong Chicago factory survey",
+   "text": "The Chicago purchasing managers' index came out at 18:45 Dubai at 57.4, against 55 expected and 55.3 in October, a sign of a stronger US economy that supports a December Fed rise and so the dollar. GBP/USD slipped from about 1.3033 to a low of 1.3013 by 19:01 Dubai while EUR/USD fell by a similar share, so this was a firmer dollar rather than UK news, which briefly meant fewer dirhams per pound. The move then reversed, with GBP/USD back near 1.3033 by 19:19 and about 1.3028 at 19:35; no source names a cause for the recovery, though Newsquawk notes that reactions to this survey alone have tended to fade unless the national figures agree.",
+   "when": "2026-11-30T14:45:00Z",
+   "t": "2026-11-30T15:39:29Z",
+   "rate": 1.30214
+  },
   {
    "title": "The dollar has firmed further as US traders arrive",
    "text": "GBP/USD fell from about 1.3058 at 16:50 Dubai to 1.3038 by 17:35, while EUR/USD fell from about 1.0901 to 1.0891, so this was mainly a firmer dollar, with the pound slightly weaker than the euro, which means slightly fewer dirhams per pound. Germany's November inflation came out at 17:00 Dubai at 2.6% against 2.7% expected, which weighed a little on European currencies, and investingLive described the dollar as the strongest major currency, with the two year US yield up 0.01 percentage points at 4.714% and a quarter point Fed rise on 9 December almost fully priced. No report read names a UK cause for the pound's share of the fall.",
@@ -334,12 +341,6 @@
    "text": "The fall in Asian shares deepened through Wednesday morning, with Taiwan's main index down 7.4%, South Korea's KOSPI down 6% and Japan's Nikkei down 3.3%, Investing.com reported, as worries about planned US tariffs on 16 trading partners and about AI spending hit chip makers; investors bought US government bonds, and markets still see a Fed rise on 9 December as almost certain. Sharp share falls and a firm Fed outlook both tend to draw money into the dollar, and it crept up against the pound and the euro by similar shares, so this was the dollar firming rather than UK news: GBP/USD eased from about 1.3088 at 07:40 Dubai to about 1.3079 at 09:40 and a low of about 1.3073 at 10:15, and was near 1.3076 at 10:30, while EUR/USD slipped from about 1.0943 to about 1.0933, which means slightly fewer dirhams per pound. No report read names a single new cause for this morning's drift, and traders are waiting for US inflation and growth figures at 17:30 Dubai.",
    "t": "2026-11-25T06:40:23Z",
    "rate": 1.30732
-  },
-  {
-   "title": "Sterling has slipped as Asian shares fall on US tariff worries",
-   "text": "Asian shares fell sharply on Wednesday morning, with the MSCI Asia-Pacific index outside Japan down 2.3% and South Korea and Taiwan down more than 5% at worst, after Reuters reported that the US Trade Representative is preparing findings of a probe into excess capacity among 16 trading partners, and after the Nasdaq fell 1.5% overnight. Sharp falls in shares tend to send investors towards the dollar, and it edged up against both the pound and the euro: GBP/USD slipped from about 1.3111 at the last update to about 1.3107 at 04:00 Dubai, then to about 1.3094 by 07:00 and was near 1.3092 at 07:38, while EUR/USD fell by a similar share, so dirhams per pound are slightly lower. Brent oil opened 0.5% lower at $90.97 a barrel (about £69.50) after settling more than 2% higher on Tuesday on reports of fresh attacks on ships around the Strait of Hormuz.",
-   "t": "2026-11-25T03:40:57Z",
-   "rate": 1.30897
   }
  ]
 }
