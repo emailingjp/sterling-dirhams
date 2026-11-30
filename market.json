@@ -1,34 +1,58 @@
 {
- "updated": "2026-11-27T16:40:04Z",
- "headline": "Sterling is about 1.3119 dollars on Friday morning, a little above Thursday evening's 1.3104 after the dollar softened in thin trade overnight. The pound is still pulled between a December Fed rise that markets see as all but certain, which supports the dollar, and Bank of England policymakers who say they may also need to raise rates in December if energy prices stay high.",
+ "updated": "2026-11-30T03:39:57Z",
+ "headline": "Sterling is about 1.3082 dollars on Monday morning, a little below Friday's close near 1.3096, after the dollar firmed as Asian markets opened. The dollar is near a 20-month high on bets of a December Fed rise and money flowing into US AI shares, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
    "title": "The Fed",
-   "text": "Traders see a quarter point Fed rise on 9 December as a near certainty, according to CME FedWatch figures cited by Reuters on 27 November, and they expect a further rise by around April after October's core PCE inflation came in at 3.3% on the year and third quarter growth was revised up. Expected Fed rises support the dollar, which means fewer dirhams per pound."
+   "text": "Traders see a quarter point Fed rise on 9 December as a near certainty, up from 89% odds a week earlier, according to CME FedWatch figures cited by Reuters on 30 November. Expected Fed rises support the dollar, which means fewer dirhams per pound."
   },
   {
    "title": "The Bank of England",
-   "text": "Governor Bailey and colleagues told MPs on 25 November that they cannot ignore the inflation threat from persistently high energy prices, and markets were pricing almost an 80% chance of a Bank of England rise on 17 December, according to Bloomberg figures cited by FXStreet on 26 November. Expected Bank of England rises support the pound and have limited its falls this week."
+   "text": "Governor Bailey and colleagues told MPs on 25 November that they cannot ignore the inflation threat from persistently high energy prices, and markets were pricing almost an 80% chance of a Bank of England rise on 17 December, according to Bloomberg figures cited by FXStreet on 26 November. Expected Bank of England rises support the pound."
   },
   {
-   "title": "The dollar's range",
-   "text": "The dollar index was steady at about 103.8 early on 27 November, according to Reuters, after reaching 104.53 on Monday, its highest since March of last year, and giving the gain back a day later. FXStreet noted on 26 November that GBP/USD has lost more than 3.5% since its peak near 1.3500 in early November, so the pound remains well below where it started the month."
+   "title": "The strong dollar",
+   "text": "The dollar index was 104.08 early on 30 November, near a 20-month high and up more than 2% this month, according to Reuters, helped by a rally in AI-linked shares that is drawing foreign money into US assets. Commonwealth Bank of Australia expects this week's US jobs figures to show a strong economy, which would keep that support in place."
   },
   {
    "title": "Oil and the Gulf",
-   "text": "US crude rose above $85 a barrel (about £65) early on 27 November, its highest in over a week, according to FXStreet, after Saudi Arabia reported a strike on its Jazan refinery, following the Houthi attack claimed on 25 November. Dearer oil and Gulf tension tend to lift the dollar, though high energy prices are also what keeps the Bank of England leaning towards a further rise."
+   "text": "Brent crude was $94.94 a barrel (about £72.60) early on 30 November, heading for a fall of about 20% in November because Gulf producers kept exporting despite attacks on tankers in the Strait of Hormuz and Houthi strikes on Saudi energy sites over the weekend, according to Reuters. Dearer oil and Gulf tension tend to lift the dollar, so the fall in oil has taken some of that support away, though fresh attacks could bring it back."
   }
  ],
  "lower": [
-  "Fresh attacks on Gulf oil sites or shipping, or renewed falls in shares on tariff or AI worries, which tend to send investors towards the dollar and mean fewer dirhams per pound.",
-  "Any sign that Bank of England policymakers are less sure about a December rise, for example if energy prices fall back, which would take some support away from the pound."
+  "Strong US jobs figures this week, which would cement a December Fed rise and could add to bets on further rises next year, lifting the dollar and meaning fewer dirhams per pound.",
+  "A further rally in AI-linked US shares or fresh attacks on Gulf oil sites and shipping, both of which tend to draw money into the dollar."
  ],
  "higher": [
-  "A continued risk-on mood or further falls in US Treasury yields, which would weaken the dollar and mean more dirhams per pound.",
+  "Weak US jobs figures or a fall in US Treasury yields, which would make further Fed rises after December less likely, weaken the dollar and mean more dirhams per pound.",
   "Firm UK news or Bank of England comments that keep a December rise in play, which would lift the pound."
  ],
- "watch": "US markets reopen today for a shortened Black Friday session, so trading is likely to stay thin, and there are no major US or UK figures due. The next big events are the Fed's decision on 9 December, where markets already expect a quarter point rise, and the Bank of England's decision on 17 December; a firmer Bank of England or any sign the Fed might hold back would tend to help someone selling pounds for dirhams.",
+ "watch": "There are no major US or UK figures today. The week's US labour market figures begin with the ISM manufacturing survey and JOLTS job openings at 19:00 Dubai on Tuesday 1 December (forecasts 55.2 and 7.49 million), and end with the jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 92,000 after 165,000; weaker figures than forecast would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets (Reuters)",
+   "site": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40451260/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
+   "date": "30 Nov"
+  },
+  {
+   "title": "Oil heads for first monthly loss in five on Middle East exports (Reuters)",
+   "site": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+   "date": "30 Nov"
+  },
+  {
+   "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites (Reuters)",
+   "site": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40451235/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites",
+   "date": "29 Nov"
+  },
+  {
+   "title": "Economic calendar, week of 30 November",
+   "site": "Forex Factory",
+   "url": "https://www.forexfactory.com/calendar",
+   "date": "30 Nov"
+  },
   {
    "title": "Treasury yields rise as investors look ahead to payroll data",
    "site": "CNBC",
@@ -76,135 +100,106 @@
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/british-pound-remains-on-the-back-foot-vs-usd-as-boe-rate-hike-bets-limit-downside-202611270122",
    "date": "27 Nov"
-  },
-  {
-   "title": "GBPUSD 15 minute prices",
-   "site": "Kraken public market data",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=15",
-   "date": "27 Nov"
-  },
-  {
-   "title": "Dollar lingers near 22-month peak as AI worries simmer",
-   "site": "Reuters via Investing.com",
-   "url": "https://www.investing.com/news/economy-news/dollar-lingers-near-22month-peak-as-ai-worries-simmer-5052803",
-   "date": "27 Nov"
-  },
-  {
-   "title": "Japanese Yen softens after soft Tokyo core CPI inflation data",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/japanese-yen-softens-after-soft-tokyo-core-cpi-inflation-data-202611270027",
-   "date": "27 Nov"
-  },
-  {
-   "title": "Forex Today: US Dollar finds footing as Japan CPI can rock the Yen",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/forex-today-us-dollar-finds-footing-as-japan-cpi-can-rock-the-yen-202611262124",
-   "date": "26 Nov"
   }
  ],
  "calendar": [
   {
-   "t": "2026-11-23T09:30:00Z",
-   "ccy": "GBP",
-   "impact": "Medium",
-   "name": "UK: Flash Manufacturing PMI",
-   "title": "Flash Manufacturing PMI",
-   "forecast": "53.0",
-   "previous": "52.8",
-   "good": "Higher than 53.0",
-   "why": "Stronger UK figures make a Bank of England rise more likely, which lifts the pound."
-  },
-  {
-   "t": "2026-11-23T09:30:00Z",
-   "ccy": "GBP",
-   "impact": "Medium",
-   "name": "UK: Flash Services PMI",
-   "title": "Flash Services PMI",
-   "forecast": "53.0",
-   "previous": "53.1",
-   "good": "Higher than 53.0",
-   "why": "Stronger UK figures make a Bank of England rise more likely, which lifts the pound."
-  },
-  {
-   "t": "2026-11-23T14:45:00Z",
+   "t": "2026-12-01T15:00:00Z",
    "ccy": "USD",
    "impact": "Medium",
-   "name": "US: Flash Manufacturing PMI",
-   "title": "Flash Manufacturing PMI",
-   "forecast": "54.5",
-   "previous": "56.0",
-   "good": "Lower than 54.5",
+   "name": "US factory survey (ISM)",
+   "title": "ISM Manufacturing PMI",
+   "forecast": "55.2",
+   "previous": "55.5",
+   "good": "Lower than 55.2",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
-   "t": "2026-11-23T14:45:00Z",
+   "t": "2026-12-01T15:00:00Z",
    "ccy": "USD",
    "impact": "Medium",
-   "name": "US: Flash Services PMI",
-   "title": "Flash Services PMI",
-   "forecast": "55.6",
-   "previous": "57.9",
-   "good": "Lower than 55.6",
+   "name": "US job openings (JOLTS)",
+   "title": "JOLTS Job Openings",
+   "forecast": "7.49M",
+   "previous": "7.52M",
+   "good": "Lower than 7.49M",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
-   "t": "2026-11-24T15:00:00Z",
+   "t": "2026-12-03T15:00:00Z",
    "ccy": "USD",
    "impact": "Medium",
-   "name": "US consumer confidence (Conference Board)",
-   "title": "CB Consumer Confidence",
-   "forecast": "92.4",
-   "previous": "91.7",
-   "good": "Lower than 92.4",
+   "name": "US services survey (ISM)",
+   "title": "ISM Services PMI",
+   "forecast": "54.6",
+   "previous": "54.5",
+   "good": "Lower than 54.6",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
-   "t": "2026-11-25T13:30:00Z",
+   "t": "2026-12-04T13:30:00Z",
    "ccy": "USD",
    "impact": "High",
-   "name": "US core inflation (PCE), month on month",
-   "title": "Core PCE Price Index m/m",
+   "name": "US wages, month on month",
+   "title": "Average Hourly Earnings m/m",
    "forecast": "0.3%",
-   "previous": "0.3%",
+   "previous": "0.4%",
    "good": "Lower than 0.3%",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
-   "t": "2026-11-25T13:30:00Z",
+   "t": "2026-12-04T13:30:00Z",
    "ccy": "USD",
    "impact": "High",
-   "name": "US GDP, second estimate",
-   "title": "Prelim GDP q/q",
-   "forecast": "3.5%",
-   "previous": "3.4%",
-   "good": "Lower than 3.5%",
+   "name": "US jobs report: payrolls",
+   "title": "Non-Farm Employment Change",
+   "forecast": "92K",
+   "previous": "165K",
+   "good": "Lower than 92K",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
-   "t": "2026-11-25T13:30:00Z",
+   "t": "2026-12-04T13:30:00Z",
+   "ccy": "USD",
+   "impact": "High",
+   "name": "US unemployment rate",
+   "title": "Unemployment Rate",
+   "forecast": "4.1%",
+   "previous": "4.1%",
+   "good": "Higher than 4.1%",
+   "why": "A weaker US job market makes Fed rises less likely, which weakens the dollar and lifts GBP/USD."
+  },
+  {
+   "t": "2026-12-04T15:00:00Z",
    "ccy": "USD",
    "impact": "Medium",
-   "name": "US: Prelim GDP Price Index q/q",
-   "title": "Prelim GDP Price Index q/q",
-   "forecast": "2.3%",
-   "previous": "2.3%",
-   "good": "Lower than 2.3%",
+   "name": "US consumer sentiment (University of Michigan)",
+   "title": "Prelim UoM Consumer Sentiment",
+   "forecast": "53.1",
+   "previous": "51.0",
+   "good": "Lower than 53.1",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
-   "t": "2026-11-25T14:15:00Z",
-   "ccy": "GBP",
+   "t": "2026-12-04T15:00:00Z",
+   "ccy": "USD",
    "impact": "Medium",
-   "name": "UK: Monetary Policy Report Hearings",
-   "title": "Monetary Policy Report Hearings",
+   "name": "US inflation expectations (University of Michigan)",
+   "title": "Prelim UoM Inflation Expectations",
    "forecast": "",
-   "previous": "",
-   "good": "A rise, or more votes for one",
-   "why": "UK rates higher than expected lift the pound."
+   "previous": "4.3%",
+   "good": "Lower than forecast",
+   "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-11-27T16:40:04Z",
+ "calendarUpdated": "2026-11-30T03:39:57Z",
  "feed": [
+  {
+   "title": "The dollar has edged up as markets reopened",
+   "text": "Sterling closed last week near 1.3096 dollars and barely moved over the weekend, then slipped to a low of 1.3073 by about 05:30 Dubai this morning before settling near 1.3082, while EUR/USD fell by a similar share from about 1.0933 to 1.0905, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. Reuters reported the dollar index at 104.08, near a 20-month high and on course for a gain of more than 2% in November, as a renewed rally in AI-linked shares drew money into US assets and traders saw a quarter point Fed rise on 9 December as a near certainty. Oil eased despite weekend Houthi attacks on Saudi Arabia, so the Gulf was not the cause.",
+   "t": "2026-11-30T03:39:57Z",
+   "rate": 1.30821
+  },
   {
    "title": "The dollar has firmed as US yields rose after Thanksgiving",
    "text": "GBP/USD drifted from about 1.3121 at 18:00 Dubai to a low of 1.3095 by 20:15, while EUR/USD fell by a similar share from about 1.0948 to 1.0931, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. CNBC reported US Treasury yields rising in the shortened post Thanksgiving session, with the 10 year up more than 0.06 percentage points to 4.914% and the 2 year up more than 0.04 to 4.681%, as investors weighed October's faster inflation and looked ahead to next week's US jobs figures. Higher US yields make dollar deposits more rewarding; the pound was near 1.3102 at 20:35 Dubai.",
@@ -346,12 +341,6 @@
    "when": "2026-11-24T13:38:00Z",
    "t": "2026-11-24T14:40:09Z",
    "rate": 1.31107
-  },
-  {
-   "title": "The dollar has slipped as the euro firms on talk of an ECB rise",
-   "text": "ECB policymaker Gediminas Simkus said on Tuesday that the central bank should act sooner rather than later and called the weak euro another inflationary factor, after German business confidence rose for a seventh month to 90.6 against 90.5 expected, FXStreet reported. The euro is the largest weight in the dollar index, so a firmer euro pulled the dollar back across the board: EUR/USD rose from about 1.0930 at 14:40 Dubai to about 1.0955, and GBP/USD climbed steadily from about 1.3064 to about 1.3087 by 16:38, which means slightly more dirhams per pound. No report read names a US cause, and the dollar remains near its strongest since April 2025 ahead of US consumer confidence at 19:00 Dubai.",
-   "t": "2026-11-24T12:39:58Z",
-   "rate": 1.30886
   }
  ]
 }
