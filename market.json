@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:39:29Z",
+ "updated": "2026-11-30T18:39:15Z",
  "headline": "Sterling is about 1.3028 dollars on Monday evening, down from Friday's close near 1.3096, after the dollar firmed through the day on month-end demand and a strong Chicago factory survey. The dollar is near a 20-month high on bets of a December Fed rise and money flowing into US AI shares, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
@@ -29,6 +29,18 @@
  ],
  "watch": "There are no major US or UK figures today. The week's US labour market figures begin with the ISM manufacturing survey and JOLTS job openings at 19:00 Dubai on Tuesday 1 December (forecasts 55.2 and 7.49 million), and end with the jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 92,000 after 165,000; weaker figures than forecast would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "Treasury yields rise on final November trading day as markets await jobs data",
+   "site": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
+   "date": "30 Nov"
+  },
+  {
+   "title": "GBP/USD and EUR/USD five minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5",
+   "date": "30 Nov"
+  },
   {
    "title": "US Chicago PMI (Nov) 57.4 vs. Exp. 55 (Prev. 55.3)",
    "site": "Newsquawk",
@@ -78,12 +90,6 @@
    "date": "30 Nov"
   },
   {
-   "title": "GBP/USD and EUR/USD five minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5",
-   "date": "30 Nov"
-  },
-  {
    "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets (Reuters)",
    "site": "Business Recorder",
    "url": "https://www.brecorder.com/news/40451260/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
@@ -94,12 +100,6 @@
    "site": "Business Recorder",
    "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
    "date": "30 Nov"
-  },
-  {
-   "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites (Reuters)",
-   "site": "Business Recorder",
-   "url": "https://www.brecorder.com/news/40451235/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites",
-   "date": "29 Nov"
   }
  ],
  "calendar": [
@@ -192,8 +192,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-11-30T15:39:29Z",
+ "calendarUpdated": "2026-11-30T18:39:15Z",
  "feed": [
+  {
+   "title": "The dollar has eased slightly in late US trade",
+   "text": "GBP/USD rose from a low of about 1.3015 at 20:40 Dubai to about 1.3036 by 22:20, while EUR/USD rose by a similar share from about 1.0862 to 1.0881, so this was a slightly softer dollar rather than UK news, which means slightly more dirhams per pound. No report found explains the move: US two-year Treasury yields were up more than 6 basis points at 4.768% on the day, according to CNBC, which would normally support the dollar, and the dollar remains near a 20-month high.",
+   "t": "2026-11-30T18:39:15Z",
+   "rate": 1.30339
+  },
   {
    "title": "The dollar firmed briefly after a strong Chicago factory survey",
    "text": "The Chicago purchasing managers' index came out at 18:45 Dubai at 57.4, against 55 expected and 55.3 in October, a sign of a stronger US economy that supports a December Fed rise and so the dollar. GBP/USD slipped from about 1.3033 to a low of 1.3013 by 19:01 Dubai while EUR/USD fell by a similar share, so this was a firmer dollar rather than UK news, which briefly meant fewer dirhams per pound. The move then reversed, with GBP/USD back near 1.3033 by 19:19 and about 1.3028 at 19:35; no source names a cause for the recovery, though Newsquawk notes that reactions to this survey alone have tended to fade unless the national figures agree.",
@@ -335,12 +341,6 @@
    "text": "The dollar has held firmer through the European morning, with the dollar index above 104 and up about 0.2% on the day, FXStreet reported, as markets wait for US core PCE inflation at 17:30 Dubai, expected to rise to 3.2% a year from 3.1%. GBP/USD moved between about 1.3066 and 1.3079 from 10:40 to 13:16 Dubai, then fell to about 1.3060 by 13:34, a larger fall than the euro's, which means slightly fewer dirhams per pound. FXStreet listed a Treasury Committee hearing on the Bank of England's November report with Governor Bailey for today, but no report read explains the drop at 13:20 Dubai, so its cause is not known.",
    "t": "2026-11-25T09:40:35Z",
    "rate": 1.30595
-  },
-  {
-   "title": "The dollar has edged higher as the Asian share sell-off deepens",
-   "text": "The fall in Asian shares deepened through Wednesday morning, with Taiwan's main index down 7.4%, South Korea's KOSPI down 6% and Japan's Nikkei down 3.3%, Investing.com reported, as worries about planned US tariffs on 16 trading partners and about AI spending hit chip makers; investors bought US government bonds, and markets still see a Fed rise on 9 December as almost certain. Sharp share falls and a firm Fed outlook both tend to draw money into the dollar, and it crept up against the pound and the euro by similar shares, so this was the dollar firming rather than UK news: GBP/USD eased from about 1.3088 at 07:40 Dubai to about 1.3079 at 09:40 and a low of about 1.3073 at 10:15, and was near 1.3076 at 10:30, while EUR/USD slipped from about 1.0943 to about 1.0933, which means slightly fewer dirhams per pound. No report read names a single new cause for this morning's drift, and traders are waiting for US inflation and growth figures at 17:30 Dubai.",
-   "t": "2026-11-25T06:40:23Z",
-   "rate": 1.30732
   }
  ]
 }
