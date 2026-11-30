@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:38:58Z",
+ "updated": "2026-11-30T10:39:48Z",
  "headline": "Sterling is about 1.3082 dollars on Monday morning, a little below Friday's close near 1.3096, after the dollar firmed as Asian markets opened. The dollar is near a 20-month high on bets of a December Fed rise and money flowing into US AI shares, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
@@ -29,6 +29,24 @@
  ],
  "watch": "There are no major US or UK figures today. The week's US labour market figures begin with the ISM manufacturing survey and JOLTS job openings at 19:00 Dubai on Tuesday 1 December (forecasts 55.2 and 7.49 million), and end with the jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 92,000 after 165,000; weaker figures than forecast would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "GBP/USD and EUR/USD minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
+   "date": "30 Nov"
+  },
+  {
+   "title": "Euro remains on its back foot as German Retail Sales fail to meet expectations",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/euro-remains-on-its-back-foot-as-german-retail-sales-fail-to-meet-expectations-202611300728",
+   "date": "30 Nov"
+  },
+  {
+   "title": "Inflation dips in key German states in November, pointing to national fall (Reuters)",
+   "site": "Investing.com",
+   "url": "https://www.investing.com/news/economy-news/inflation-dips-in-key-german-states-in-november-pointing-to-national-fall-5055197",
+   "date": "30 Nov"
+  },
   {
    "title": "GBP/USD and EUR/USD five minute prices",
    "site": "Kraken",
@@ -81,24 +99,6 @@
    "title": "US Dollar: Fed tightening bets limit downside as stocks rebound (ING)",
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/us-dollar-fed-tightening-bets-limit-downside-as-stocks-rebound-ing-202611271325",
-   "date": "27 Nov"
-  },
-  {
-   "title": "US Dollar: Strong data support higher pricing (Nordea)",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/us-dollar-strong-data-support-higher-pricing-nordea-202611270936",
-   "date": "27 Nov"
-  },
-  {
-   "title": "British Pound: quote, chart and news",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/united-kingdom/currency",
-   "date": "27 Nov"
-  },
-  {
-   "title": "Pound has chances to close the week with moderate gains",
-   "site": "FXStreet (RoboForex)",
-   "url": "https://www.fxstreet.com/analysis/pound-has-chances-to-close-the-week-with-moderate-gains-202611270742",
    "date": "27 Nov"
   }
  ],
@@ -192,8 +192,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-11-30T08:38:58Z",
+ "calendarUpdated": "2026-11-30T10:39:48Z",
  "feed": [
+  {
+   "title": "The dollar has firmed again in late morning trade",
+   "text": "GBP/USD fell from about 1.3078 at 13:46 Dubai to a low of 1.3060 at 14:02, recovered briefly to 1.3070, and was near 1.3058 by 14:36, while EUR/USD fell by a similar share from about 1.0910 to 1.0897, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a single trigger for the drop; the morning's backdrop was soft European data, with German retail sales up 0.5% in October against 1.6% expected and lower November inflation in four German states, alongside a quarter point Fed rise next week being seen as all but certain. Germany's national inflation figure follows at 17:00 Dubai.",
+   "t": "2026-11-30T10:39:48Z",
+   "rate": 1.30576
+  },
   {
    "title": "Sterling dipped as London opened, then recovered",
    "text": "GBP/USD rose from about 1.3082 at 07:40 Dubai to a high of 1.3092 around 09:00, then slipped to a low of 1.3067 at about 12:00 as London trading began, before recovering to about 1.3081 by 12:35. EUR/USD fell by a smaller share over the same hours, from about 1.0925 to 1.0910 and back to 1.0920, so the pound was slightly softer than the euro, but no report read names a cause. There are no major UK or US figures today, and the firm dollar, backed by expected Fed rises, remains the main influence.",
@@ -333,13 +339,6 @@
    "text": "Weaker US shares after the reports of new US tariffs pushed investors into government bonds, and the 10-year Treasury yield slipped to about 4.88%, its lowest since 10 November, FXStreet reported, which leaves the dollar index near 103.77 against Monday's 20-month high of 104.53. Lower US yields make the dollar less rewarding to hold, but markets still price a quarter point Fed rise on 9 December, so the dollar has eased only a little rather than fallen. GBP/USD dipped to a low of about 1.3096 at 19:42 Dubai, rose to a high of about 1.3121 at 21:57 and was near 1.3111 at 23:39, a little above about 1.3105 at the last update, so dirhams per pound are slightly higher.",
    "t": "2026-11-24T19:39:55Z",
    "rate": 1.31113
-  },
-  {
-   "title": "US consumer confidence has jumped well above forecasts",
-   "text": "The Conference Board's consumer confidence index rose to 103.3 in November, its highest since January 2025, against about 92.4 expected and 91.9 in October, with the Conference Board pointing to less uncertainty after the midterm elections and lower petrol prices. A stronger US consumer supports the case for further Fed rises and so tends to firm the dollar, but the reaction was small: GBP/USD slipped from about 1.3110 at 19:00 Dubai to a low of about 1.3100 by 19:15, then recovered to about 1.3110 by 19:27 and was near 1.3106 at 19:38, so dirhams per pound are little changed. FXStreet reported that the dollar index stayed below 104.00, as the losses that followed the tariff reports earlier this evening outweighed the strong figure.",
-   "when": "2026-11-24T15:00:00Z",
-   "t": "2026-11-24T15:39:41Z",
-   "rate": 1.31051
   }
  ]
 }
