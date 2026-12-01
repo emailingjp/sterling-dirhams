@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:39:33Z",
+ "updated": "2026-12-01T11:39:10Z",
  "headline": "Sterling is about 1.3054 dollars early on Tuesday, a little above Monday evening's 1.3034, after a quiet night in which the dollar eased slightly from near a 20-month high. The dollar is supported by a December Fed rise that markets treat as certain, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
@@ -29,6 +29,12 @@
  ],
  "watch": "The US factory survey (ISM) and JOLTS job openings both come out at 19:00 Dubai today, Tuesday 1 December, with forecasts of 55.2 and 7.49 million; figures below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. The week ends with the US jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 92,000.",
  "sources": [
+  {
+   "title": "United States Dollar Index clings to gains near 104.40 ahead of Job Openings, PMI data",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/news/united-states-dollar-index-clings-to-gains-near-10440-ahead-of-job-openings-pmi-data-202612010357",
+   "date": "1 Dec"
+  },
   {
    "title": "UK S&P Global Manufacturing PMI Final (Nov) 53.0 vs. Exp. 52.7 (Prev. 52.8)",
    "site": "Newsquawk",
@@ -94,12 +100,6 @@
    "site": "Kraken",
    "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=15",
    "date": "1 Dec"
-  },
-  {
-   "title": "Treasury yields rise on final November trading day as markets await jobs data",
-   "site": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
-   "date": "30 Nov"
   }
  ],
  "calendar": [
@@ -192,8 +192,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-01T10:39:33Z",
+ "calendarUpdated": "2026-12-01T11:39:10Z",
  "feed": [
+  {
+   "title": "Sterling has given back some of the morning's gains",
+   "text": "GBP/USD drifted from 1.3089 at 10:35 UTC to a low of 1.3067 at 11:23 and stood near 1.3069 at 11:38, in an hour with no scheduled UK or US figure. No source names a specific cause. The dollar has stayed firm on bets that the Fed will raise rates in December and probably again in January, which CME FedWatch puts at about a 70% chance according to FXStreet, as traders wait for the US factory survey and JOLTS job openings at 15:00 UTC.",
+   "t": "2026-12-01T11:39:10Z",
+   "rate": 1.30693
+  },
   {
    "title": "Sterling has edged up after a firm UK factory survey",
    "text": "The UK factory survey (PMI) came out at 13:30 Dubai at 53.0, against 52.7 expected and 52.8 in October, its highest since May, and S&P Global said a Bank of England rise in December is now practically nailed on; expected Bank of England rises support the pound. GBP/USD edged up from about 1.3078 to 1.3082 within two minutes, then rose to a high of 1.3091 at 14:09 Dubai after euro area inflation came in below forecast at 3.7% against 3.9%, and was about 1.3087 at 14:35. Since the last update the pound has risen about 0.15% against the dollar while the euro has risen about 0.06%, so this was mainly a firmer pound with a slightly softer dollar, which means slightly more dirhams per pound.",
@@ -334,13 +340,6 @@
    "text": "The pound fell a little further after the last update, to a low of about 1.3043 at 18:42 Dubai, while Governor Bailey and other members of the Bank's rate-setting committee were still giving evidence to MPs, then climbed back to about 1.3067 by 19:08 and was near 1.3067 at 19:38. The move was again the pound's own, since EUR/USD drifted slightly lower over the same hour, from about 1.0945 to about 1.0940, so it points to UK news rather than the dollar. No report read yet says what the Bank's policymakers told MPs, so the cause of the dip and the recovery is not known; before the hearing, LSEG data cited by Reuters put about an 80% chance on a further Bank of England rise in December, and dirhams per pound are now back near where they were before the hearing began.",
    "t": "2026-11-25T15:39:58Z",
    "rate": 1.30667
-  },
-  {
-   "title": "Sterling has slipped while the Bank of England faces MPs",
-   "text": "Governor Bailey and three other members of the Bank's rate-setting committee began giving evidence to the Treasury Committee on the November Monetary Policy Report at 18:15 Dubai, but no report read yet says what they told MPs. A hint that the Bank is in less of a hurry to raise rates again would tend to weigh on the pound, and the move was the pound's own rather than the dollar's: GBP/USD fell from about 1.3068 at 18:23 Dubai to about 1.3052 by 18:38, while EUR/USD held steady near 1.0946, which means slightly fewer dirhams per pound.",
-   "when": "2026-11-25T14:15:00Z",
-   "t": "2026-11-25T14:39:49Z",
-   "rate": 1.30532
   }
  ]
 }
