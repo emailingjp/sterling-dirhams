@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:39:10Z",
+ "updated": "2026-12-01T13:39:16Z",
  "headline": "Sterling is about 1.3054 dollars early on Tuesday, a little above Monday evening's 1.3034, after a quiet night in which the dollar eased slightly from near a 20-month high. The dollar is supported by a December Fed rise that markets treat as certain, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
@@ -29,6 +29,18 @@
  ],
  "watch": "The US factory survey (ISM) and JOLTS job openings both come out at 19:00 Dubai today, Tuesday 1 December, with forecasts of 55.2 and 7.49 million; figures below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. The week ends with the US jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 92,000.",
  "sources": [
+  {
+   "title": "10-year Treasury yield moves back above 5%",
+   "site": "CNBC",
+   "url": "https://cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+   "date": "1 Dec"
+  },
+  {
+   "title": "US Dollar consolidates, mostly in yesterday's ranges",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/analysis/us-dollar-consolidates-mostly-in-yesterdays-ranges-202612011227",
+   "date": "1 Dec"
+  },
   {
    "title": "United States Dollar Index clings to gains near 104.40 ahead of Job Openings, PMI data",
    "site": "FXStreet",
@@ -87,18 +99,6 @@
    "title": "Dollar hovers near 20-month high ahead of US labour data (Reuters)",
    "site": "Investing.com",
    "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
-   "date": "1 Dec"
-  },
-  {
-   "title": "Brent crude rises 0.24% to $90.66 as Hormuz attacks offset supply (Reuters)",
-   "site": "PiQ Markets",
-   "url": "https://piqmarkets.com/story/brent-crude-rises-0-24-to-90-66-as-hormuz-attacks-offset-supply",
-   "date": "1 Dec"
-  },
-  {
-   "title": "GBP/USD and EUR/USD 15 minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=15",
    "date": "1 Dec"
   }
  ],
@@ -192,8 +192,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-01T11:39:10Z",
+ "calendarUpdated": "2026-12-01T13:39:16Z",
  "feed": [
+  {
+   "title": "The dollar has firmed as US bond yields climb",
+   "text": "GBP/USD slipped from about 1.3065 at 17:00 Dubai to 1.3048 by 17:03 and was about 1.3044 at 17:37, while EUR/USD fell by a similar share from about 1.0917 to 1.0899 over the afternoon, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a single cause for the drop at 17:00, but CNBC reported US Treasury yields rising during the day, with the 10-year back above 5% at 5.008% and the 2-year up more than 5 basis points at 4.789%, and higher US yields tend to draw money into the dollar.",
+   "t": "2026-12-01T13:39:16Z",
+   "rate": 1.30438
+  },
   {
    "title": "Sterling has given back some of the morning's gains",
    "text": "GBP/USD drifted from 1.3089 at 10:35 UTC to a low of 1.3067 at 11:23 and stood near 1.3069 at 11:38, in an hour with no scheduled UK or US figure. No source names a specific cause. The dollar has stayed firm on bets that the Fed will raise rates in December and probably again in January, which CME FedWatch puts at about a 70% chance according to FXStreet, as traders wait for the US factory survey and JOLTS job openings at 15:00 UTC.",
@@ -334,12 +340,6 @@
    "text": "Bank of England Governor Andrew Bailey told the Treasury Committee it is more likely than not that the Bank will have to raise rates again if energy prices stay high, and said the jobs market has stopped softening and flattened out. Signals of further Bank of England rises tend to support the pound, and his remarks were reported as sterling recovered its dip during the hearing.",
    "t": "2026-11-25T17:41:01Z",
    "rate": 1.3112
-  },
-  {
-   "title": "Sterling has recovered its dip during the Bank of England hearing",
-   "text": "The pound fell a little further after the last update, to a low of about 1.3043 at 18:42 Dubai, while Governor Bailey and other members of the Bank's rate-setting committee were still giving evidence to MPs, then climbed back to about 1.3067 by 19:08 and was near 1.3067 at 19:38. The move was again the pound's own, since EUR/USD drifted slightly lower over the same hour, from about 1.0945 to about 1.0940, so it points to UK news rather than the dollar. No report read yet says what the Bank's policymakers told MPs, so the cause of the dip and the recovery is not known; before the hearing, LSEG data cited by Reuters put about an 80% chance on a further Bank of England rise in December, and dirhams per pound are now back near where they were before the hearing began.",
-   "t": "2026-11-25T15:39:58Z",
-   "rate": 1.30667
   }
  ]
 }
