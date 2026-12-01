@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T18:39:15Z",
- "headline": "Sterling is about 1.3028 dollars on Monday evening, down from Friday's close near 1.3096, after the dollar firmed through the day on month-end demand and a strong Chicago factory survey. The dollar is near a 20-month high on bets of a December Fed rise and money flowing into US AI shares, while expectations of a Bank of England rise in December are limiting the pound's falls.",
+ "updated": "2026-12-01T03:39:47Z",
+ "headline": "Sterling is about 1.3054 dollars early on Tuesday, a little above Monday evening's 1.3034, after a quiet night in which the dollar eased slightly from near a 20-month high. The dollar is supported by a December Fed rise that markets treat as certain, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
    "title": "The Fed",
-   "text": "Traders see a quarter point Fed rise on 9 December as a near certainty, up from 89% odds a week earlier, according to CME FedWatch figures cited by Reuters on 30 November. Expected Fed rises support the dollar, which means fewer dirhams per pound."
+   "text": "CME FedWatch shows markets fully pricing a Fed rise of at least a quarter point on 9 December, and Pepperstone's Chris Weston said on 1 December that the debate has moved on to further rises in January and March, according to Reuters. Expected Fed rises support the dollar, which means fewer dirhams per pound."
   },
   {
    "title": "The Bank of England",
@@ -12,23 +12,41 @@
   },
   {
    "title": "The strong dollar",
-   "text": "The dollar index was 104.08 early on 30 November, near a 20-month high and up more than 2% this month, according to Reuters, helped by a rally in AI-linked shares that is drawing foreign money into US assets. Commonwealth Bank of Australia expects this week's US jobs figures to show a strong economy, which would keep that support in place."
+   "text": "The dollar index was steady at 104.45 early on 1 December after a 20-month high of 104.59 on Monday, and it rose 2.4% in November, its strongest month since July 2025, according to Reuters. US two-year Treasury yields were 4.761%, up 0.15 percentage points over November, which keeps US savings attractive and supports the dollar."
   },
   {
    "title": "Oil and the Gulf",
-   "text": "Brent crude was $94.94 a barrel (about £72.60) early on 30 November, heading for a fall of about 20% in November because Gulf producers kept exporting despite attacks on tankers in the Strait of Hormuz and Houthi strikes on Saudi energy sites over the weekend, according to Reuters. Dearer oil and Gulf tension tend to lift the dollar, so the fall in oil has taken some of that support away, though fresh attacks could bring it back."
+   "text": "Brent crude was $90.66 a barrel (about £69.45) early on 1 December, up slightly after falling in November, as Iran's Revolutionary Guards said two tankers had hit sea mines off Oman and Houthi strikes hit a Saudi gas site, according to a Reuters report summarised by PiQ Markets. Dearer oil and Gulf tension tend to lift the dollar, so renewed attacks could add to its support."
   }
  ],
  "lower": [
-  "Strong US jobs figures this week, which would cement a December Fed rise and could add to bets on further rises next year, lifting the dollar and meaning fewer dirhams per pound.",
-  "A further rally in AI-linked US shares or fresh attacks on Gulf oil sites and shipping, both of which tend to draw money into the dollar."
+  "Strong US labour figures this week, starting with JOLTS job openings today and ending with Friday's jobs report, which would add to bets on Fed rises in January and March, lifting the dollar and meaning fewer dirhams per pound.",
+  "Fresh attacks on Gulf shipping and oil sites, or a further rally in AI-linked US shares, both of which tend to draw money into the dollar."
  ],
  "higher": [
-  "Weak US jobs figures or a fall in US Treasury yields, which would make further Fed rises after December less likely, weaken the dollar and mean more dirhams per pound.",
+  "Weak US labour figures or a fall in US Treasury yields, which would make further Fed rises after December less likely, weaken the dollar and mean more dirhams per pound.",
   "Firm UK news or Bank of England comments that keep a December rise in play, which would lift the pound."
  ],
- "watch": "There are no major US or UK figures today. The week's US labour market figures begin with the ISM manufacturing survey and JOLTS job openings at 19:00 Dubai on Tuesday 1 December (forecasts 55.2 and 7.49 million), and end with the jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 92,000 after 165,000; weaker figures than forecast would tend to help someone selling pounds for dirhams.",
+ "watch": "The US factory survey (ISM) and JOLTS job openings both come out at 19:00 Dubai today, Tuesday 1 December, with forecasts of 55.2 and 7.49 million; figures below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. The week ends with the US jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 92,000.",
  "sources": [
+  {
+   "title": "Dollar hovers near 20-month high ahead of US labour data (Reuters)",
+   "site": "Investing.com",
+   "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
+   "date": "1 Dec"
+  },
+  {
+   "title": "Brent crude rises 0.24% to $90.66 as Hormuz attacks offset supply (Reuters)",
+   "site": "PiQ Markets",
+   "url": "https://piqmarkets.com/story/brent-crude-rises-0-24-to-90-66-as-hormuz-attacks-offset-supply",
+   "date": "1 Dec"
+  },
+  {
+   "title": "GBP/USD and EUR/USD 15 minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=15",
+   "date": "1 Dec"
+  },
   {
    "title": "Treasury yields rise on final November trading day as markets await jobs data",
    "site": "CNBC",
@@ -82,24 +100,6 @@
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/euro-remains-on-its-back-foot-as-german-retail-sales-fail-to-meet-expectations-202611300728",
    "date": "30 Nov"
-  },
-  {
-   "title": "Inflation dips in key German states in November, pointing to national fall (Reuters)",
-   "site": "Investing.com",
-   "url": "https://www.investing.com/news/economy-news/inflation-dips-in-key-german-states-in-november-pointing-to-national-fall-5055197",
-   "date": "30 Nov"
-  },
-  {
-   "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets (Reuters)",
-   "site": "Business Recorder",
-   "url": "https://www.brecorder.com/news/40451260/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
-   "date": "30 Nov"
-  },
-  {
-   "title": "Oil heads for first monthly loss in five on Middle East exports (Reuters)",
-   "site": "Business Recorder",
-   "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
-   "date": "30 Nov"
   }
  ],
  "calendar": [
@@ -109,9 +109,9 @@
    "impact": "Medium",
    "name": "US factory survey (ISM)",
    "title": "ISM Manufacturing PMI",
-   "forecast": "55.2",
+   "forecast": "55.0",
    "previous": "55.5",
-   "good": "Lower than 55.2",
+   "good": "Lower than 55.0",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
@@ -120,9 +120,9 @@
    "impact": "Medium",
    "name": "US job openings (JOLTS)",
    "title": "JOLTS Job Openings",
-   "forecast": "7.49M",
+   "forecast": "7.44M",
    "previous": "7.52M",
-   "good": "Lower than 7.49M",
+   "good": "Lower than 7.44M",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
@@ -153,9 +153,9 @@
    "impact": "High",
    "name": "US jobs report: payrolls",
    "title": "Non-Farm Employment Change",
-   "forecast": "92K",
+   "forecast": "94K",
    "previous": "165K",
-   "good": "Lower than 92K",
+   "good": "Lower than 94K",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
@@ -175,9 +175,9 @@
    "impact": "Medium",
    "name": "US consumer sentiment (University of Michigan)",
    "title": "Prelim UoM Consumer Sentiment",
-   "forecast": "53.1",
+   "forecast": "53.4",
    "previous": "51.0",
-   "good": "Lower than 53.1",
+   "good": "Lower than 53.4",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
@@ -192,8 +192,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-11-30T18:39:15Z",
+ "calendarUpdated": "2026-12-01T03:39:47Z",
  "feed": [
+  {
+   "title": "The dollar has eased slightly overnight",
+   "text": "GBP/USD drifted up from about 1.3034 at 22:40 Dubai on Monday to about 1.3054 by 07:40 Dubai on Tuesday, while EUR/USD rose by a slightly smaller share from about 1.0883 to 1.0895, so this was mainly a slightly softer dollar in quiet Asian trade, which means slightly more dirhams per pound. No report read names a cause: Reuters described the dollar as steady near a 20-month high on Tuesday morning, with traders waiting for this week's US labour figures, and there was no UK news overnight.",
+   "t": "2026-12-01T03:39:47Z",
+   "rate": 1.30538
+  },
   {
    "title": "The dollar has eased slightly in late US trade",
    "text": "GBP/USD rose from a low of about 1.3015 at 20:40 Dubai to about 1.3036 by 22:20, while EUR/USD rose by a similar share from about 1.0862 to 1.0881, so this was a slightly softer dollar rather than UK news, which means slightly more dirhams per pound. No report found explains the move: US two-year Treasury yields were up more than 6 basis points at 4.768% on the day, according to CNBC, which would normally support the dollar, and the dollar remains near a 20-month high.",
@@ -335,12 +341,6 @@
    "text": "The dollar gave back part of its morning gain in the hour before the US inflation and growth figures at 17:30 Dubai, falling against the euro as well as the pound, but none of the news sources checked names a cause for the move. GBP/USD rose from about 1.3055 at 16:03 Dubai to a high of about 1.3077 at 16:21, then settled near 1.3068 by 16:38, and EUR/USD rose by a similar share over the same minutes, which means slightly more dirhams per pound.",
    "t": "2026-11-25T12:39:48Z",
    "rate": 1.30673
-  },
-  {
-   "title": "Sterling has slipped further as the dollar firms ahead of US inflation figures",
-   "text": "The dollar has held firmer through the European morning, with the dollar index above 104 and up about 0.2% on the day, FXStreet reported, as markets wait for US core PCE inflation at 17:30 Dubai, expected to rise to 3.2% a year from 3.1%. GBP/USD moved between about 1.3066 and 1.3079 from 10:40 to 13:16 Dubai, then fell to about 1.3060 by 13:34, a larger fall than the euro's, which means slightly fewer dirhams per pound. FXStreet listed a Treasury Committee hearing on the Bank of England's November report with Governor Bailey for today, but no report read explains the drop at 13:20 Dubai, so its cause is not known.",
-   "t": "2026-11-25T09:40:35Z",
-   "rate": 1.30595
   }
  ]
 }
