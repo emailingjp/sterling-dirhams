@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:40:07Z",
+ "updated": "2026-12-01T10:39:33Z",
  "headline": "Sterling is about 1.3054 dollars early on Tuesday, a little above Monday evening's 1.3034, after a quiet night in which the dollar eased slightly from near a 20-month high. The dollar is supported by a December Fed rise that markets treat as certain, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
@@ -29,6 +29,36 @@
  ],
  "watch": "The US factory survey (ISM) and JOLTS job openings both come out at 19:00 Dubai today, Tuesday 1 December, with forecasts of 55.2 and 7.49 million; figures below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. The week ends with the US jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 92,000.",
  "sources": [
+  {
+   "title": "UK S&P Global Manufacturing PMI Final (Nov) 53.0 vs. Exp. 52.7 (Prev. 52.8)",
+   "site": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/uk-sp-global-manufacturing-pmi-final-nov-530-vs-exp-527-prev-528",
+   "date": "1 Dec"
+  },
+  {
+   "title": "UK factory PMI hits 53.0, highest since May, survey says (Reuters)",
+   "site": "PiQ Markets",
+   "url": "https://piqmarkets.com/story/uk-factory-pmi-hits-53-0-highest-since-may-survey-says",
+   "date": "1 Dec"
+  },
+  {
+   "title": "Sterling today: Pound edges up as dollar rally looks stretched",
+   "site": "Investing.com",
+   "url": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-rally-looks-stretched-5057826",
+   "date": "1 Dec"
+  },
+  {
+   "title": "European inflation flash (Nov) 3.7% vs. Exp. 3.9%",
+   "site": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/european-core-inflation-rate-yoy-flash-nov-yy-24-vs-exp-26-prev-26",
+   "date": "1 Dec"
+  },
+  {
+   "title": "GBP/USD minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
+   "date": "1 Dec"
+  },
   {
    "title": "Forex Today: Focus shifts to Eurozone inflation and US PMI data as December kicks off",
    "site": "FXStreet",
@@ -69,36 +99,6 @@
    "title": "Treasury yields rise on final November trading day as markets await jobs data",
    "site": "CNBC",
    "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
-   "date": "30 Nov"
-  },
-  {
-   "title": "GBP/USD and EUR/USD five minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5",
-   "date": "30 Nov"
-  },
-  {
-   "title": "US Chicago PMI (Nov) 57.4 vs. Exp. 55 (Prev. 55.3)",
-   "site": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/us-chicago-pmi-nov-574-vs-exp-55-prev-553",
-   "date": "30 Nov"
-  },
-  {
-   "title": "Chicago PMI and Treasury auctions kick off jobs week on Wall Street",
-   "site": "TipRanks",
-   "url": "https://www.tipranks.com/news/chicago-pmi-and-treasury-auctions-kick-off-jobs-week-on-wall-street",
-   "date": "30 Nov"
-  },
-  {
-   "title": "USD and equities bid at month-end",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/analysis/usd-and-equities-bid-at-month-end-202611301228",
-   "date": "30 Nov"
-  },
-  {
-   "title": "Germany November preliminary CPI +2.6% vs +2.7% y/y expected",
-   "site": "investingLive",
-   "url": "https://investinglive.com/news/germany-november-preliminary-cpi-2-6-vs-2-7-y-y-expected/",
    "date": "30 Nov"
   }
  ],
@@ -192,8 +192,15 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-01T08:40:07Z",
+ "calendarUpdated": "2026-12-01T10:39:33Z",
  "feed": [
+  {
+   "title": "Sterling has edged up after a firm UK factory survey",
+   "text": "The UK factory survey (PMI) came out at 13:30 Dubai at 53.0, against 52.7 expected and 52.8 in October, its highest since May, and S&P Global said a Bank of England rise in December is now practically nailed on; expected Bank of England rises support the pound. GBP/USD edged up from about 1.3078 to 1.3082 within two minutes, then rose to a high of 1.3091 at 14:09 Dubai after euro area inflation came in below forecast at 3.7% against 3.9%, and was about 1.3087 at 14:35. Since the last update the pound has risen about 0.15% against the dollar while the euro has risen about 0.06%, so this was mainly a firmer pound with a slightly softer dollar, which means slightly more dirhams per pound.",
+   "when": "2026-12-01T09:30:00Z",
+   "t": "2026-12-01T10:39:33Z",
+   "rate": 1.30848
+  },
   {
    "title": "The dollar has softened as London trading begins",
    "text": "GBP/USD rose from about 1.3049 at 11:21 Dubai to a high of 1.3079 at 12:02, while EUR/USD rose by a similar share from about 1.0890 to 1.0913, so this was mainly a softer dollar around the London open, which means slightly more dirhams per pound. No report read names a cause: FXStreet described the dollar index as consolidating below 104.50 after Monday's 20-month high, and said traders had raised their bets on a Bank of England rise in December to about 87%, according to LSEG data. Sterling then gave back part of the gain, to about 1.3067 by 12:36 Dubai, while the euro held near 1.0915.",
@@ -334,13 +341,6 @@
    "when": "2026-11-25T14:15:00Z",
    "t": "2026-11-25T14:39:49Z",
    "rate": 1.30532
-  },
-  {
-   "title": "US growth and inflation have come in above forecast",
-   "text": "The second estimate put US growth in the third quarter at an annual rate of 4.3%, well above the 3.5% expected and up from 3.4% in the first estimate, and core PCE inflation for October rose 0.3% on the month as forecast but 3.3% on the year against 3.2% expected. Faster growth and firmer inflation usually support the case for Fed rises, which tends to strengthen the dollar and mean fewer dirhams per pound. In the event the dollar weakened slightly at first: GBP/USD dipped to about 1.3062 at the release, rose to about 1.3076 within a minute, then settled back near 1.3067 by 17:40 Dubai, and none of the sources checked explains the first move up.",
-   "when": "2026-11-25T13:30:00Z",
-   "t": "2026-11-25T13:40:21Z",
-   "rate": 1.30659
   }
  ]
 }
