@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:39:01Z",
+ "updated": "2026-12-01T18:39:24Z",
  "headline": "Sterling is about 1.3054 dollars early on Tuesday, a little above Monday evening's 1.3034, after a quiet night in which the dollar eased slightly from near a 20-month high. The dollar is supported by a December Fed rise that markets treat as certain, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
@@ -29,6 +29,24 @@
  ],
  "watch": "The US services survey (ISM) comes out at 19:00 Dubai on Thursday 3 December, forecast 54.6; a figure below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. The week ends with the US jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 94,000 and wages by 0.3% in the month.",
  "sources": [
+  {
+   "title": "Euro reverses gains as strong US economic data reinforce Fed rate hike bets",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/euro-reverses-gains-as-strong-us-economic-data-reinforce-fed-rate-hike-bets-202612011617",
+   "date": "1 Dec"
+  },
+  {
+   "title": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
+   "site": "Investing.com",
+   "url": "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149",
+   "date": "1 Dec"
+  },
+  {
+   "title": "10-year Treasury yield moves back above 5%",
+   "site": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+   "date": "1 Dec"
+  },
   {
    "title": "US Economy: Job Openings and Manufacturing Beat Forecasts as Prices Ease",
    "site": "FXEmpire",
@@ -81,24 +99,6 @@
    "title": "European inflation flash (Nov) 3.7% vs. Exp. 3.9%",
    "site": "Newsquawk",
    "url": "https://www.newsquawk.com/headlines/european-core-inflation-rate-yoy-flash-nov-yy-24-vs-exp-26-prev-26",
-   "date": "1 Dec"
-  },
-  {
-   "title": "GBP/USD minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
-   "date": "1 Dec"
-  },
-  {
-   "title": "Forex Today: Focus shifts to Eurozone inflation and US PMI data as December kicks off",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/forex-today-focus-shifts-to-eurozone-inflation-and-us-pmi-data-as-december-kicks-off-202612010736",
-   "date": "1 Dec"
-  },
-  {
-   "title": "GBP/USD Price Forecast: Strengthens to near 1.3050, but negative tone prevails under 100-day SMA",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-strengthens-to-near-13050-but-negative-tone-prevails-under-100-day-sma-202612010702",
    "date": "1 Dec"
   }
  ],
@@ -192,8 +192,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-01T15:39:01Z",
+ "calendarUpdated": "2026-12-01T18:39:24Z",
  "feed": [
+  {
+   "title": "The dollar has firmed further as US yields and oil climb",
+   "text": "GBP/USD slipped from about 1.3027 at 20:04 Dubai to 1.3015 by 20:08 and touched 1.3010 at 20:31, and was about 1.3013 at 22:38, while EUR/USD fell by a similar share from about 1.0874 to 1.0860, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a single cause for the drop just after 20:00 Dubai, but the 10-year Treasury yield was about 5.05% in the afternoon, up more than 10 basis points on the day, FXStreet put the dollar index at 104.68, its highest since March 2025, with a December Fed rise fully priced and more than a 65% chance of another in January on CME FedWatch, and Brent crude was up about 4% at about 94 dollars (about £72) on shipping disruption in the Strait of Hormuz. Higher US yields and dearer oil both tend to draw money into the dollar.",
+   "t": "2026-12-01T18:39:24Z",
+   "rate": 1.30148
+  },
   {
    "title": "The dollar has firmed after strong US job openings",
    "text": "US job openings for October came out at 19:00 Dubai at 7.74 million against 7.44 million expected, the highest since May 2024, and the US factory survey (ISM) was 55.4 against 55.0 expected, though its prices gauge eased to 70.2 from 75.2. A firmer US job market makes Fed rises more likely, and the 10-year Treasury yield rose to about 5.03% from 4.99%, so the dollar strengthened, which means fewer dirhams per pound. GBP/USD fell from 1.3041 just before the release to 1.3013 by 19:08 Dubai, while EUR/USD fell by a slightly larger share from 1.0885 to 1.0854, so this was dollar strength rather than UK news, and sterling had recovered to about 1.3024 by 19:36.",
@@ -335,12 +341,6 @@
    "text": "GBP/USD touched about 1.3127 late on Wednesday evening, then eased through the night from about 1.3112 at 21:41 Dubai to about 1.3096 by 07:38 Dubai on Thursday. EUR/USD slipped by a similar share over the same hours, from about 1.0973 to about 1.0959, so this was a slight firming of the dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a cause; Reuters described the dollar as steady in Asia after a one week low, with trading thin because US markets are shut for Thanksgiving.",
    "t": "2026-11-26T03:40:20Z",
    "rate": 1.30957
-  },
-  {
-   "title": "The dollar has weakened across the board this evening",
-   "text": "GBP/USD climbed from about 1.3063 at 20:20 Dubai to a high of about 1.3119 at 21:20, including a quick rise from about 1.3085 to 1.3106 between 20:49 and 21:04, and was near 1.3114 at 21:38. EUR/USD rose by a similar share over the same hour, from about 1.0944 to about 1.0981, so this was the dollar weakening rather than UK news, which means more dirhams per pound. No report read names a cause for the evening move itself; US Treasury yields had already fallen about 10 basis points on the day despite the firmer inflation figure, with the two year yield at about 4.58% and the ten year at about 4.82%, and lower US yields tend to weigh on the dollar.",
-   "t": "2026-11-25T17:41:01Z",
-   "rate": 1.3112
   }
  ]
 }
