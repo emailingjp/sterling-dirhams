@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:39:16Z",
+ "updated": "2026-12-01T15:39:01Z",
  "headline": "Sterling is about 1.3054 dollars early on Tuesday, a little above Monday evening's 1.3034, after a quiet night in which the dollar eased slightly from near a 20-month high. The dollar is supported by a December Fed rise that markets treat as certain, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
@@ -27,8 +27,20 @@
   "Weak US labour figures or a fall in US Treasury yields, which would make further Fed rises after December less likely, weaken the dollar and mean more dirhams per pound.",
   "Firm UK news or Bank of England comments that keep a December rise in play, which would lift the pound."
  ],
- "watch": "The US factory survey (ISM) and JOLTS job openings both come out at 19:00 Dubai today, Tuesday 1 December, with forecasts of 55.2 and 7.49 million; figures below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. The week ends with the US jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 92,000.",
+ "watch": "The US services survey (ISM) comes out at 19:00 Dubai on Thursday 3 December, forecast 54.6; a figure below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. The week ends with the US jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 94,000 and wages by 0.3% in the month.",
  "sources": [
+  {
+   "title": "US Economy: Job Openings and Manufacturing Beat Forecasts as Prices Ease",
+   "site": "FXEmpire",
+   "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866",
+   "date": "1 Dec"
+  },
+  {
+   "title": "US manufacturing PMI slips to 55.4 in November, near four-year high",
+   "site": "PiQ Markets",
+   "url": "https://piqmarkets.com/story/us-manufacturing-pmi-slips-to-55-4-in-november-near-four-year-high",
+   "date": "1 Dec"
+  },
   {
    "title": "10-year Treasury yield moves back above 5%",
    "site": "CNBC",
@@ -87,18 +99,6 @@
    "title": "GBP/USD Price Forecast: Strengthens to near 1.3050, but negative tone prevails under 100-day SMA",
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-strengthens-to-near-13050-but-negative-tone-prevails-under-100-day-sma-202612010702",
-   "date": "1 Dec"
-  },
-  {
-   "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus",
-   "site": "Business Recorder (Reuters)",
-   "url": "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
-   "date": "1 Dec"
-  },
-  {
-   "title": "Dollar hovers near 20-month high ahead of US labour data (Reuters)",
-   "site": "Investing.com",
-   "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
    "date": "1 Dec"
   }
  ],
@@ -192,8 +192,15 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-01T13:39:16Z",
+ "calendarUpdated": "2026-12-01T15:39:01Z",
  "feed": [
+  {
+   "title": "The dollar has firmed after strong US job openings",
+   "text": "US job openings for October came out at 19:00 Dubai at 7.74 million against 7.44 million expected, the highest since May 2024, and the US factory survey (ISM) was 55.4 against 55.0 expected, though its prices gauge eased to 70.2 from 75.2. A firmer US job market makes Fed rises more likely, and the 10-year Treasury yield rose to about 5.03% from 4.99%, so the dollar strengthened, which means fewer dirhams per pound. GBP/USD fell from 1.3041 just before the release to 1.3013 by 19:08 Dubai, while EUR/USD fell by a slightly larger share from 1.0885 to 1.0854, so this was dollar strength rather than UK news, and sterling had recovered to about 1.3024 by 19:36.",
+   "when": "2026-12-01T15:00:00Z",
+   "t": "2026-12-01T15:39:01Z",
+   "rate": 1.30245
+  },
   {
    "title": "The dollar has firmed as US bond yields climb",
    "text": "GBP/USD slipped from about 1.3065 at 17:00 Dubai to 1.3048 by 17:03 and was about 1.3044 at 17:37, while EUR/USD fell by a similar share from about 1.0917 to 1.0899 over the afternoon, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a single cause for the drop at 17:00, but CNBC reported US Treasury yields rising during the day, with the 10-year back above 5% at 5.008% and the 2-year up more than 5 basis points at 4.789%, and higher US yields tend to draw money into the dollar.",
@@ -332,12 +339,6 @@
   {
    "title": "The dollar has weakened across the board this evening",
    "text": "GBP/USD climbed from about 1.3063 at 20:20 Dubai to a high of about 1.3119 at 21:20, including a quick rise from about 1.3085 to 1.3106 between 20:49 and 21:04, and was near 1.3114 at 21:38. EUR/USD rose by a similar share over the same hour, from about 1.0944 to about 1.0981, so this was the dollar weakening rather than UK news, which means more dirhams per pound. No report read names a cause for the evening move itself; US Treasury yields had already fallen about 10 basis points on the day despite the firmer inflation figure, with the two year yield at about 4.58% and the ten year at about 4.82%, and lower US yields tend to weigh on the dollar.",
-   "t": "2026-11-25T17:41:01Z",
-   "rate": 1.3112
-  },
-  {
-   "title": "Governor Bailey has told MPs further rate rises are likely if energy stays dear",
-   "text": "Bank of England Governor Andrew Bailey told the Treasury Committee it is more likely than not that the Bank will have to raise rates again if energy prices stay high, and said the jobs market has stopped softening and flattened out. Signals of further Bank of England rises tend to support the pound, and his remarks were reported as sterling recovered its dip during the hearing.",
    "t": "2026-11-25T17:41:01Z",
    "rate": 1.3112
   }
