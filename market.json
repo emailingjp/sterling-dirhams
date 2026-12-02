@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:40:15Z",
+ "updated": "2026-12-02T08:39:29Z",
  "headline": "Sterling is about 1.3013 dollars early on Wednesday, close to a 20-month low and little changed overnight, after US job openings and rising Treasury yields strengthened the dollar on Tuesday. A December Fed rise is treated as near certain and Gulf shipping attacks have lifted oil, both of which support the dollar, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
@@ -33,6 +33,12 @@
  ],
  "watch": "The US services survey (ISM) comes out at 19:00 Dubai on Thursday 3 December, forecast 54.6; a figure below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. The week ends with the US jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 94,000 and the unemployment rate to stay at 4.1%; weaker figures would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "Market Quick Take: Chipmakers extend the rally as tanker attacks lift oil, 2 December 2026",
+   "site": "Saxo",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026",
+   "date": "2 Dec"
+  },
   {
    "title": "Dollar holds near 21-month high, yen faces rising intervention risk",
    "site": "Reuters via KELO",
@@ -97,12 +103,6 @@
    "title": "UK S&P Global Manufacturing PMI Final (Nov) 53.0 vs. Exp. 52.7 (Prev. 52.8)",
    "site": "Newsquawk",
    "url": "https://www.newsquawk.com/headlines/uk-sp-global-manufacturing-pmi-final-nov-530-vs-exp-527-prev-528",
-   "date": "1 Dec"
-  },
-  {
-   "title": "UK factory PMI hits 53.0, highest since May, survey says (Reuters)",
-   "site": "PiQ Markets",
-   "url": "https://piqmarkets.com/story/uk-factory-pmi-hits-53-0-highest-since-may-survey-says",
    "date": "1 Dec"
   }
  ],
@@ -196,8 +196,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-02T03:40:15Z",
+ "calendarUpdated": "2026-12-02T08:39:29Z",
  "feed": [
+  {
+   "title": "Sterling has edged up in a quiet London morning",
+   "text": "GBP/USD has moved in a narrow band between about 1.3011 and 1.3023 since 07:40 Dubai and was about 1.3021 at 12:38 Dubai, a small rise that leaves it close to the 1.3000 level and near a 20-month low. No report read names a cause for the morning's small gain, and no UK figure was due. The dollar stays supported by Tuesday's jump in US yields, with the 10-year Treasury near 5.07% and the 2-year near 4.85% according to Saxo, by markets pricing a Fed rise next week and two more before June, and by Brent crude at $95.50 (about £73.35) after tanker attacks near the Strait of Hormuz; the next US figure is private payrolls (ADP) at 17:15 Dubai, where a weaker number would tend to mean more dirhams per pound.",
+   "t": "2026-12-02T08:39:29Z",
+   "rate": 1.30211
+  },
   {
    "title": "Sterling has held steady overnight near 1.3010 as the dollar stays firm",
    "text": "GBP/USD has traded between about 1.3008 and 1.3018 since Tuesday evening and was about 1.3013 at 07:38 Dubai, close to a 20-month low, while the dollar index held at 104.74 after touching 104.76, its strongest since March 2025, according to Reuters. Oil added to Tuesday's jump of more than $4 (about £3.07) a barrel after Iran's Revolutionary Guards said three tankers struck mines leaving the Strait of Hormuz, with Brent at $95.00 (about £73.00) early on Wednesday, and the 10-year Treasury yield rose to 5.0764% in Asia, a two-week high. Dearer oil and higher US yields tend to support the dollar, which keeps the number of dirhams per pound near its recent lows.",
@@ -339,12 +345,6 @@
    "text": "GBP/USD fell from about 1.3112 at 11:44 Dubai to about 1.3096 by 11:53, then recovered to about 1.3105 by 12:05 and was near 1.3103 at 12:39. EUR/USD fell by about half as much over the same minutes, from about 1.0974 to about 1.0967, so the dip was partly a firmer dollar and partly the pound's own, which means slightly fewer dirhams per pound while it lasted. No report read names a cause, and trading is thin with US markets shut for Thanksgiving; the standing picture is unchanged, with markets putting almost 80% odds on a Bank of England rise on 17 December.",
    "t": "2026-11-26T08:40:05Z",
    "rate": 1.31031
-  },
-  {
-   "title": "The dollar has eased as European trading begins",
-   "text": "GBP/USD rose from about 1.3099 at 11:10 Dubai to about 1.3112 by 11:32, its highest since Wednesday evening, and was near 1.3111 at 11:38. EUR/USD rose by a similar share over the same half hour, from about 1.0964 to about 1.0972, so this was the dollar softening as European desks opened rather than UK news, which means slightly more dirhams per pound. No report read names a cause, and trading is expected to stay thin with US markets shut for Thanksgiving.",
-   "t": "2026-11-26T07:40:00Z",
-   "rate": 1.31117
   }
  ]
 }
