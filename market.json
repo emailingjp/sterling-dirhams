@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:39:29Z",
+ "updated": "2026-12-02T12:39:50Z",
  "headline": "Sterling is about 1.3013 dollars early on Wednesday, close to a 20-month low and little changed overnight, after US job openings and rising Treasury yields strengthened the dollar on Tuesday. A December Fed rise is treated as near certain and Gulf shipping attacks have lifted oil, both of which support the dollar, while expectations of a Bank of England rise in December are limiting the pound's falls.",
  "drivers": [
   {
@@ -33,6 +33,18 @@
  ],
  "watch": "The US services survey (ISM) comes out at 19:00 Dubai on Thursday 3 December, forecast 54.6; a figure below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. The week ends with the US jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 94,000 and the unemployment rate to stay at 4.1%; weaker figures would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
+   "site": "Investing.com",
+   "url": "https://in.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5734653",
+   "date": "2 Dec"
+  },
+  {
+   "title": "US 10-Year Treasury Yield Remains Above 5%",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+   "date": "2 Dec"
+  },
   {
    "title": "Market Quick Take: Chipmakers extend the rally as tanker attacks lift oil, 2 December 2026",
    "site": "Saxo",
@@ -91,18 +103,6 @@
    "title": "US Dollar consolidates, mostly in yesterday's ranges",
    "site": "FXStreet",
    "url": "https://fxstreet.com/analysis/us-dollar-consolidates-mostly-in-yesterdays-ranges-202612011227",
-   "date": "1 Dec"
-  },
-  {
-   "title": "United States Dollar Index clings to gains near 104.40 ahead of Job Openings, PMI data",
-   "site": "FXStreet",
-   "url": "https://fxstreet.com/news/united-states-dollar-index-clings-to-gains-near-10440-ahead-of-job-openings-pmi-data-202612010357",
-   "date": "1 Dec"
-  },
-  {
-   "title": "UK S&P Global Manufacturing PMI Final (Nov) 53.0 vs. Exp. 52.7 (Prev. 52.8)",
-   "site": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/uk-sp-global-manufacturing-pmi-final-nov-530-vs-exp-527-prev-528",
    "date": "1 Dec"
   }
  ],
@@ -196,8 +196,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-02T08:39:29Z",
+ "calendarUpdated": "2026-12-02T12:39:50Z",
  "feed": [
+  {
+   "title": "Sterling has risen a little as the dollar eased in the afternoon",
+   "text": "GBP/USD drifted to a low of about 1.3012 at 14:15 Dubai, then rose from 1.3015 at 15:05 to a high of about 1.3035 at 15:45, while EUR/USD rose by a similar share from about 1.0855 to 1.0866, so this was a slightly softer dollar rather than UK news, which means slightly more dirhams per pound; sterling had eased back to about 1.3023 by 16:35 Dubai. No report read names a cause for the afternoon move, and no UK or US figure was due. The dollar remains supported overall, with the 10-year Treasury yield holding around 5.07% after three days of rises and markets pricing about an 88% chance of a Fed rise this month according to Trading Economics, and ING's Francesco Pesole told Investing.com that fighting the dollar while short-dated US rates are rising remains difficult; the next US figure is private payrolls (ADP) at 17:15 Dubai, where a weaker number would tend to mean more dirhams per pound.",
+   "t": "2026-12-02T12:39:50Z",
+   "rate": 1.30245
+  },
   {
    "title": "Sterling has edged up in a quiet London morning",
    "text": "GBP/USD has moved in a narrow band between about 1.3011 and 1.3023 since 07:40 Dubai and was about 1.3021 at 12:38 Dubai, a small rise that leaves it close to the 1.3000 level and near a 20-month low. No report read names a cause for the morning's small gain, and no UK figure was due. The dollar stays supported by Tuesday's jump in US yields, with the 10-year Treasury near 5.07% and the 2-year near 4.85% according to Saxo, by markets pricing a Fed rise next week and two more before June, and by Brent crude at $95.50 (about £73.35) after tanker attacks near the Strait of Hormuz; the next US figure is private payrolls (ADP) at 17:15 Dubai, where a weaker number would tend to mean more dirhams per pound.",
@@ -339,12 +345,6 @@
    "text": "The Bank of England's Financial Stability Report on 26 November lowered capital requirements for the largest UK banks by the equivalent of about half a percentage point, kept the countercyclical buffer at 2%, and warned that higher borrowing costs, Middle East energy prices and AI-related lending raise the chance of several risks arriving together. It said the rise in UK gilt yields since July mainly reflects higher expected Bank Rate, driven by energy prices and resilient growth, which is consistent with the pound's support from a possible December rise; the report itself left the pound little changed.",
    "t": "2026-11-26T12:40:07Z",
    "rate": 1.31054
-  },
-  {
-   "title": "Sterling has dipped briefly as London trading got going",
-   "text": "GBP/USD fell from about 1.3112 at 11:44 Dubai to about 1.3096 by 11:53, then recovered to about 1.3105 by 12:05 and was near 1.3103 at 12:39. EUR/USD fell by about half as much over the same minutes, from about 1.0974 to about 1.0967, so the dip was partly a firmer dollar and partly the pound's own, which means slightly fewer dirhams per pound while it lasted. No report read names a cause, and trading is thin with US markets shut for Thanksgiving; the standing picture is unchanged, with markets putting almost 80% odds on a Bank of England rise on 17 December.",
-   "t": "2026-11-26T08:40:05Z",
-   "rate": 1.31031
   }
  ]
 }
