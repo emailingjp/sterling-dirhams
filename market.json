@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:40:15Z",
+ "updated": "2026-12-03T15:39:35Z",
  "headline": "Sterling is about 1.2975 dollars early on Thursday, having slipped below 1.30 overnight, as the dollar index reached 104.92, its strongest since March 2025. Expected Fed rises, US 10-year yields above 5% and dearer oil after further tanker attacks near Hormuz are supporting the dollar, while expectations of a Bank of England rise this month are limiting the pound's falls.",
  "drivers": [
   {
@@ -31,8 +31,26 @@
   "Weak US figures or a fall in US Treasury yields, which would make further Fed rises after December less likely, weaken the dollar and mean more dirhams per pound.",
   "Firm UK news or Bank of England comments that keep a December rise in play, which would lift the pound, a calming in the Gulf that lets oil fall back, or any joint US and Japanese action to support the yen, which would tend to weaken the dollar more widely; the Japanese and US finance chiefs are due to talk at about 18:00 Dubai on Thursday."
  ],
- "watch": "US weekly jobless claims come out at 17:30 Dubai on Thursday 3 December and the US services survey (ISM) at 19:00 Dubai, forecast 54.6; a figure below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. On Friday 4 December at 17:30 Dubai the US jobs report is forecast to show payrolls rising by 92,000 and unemployment staying at 4.1%; weaker figures would tend to help someone selling pounds for dirhams.",
+ "watch": "On Friday 4 December at 17:30 Dubai the US jobs report is forecast to show payrolls rising by 92,000 and unemployment staying at 4.1%; weaker figures would tend to weaken the dollar and so help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "US ISM Services PMI rose to 55.8 in November",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/us-ism-services-pmi-rose-to-558-in-november-202612031505",
+   "date": "3 Dec"
+  },
+  {
+   "title": "US ISM Services rises to 55.8 as new orders surge but employment contracts",
+   "site": "ActionForex",
+   "url": "https://www.actionforex.com/live-comments/662993-us-ism-services-rises-to-55-8-as-new-orders-surge-but-employment-contracts/",
+   "date": "3 Dec"
+  },
+  {
+   "title": "Services PMI at 55.8%; November 2026 ISM Services PMI Report",
+   "site": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+   "date": "3 Dec"
+  },
   {
    "title": "Katayama-Bessent call saps energy from yen bears",
    "site": "FXStreet",
@@ -85,24 +103,6 @@
    "title": "GBP/USD Price Forecast: Trades below 1.3000 for the first time in over 19 months",
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-trades-below-13000-for-the-first-time-in-over-19-months-202612030408",
-   "date": "3 Dec"
-  },
-  {
-   "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large",
-   "site": "Reuters via Investing.com",
-   "url": "https://za.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-4607555",
-   "date": "3 Dec"
-  },
-  {
-   "title": "British Pound edges lower to near 1.3000 as traders await US jobs data",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/british-pound-edges-lower-to-near-13000-as-traders-await-us-jobs-data-202612030025",
-   "date": "3 Dec"
-  },
-  {
-   "title": "Japan's Katayama and US Treasury Bessent to hold online talks on Thursday",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/japans-katayama-and-us-treasury-bessent-to-hold-online-talks-on-thursday-202612030208",
    "date": "3 Dec"
   }
  ],
@@ -196,8 +196,15 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-03T13:40:15Z",
+ "calendarUpdated": "2026-12-03T15:39:35Z",
  "feed": [
+  {
+   "title": "US services growth beat forecasts but the dollar barely moved",
+   "text": "The ISM survey put US services at 55.8 in November against about 54.5 expected and 54.5 in October, with new orders up at 61.9, though prices paid eased to 68.5 from 73.0 and employment slipped back below 50. Stronger US activity usually supports the dollar and the case for Fed rises, which means fewer dirhams per pound, but GBP/USD instead edged up from about 1.2974 just before 19:00 Dubai to 1.2985 by 19:11 and settled near 1.2980, while EUR/USD rose by a similar share, and no report read names a cause for that small easing in the dollar. A single Kraken price of 1.3100 at 18:45 Dubai was one isolated trade, with the next minute back at about 1.2969, so it was not a real move in the market.",
+   "when": "2026-12-03T15:00:00Z",
+   "t": "2026-12-03T15:39:35Z",
+   "rate": 1.29807
+  },
   {
    "title": "Sterling has slipped again as the dollar firms before US data",
    "text": "GBP/USD fell from about 1.2986 at 17:08 Dubai to a low of about 1.2969 by 17:23, while EUR/USD fell from about 1.0820 to 1.0811, a smaller share, so this was mainly a firmer dollar with the pound a little weaker, which means slightly fewer dirhams per pound. No report read names a cause for the fall, which came before the 17:30 Dubai US figures; FXStreet described the dollar as mostly firmer on the day, with sterling at new lows for the year. ChainCatcher then reported US weekly jobless claims at 181,000 against 195,000 expected, a sign of a firm US job market that tends to support the dollar, but GBP/USD barely moved on the release and held near 1.2972.",
@@ -341,12 +348,6 @@
    "text": "Sterling closed last week near 1.3096 dollars and barely moved over the weekend, then slipped to a low of 1.3073 by about 05:30 Dubai this morning before settling near 1.3082, while EUR/USD fell by a similar share from about 1.0933 to 1.0905, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. Reuters reported the dollar index at 104.08, near a 20-month high and on course for a gain of more than 2% in November, as a renewed rally in AI-linked shares drew money into US assets and traders saw a quarter point Fed rise on 9 December as a near certainty. Oil eased despite weekend Houthi attacks on Saudi Arabia, so the Gulf was not the cause.",
    "t": "2026-11-30T03:39:57Z",
    "rate": 1.30821
-  },
-  {
-   "title": "The dollar has firmed as US yields rose after Thanksgiving",
-   "text": "GBP/USD drifted from about 1.3121 at 18:00 Dubai to a low of 1.3095 by 20:15, while EUR/USD fell by a similar share from about 1.0948 to 1.0931, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. CNBC reported US Treasury yields rising in the shortened post Thanksgiving session, with the 10 year up more than 0.06 percentage points to 4.914% and the 2 year up more than 0.04 to 4.681%, as investors weighed October's faster inflation and looked ahead to next week's US jobs figures. Higher US yields make dollar deposits more rewarding; the pound was near 1.3102 at 20:35 Dubai.",
-   "t": "2026-11-27T16:40:04Z",
-   "rate": 1.31017
   }
  ]
 }
