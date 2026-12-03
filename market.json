@@ -1,38 +1,74 @@
 {
- "updated": "2026-12-02T16:40:04Z",
- "headline": "Sterling is about 1.3013 dollars early on Wednesday, close to a 20-month low and little changed overnight, after US job openings and rising Treasury yields strengthened the dollar on Tuesday. A December Fed rise is treated as near certain and Gulf shipping attacks have lifted oil, both of which support the dollar, while expectations of a Bank of England rise in December are limiting the pound's falls.",
+ "updated": "2026-12-03T03:41:09Z",
+ "headline": "Sterling is about 1.2975 dollars early on Thursday, having slipped below 1.30 overnight, as the dollar index reached 104.92, its strongest since March 2025. Expected Fed rises, US 10-year yields above 5% and dearer oil after further tanker attacks near Hormuz are supporting the dollar, while expectations of a Bank of England rise this month are limiting the pound's falls.",
  "drivers": [
   {
    "title": "The Fed",
-   "text": "A quarter point Fed rise on 9 December is seen as a near certainty, and the chance of a half point rise rose to 11.6% from 4.7% a day earlier, according to Reuters on 2 December. Expected Fed rises support the dollar, which means fewer dirhams per pound."
+   "text": "CME FedWatch implied a 91.3% chance of a quarter point Fed rise on 9 December, with the rest on a half point, according to Reuters on 3 December, and Citigroup expects another rise in January. Expected Fed rises support the dollar, which means fewer dirhams per pound."
   },
   {
    "title": "US bond yields",
-   "text": "The 10-year Treasury yield rose to 5.0764% in Asian trading on 2 December, a two-week high, after its biggest one-day rise since late September, according to Reuters. Higher US yields make dollar savings more attractive and support the dollar."
+   "text": "The 10-year Treasury yield was 5.068% in Asian trading on 3 December, close to Wednesday's two-week high of 5.096%, and the 2-year yield reached 4.868% on 2 December, its highest since 16 November, according to Reuters and CNBC. Higher US yields make dollar savings more attractive and support the dollar."
   },
   {
    "title": "The strong dollar",
-   "text": "The dollar index held at 104.74 early on 2 December after a high of 104.76, its strongest since March 2025, and is up more than 3% from its November low, according to Reuters. OCBC's Sim Moh Siong said resilient US data, higher oil and improved risk appetite are lifting yields and the dollar."
+   "text": "The dollar index rose 0.1% to 104.92 in Asian trading on 3 December, its highest since 5 March 2025, according to Reuters. ING's Francesco Pesole said on 2 December that fighting the dollar while short-term US rates are rising remains difficult."
   },
   {
    "title": "Oil and the Gulf",
-   "text": "Brent crude rose more than $4 (about £3.07) a barrel on 1 December and reached $95.00 (about £73.00) early on 2 December, after Iran's Revolutionary Guards said three tankers struck mines while leaving the Strait of Hormuz, according to Reuters. Dearer oil and Gulf tension tend to lift the dollar."
+   "text": "Brent crude was $95.33 (about £73.50) a barrel as Asian trading resumed on 3 December, after topping $96 (about £74) on Wednesday when Iran's Revolutionary Guards said two more tankers struck mines in the Strait of Hormuz, following three on Tuesday, according to Reuters and OilPrice.com. Dearer oil and Gulf tension tend to lift the dollar."
   },
   {
    "title": "The Bank of England",
-   "text": "Traders were pricing about an 87% chance of a quarter point Bank of England rise to 4.25% on 17 December, according to LSEG data cited by FXStreet on 1 December, and the UK factory survey on 1 December was the strongest since May. Expected Bank of England rises support the pound."
+   "text": "Money markets price roughly an 87% chance of a Bank of England rise this month and three to four rises by the end of 2027, according to Reuters as cited by FXStreet on 3 December. Deputy Governor Sarah Breeden said on 1 December that the case for a further rise is in play but not assured, and Catherine Mann still favours further rises; expected rises support the pound."
   }
  ],
  "lower": [
-  "Strong US figures on Thursday's services survey or Friday's jobs report, which would add to bets on Fed rises beyond December, lift the dollar and mean fewer dirhams per pound.",
+  "Strong US figures in Thursday's services survey or Friday's jobs report, which would add to bets on Fed rises beyond December, lift the dollar and mean fewer dirhams per pound.",
   "Further attacks on Gulf shipping pushing oil higher, or US Treasury yields climbing further above 5%, both of which tend to draw money into the dollar."
  ],
  "higher": [
   "Weak US figures or a fall in US Treasury yields, which would make further Fed rises after December less likely, weaken the dollar and mean more dirhams per pound.",
-  "Firm UK news or Bank of England comments that keep a December rise in play, which would lift the pound, or a calming in the Gulf that lets oil fall back."
+  "Firm UK news or Bank of England comments that keep a December rise in play, which would lift the pound, a calming in the Gulf that lets oil fall back, or any joint US and Japanese action to support the yen, which would tend to weaken the dollar more widely; the Japanese and US finance chiefs are due to talk at about 18:00 Dubai on Thursday."
  ],
- "watch": "The US services survey (ISM) comes out at 19:00 Dubai on Thursday 3 December, forecast 54.6; a figure below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. The week ends with the US jobs report at 17:30 Dubai on Friday 4 December, where payrolls are forecast to rise by 94,000 and the unemployment rate to stay at 4.1%; weaker figures would tend to help someone selling pounds for dirhams.",
+ "watch": "US weekly jobless claims come out at 17:30 Dubai on Thursday 3 December and the US services survey (ISM) at 19:00 Dubai, forecast 54.6; a figure below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. On Friday 4 December at 17:30 Dubai the US jobs report is forecast to show payrolls rising by 92,000 and unemployment staying at 4.1%; weaker figures would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large",
+   "site": "Reuters via Investing.com",
+   "url": "https://za.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-4607555",
+   "date": "3 Dec"
+  },
+  {
+   "title": "British Pound edges lower to near 1.3000 as traders await US jobs data",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-edges-lower-to-near-13000-as-traders-await-us-jobs-data-202612030025",
+   "date": "3 Dec"
+  },
+  {
+   "title": "Japan's Katayama and US Treasury Bessent to hold online talks on Thursday",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/japans-katayama-and-us-treasury-bessent-to-hold-online-talks-on-thursday-202612030208",
+   "date": "3 Dec"
+  },
+  {
+   "title": "Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus",
+   "site": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/dollar-yen-intervention-federal-reserve-forex.html",
+   "date": "2 Dec"
+  },
+  {
+   "title": "Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes",
+   "site": "OilPrice.com",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html",
+   "date": "2 Dec"
+  },
+  {
+   "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
+   "site": "Investing.com",
+   "url": "https://za.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-4605575",
+   "date": "2 Dec"
+  },
   {
    "title": "US private payroll gains below expectations in November, October data revised lower",
    "site": "Reuters via Investing.com",
@@ -68,42 +104,6 @@
    "site": "Saxo",
    "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026",
    "date": "2 Dec"
-  },
-  {
-   "title": "Dollar holds near 21-month high, yen faces rising intervention risk",
-   "site": "Reuters via KELO",
-   "url": "https://kelo.com/2026/12/01/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk/",
-   "date": "2 Dec"
-  },
-  {
-   "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
-   "site": "Reuters via Investing.com",
-   "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
-   "date": "2 Dec"
-  },
-  {
-   "title": "Euro reverses gains as strong US economic data reinforce Fed rate hike bets",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/euro-reverses-gains-as-strong-us-economic-data-reinforce-fed-rate-hike-bets-202612011617",
-   "date": "1 Dec"
-  },
-  {
-   "title": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
-   "site": "Investing.com",
-   "url": "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149",
-   "date": "1 Dec"
-  },
-  {
-   "title": "10-year Treasury yield moves back above 5%",
-   "site": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
-   "date": "1 Dec"
-  },
-  {
-   "title": "US Economy: Job Openings and Manufacturing Beat Forecasts as Prices Ease",
-   "site": "FXEmpire",
-   "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866",
-   "date": "1 Dec"
   }
  ],
  "calendar": [
@@ -196,8 +196,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-02T16:40:04Z",
+ "calendarUpdated": "2026-12-03T03:41:09Z",
  "feed": [
+  {
+   "title": "Sterling has slipped below 1.30 dollars overnight as the dollar firms",
+   "text": "GBP/USD held near 1.3010 through the late US session, then fell from about 1.3015 at 04:00 Dubai to 1.2991 by 05:10 and to 1.2971 by 07:20, and was about 1.2975 at 07:38 Dubai, its first time below 1.30 in this run of losses. EUR/USD fell over the same hours from about 1.0843 to 1.0818, a smaller share, while Reuters put the dollar index up 0.1% at 104.92 in Asian trading, its highest since March 2025, so this was mainly a firmer dollar, which means fewer dirhams per pound. No report read names a single cause for the overnight move; the dollar stays supported by markets pricing a 91% chance of a quarter point Fed rise on 9 December, the 10-year Treasury yield near 5.07% and Brent crude at $95.33 (about £73.50) after Iran reported two more tankers striking mines near the Strait of Hormuz.",
+   "t": "2026-12-03T03:41:09Z",
+   "rate": 1.2973
+  },
   {
    "title": "Sterling has slipped as the dollar firmed in the evening",
    "text": "US private payrolls (ADP) rose by 76,000 in November against 80,000 expected in a Reuters poll, with October revised down to 67,000, and GBP/USD barely moved, from 1.3025 at 17:15 Dubai to about 1.3019 by 17:30. Later, GBP/USD fell from about 1.3023 at 20:03 Dubai to 1.3010 by 20:20 and was about 1.3012 at 20:38, while EUR/USD fell by a similar share from about 1.0854 to 1.0841, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a cause for the evening move, which came around the London 4pm close; the dollar index stayed near 104.70, close to a 21-month high, with markets pricing an 88.4% chance of a Fed rise next week and Brent crude above $95 (about £73) a barrel, according to Investing.com.",
@@ -339,12 +345,6 @@
    "text": "With US markets shut for Thanksgiving, GBP/USD has moved only between about 1.3096 and 1.3120 since the last update, rising from near 1.3097 at 17:15 Dubai to its high around 18:00 and then drifting back to about 1.3104, almost exactly where it stood four hours ago. No report read names a cause for the small rise, and the picture is unchanged: a December Fed rise is still seen as all but certain, which supports the dollar, while the chance of a Bank of England rise on 17 December supports the pound.",
    "t": "2026-11-26T16:39:27Z",
    "rate": 1.31038
-  },
-  {
-   "title": "Sterling has held steady in quiet holiday trade",
-   "text": "With US markets shut for Thanksgiving, GBP/USD has moved only between 1.3092 and 1.3118 since this morning's update and stands near 1.3105, almost exactly where it was. A dip to the low of the range between about 11:15 and 11:45 UTC was not explained by any report found, and it recovered within the hour. ING said it expects very quiet markets, with a December Fed rise still seen as all but certain, which keeps the dollar supported.",
-   "t": "2026-11-26T12:40:07Z",
-   "rate": 1.31054
   }
  ]
 }
