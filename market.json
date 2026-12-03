@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:41:09Z",
+ "updated": "2026-12-03T05:39:32Z",
  "headline": "Sterling is about 1.2975 dollars early on Thursday, having slipped below 1.30 overnight, as the dollar index reached 104.92, its strongest since March 2025. Expected Fed rises, US 10-year yields above 5% and dearer oil after further tanker attacks near Hormuz are supporting the dollar, while expectations of a Bank of England rise this month are limiting the pound's falls.",
  "drivers": [
   {
@@ -33,6 +33,12 @@
  ],
  "watch": "US weekly jobless claims come out at 17:30 Dubai on Thursday 3 December and the US services survey (ISM) at 19:00 Dubai, forecast 54.6; a figure below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. On Friday 4 December at 17:30 Dubai the US jobs report is forecast to show payrolls rising by 92,000 and unemployment staying at 4.1%; weaker figures would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "GBP/USD Price Forecast: Trades below 1.3000 for the first time in over 19 months",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-trades-below-13000-for-the-first-time-in-over-19-months-202612030408",
+   "date": "3 Dec"
+  },
   {
    "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large",
    "site": "Reuters via Investing.com",
@@ -97,12 +103,6 @@
    "title": "US 10-Year Treasury Yield Remains Above 5%",
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/united-states/government-bond-yield",
-   "date": "2 Dec"
-  },
-  {
-   "title": "Market Quick Take: Chipmakers extend the rally as tanker attacks lift oil, 2 December 2026",
-   "site": "Saxo",
-   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026",
    "date": "2 Dec"
   }
  ],
@@ -196,8 +196,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-03T03:41:09Z",
+ "calendarUpdated": "2026-12-03T05:39:32Z",
  "feed": [
+  {
+   "title": "Sterling has dipped further as the dollar index nears 105",
+   "text": "GBP/USD eased from about 1.2974 at 07:40 Dubai to a low of about 1.2956 by 08:40, then recovered to about 1.2965 by 09:35, while EUR/USD fell by a smaller share from about 1.0818 to 1.0812, so this was mainly a firmer dollar with the pound slightly softer than the euro. FXStreet reported the dollar index at a fresh high of around 105.00, its strongest in almost 21 months, as markets price back to back Fed rises, with MUFG noting 43 basis points of rises priced by the January Fed meeting and 61 by March. Expected Fed rises support the dollar, which means slightly fewer dirhams per pound; no report read names a UK cause for the pound's extra softness.",
+   "t": "2026-12-03T05:39:32Z",
+   "rate": 1.29643
+  },
   {
    "title": "Sterling has slipped below 1.30 dollars overnight as the dollar firms",
    "text": "GBP/USD held near 1.3010 through the late US session, then fell from about 1.3015 at 04:00 Dubai to 1.2991 by 05:10 and to 1.2971 by 07:20, and was about 1.2975 at 07:38 Dubai, its first time below 1.30 in this run of losses. EUR/USD fell over the same hours from about 1.0843 to 1.0818, a smaller share, while Reuters put the dollar index up 0.1% at 104.92 in Asian trading, its highest since March 2025, so this was mainly a firmer dollar, which means fewer dirhams per pound. No report read names a single cause for the overnight move; the dollar stays supported by markets pricing a 91% chance of a quarter point Fed rise on 9 December, the 10-year Treasury yield near 5.07% and Brent crude at $95.33 (about £73.50) after Iran reported two more tankers striking mines near the Strait of Hormuz.",
@@ -339,12 +345,6 @@
    "text": "GBP/USD dipped from about 1.3102 at 04:00 Dubai to about 1.3089 by 04:45, as the dollar firmed briefly after softer than expected Tokyo inflation figures (core 2.9% against 3.0% forecast) weakened the yen. It then rose to about 1.3127 by 07:00 Dubai and was near 1.3119 at 07:38, while EUR/USD rose by a similar share from about 1.0959 to about 1.0982, so this was broad dollar softening rather than UK news, which means slightly more dirhams per pound. No report read names a single cause; FXStreet described the dollar as easing in a risk-on mood with liquidity thin on Black Friday.",
    "t": "2026-11-27T03:41:49Z",
    "rate": 1.31188
-  },
-  {
-   "title": "Sterling has stayed in a narrow range through the afternoon",
-   "text": "With US markets shut for Thanksgiving, GBP/USD has moved only between about 1.3096 and 1.3120 since the last update, rising from near 1.3097 at 17:15 Dubai to its high around 18:00 and then drifting back to about 1.3104, almost exactly where it stood four hours ago. No report read names a cause for the small rise, and the picture is unchanged: a December Fed rise is still seen as all but certain, which supports the dollar, while the chance of a Bank of England rise on 17 December supports the pound.",
-   "t": "2026-11-26T16:39:27Z",
-   "rate": 1.31038
   }
  ]
 }
