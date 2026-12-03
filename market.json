@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:39:55Z",
+ "updated": "2026-12-03T10:39:56Z",
  "headline": "Sterling is about 1.2975 dollars early on Thursday, having slipped below 1.30 overnight, as the dollar index reached 104.92, its strongest since March 2025. Expected Fed rises, US 10-year yields above 5% and dearer oil after further tanker attacks near Hormuz are supporting the dollar, while expectations of a Bank of England rise this month are limiting the pound's falls.",
  "drivers": [
   {
@@ -33,6 +33,18 @@
  ],
  "watch": "US weekly jobless claims come out at 17:30 Dubai on Thursday 3 December and the US services survey (ISM) at 19:00 Dubai, forecast 54.6; a figure below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. On Friday 4 December at 17:30 Dubai the US jobs report is forecast to show payrolls rising by 92,000 and unemployment staying at 4.1%; weaker figures would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "Dollar rallies on U.S. growth, interest rate bets (Reuters)",
+   "site": "CNBC",
+   "url": "https://cnbc.com/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets.html",
+   "date": "3 Dec"
+  },
+  {
+   "title": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
+   "site": "Investing.com",
+   "url": "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759",
+   "date": "3 Dec"
+  },
   {
    "title": "UK services PMI rises to nine-month high of 53.3 in November (Reuters)",
    "site": "PiQ",
@@ -91,18 +103,6 @@
    "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
    "site": "Investing.com",
    "url": "https://za.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-4605575",
-   "date": "2 Dec"
-  },
-  {
-   "title": "US private payroll gains below expectations in November, October data revised lower",
-   "site": "Reuters via Investing.com",
-   "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-increase-moderately-in-november-adp-says-5061634",
-   "date": "2 Dec"
-  },
-  {
-   "title": "Private companies added 76,000 jobs in November, close to expectations",
-   "site": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
    "date": "2 Dec"
   }
  ],
@@ -196,8 +196,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-03T09:39:55Z",
+ "calendarUpdated": "2026-12-03T10:39:56Z",
  "feed": [
+  {
+   "title": "Sterling has edged back up as the dollar eases",
+   "text": "GBP/USD rose steadily from about 1.2965 at 13:40 Dubai to about 1.2985 by 14:38, while EUR/USD rose from about 1.0816 to 1.0826, a slightly smaller share, so this was mainly a softer dollar with the pound a little firmer, which means slightly more dirhams per pound. No report read names a single cause; Investing.com's live quotes at about 14:45 Dubai showed Brent crude down 1.75% at $93.66 (about £72) and the US 10-year Treasury yield down to 5.03%, and Reuters reported the yen firmer ahead of a call between Japan's finance minister and the US Treasury Secretary at about 18:00 Dubai, which has raised talk of Japanese action to support the yen. Cheaper oil and lower US yields tend to weaken the dollar.",
+   "t": "2026-12-03T10:39:56Z",
+   "rate": 1.29831
+  },
   {
    "title": "UK services growth was stronger than first estimated",
    "text": "The final S&P Global survey put UK services at 53.3 in November, a nine-month high, against a first estimate of 52.0, with firms' price rises the slowest since July, according to Reuters as summarised by PiQ. Stronger UK activity tends to support the pound, but softer price pressures may ease the Bank of England's concern before its 17 December decision, and GBP/USD jumped briefly from 1.2965 at 13:31 Dubai to a high of about 1.2984 within two minutes before settling back near 1.2966. Earlier, at 13:00 Dubai, GBP/USD fell from about 1.2967 to 1.2952 in five minutes while EUR/USD fell by a smaller share, from about 1.0818 to 1.0810, so the dollar firmed broadly with the pound slightly softer; no report read names a cause for that dip.",
@@ -340,12 +346,6 @@
    "text": "GBP/USD fell from about 1.3131 at 16:55 Dubai to a low of 1.3108 by 17:25, while EUR/USD fell by a similar share from about 1.0964 to 1.0943, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a single trigger as US traders arrived, but ING said the dollar was staying firm as markets priced further Fed rises, with two year US swap rates up about 0.10 percentage points since Wednesday, and Nordea pointed to recent strong US growth and inflation figures. The pound recovered a little to about 1.3114 by 17:38 Dubai.",
    "t": "2026-11-27T13:40:07Z",
    "rate": 1.31149
-  },
-  {
-   "title": "Sterling has edged up and slipped back before the US open",
-   "text": "GBP/USD moved between 1.3113 and 1.3125 through the London morning, then rose from about 1.3120 at 10:55 UTC to a high of 1.3131 by 11:25 before slipping back to about 1.3121 by 11:35. EUR/USD stayed almost flat near 1.0958 over the same period, so the small rise was in the pound rather than a weaker dollar, but no report read names a cause, and with no UK or US figures due and US markets open only for a shortened Black Friday session, trading remains thin. Trading Economics notes the pound is still about 1.5% lower over the past month after touching a one year low of 1.3032 on 23 November.",
-   "t": "2026-11-27T11:39:36Z",
-   "rate": 1.31224
   }
  ]
 }
