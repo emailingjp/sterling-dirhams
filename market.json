@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:39:56Z",
+ "updated": "2026-12-03T13:40:15Z",
  "headline": "Sterling is about 1.2975 dollars early on Thursday, having slipped below 1.30 overnight, as the dollar index reached 104.92, its strongest since March 2025. Expected Fed rises, US 10-year yields above 5% and dearer oil after further tanker attacks near Hormuz are supporting the dollar, while expectations of a Bank of England rise this month are limiting the pound's falls.",
  "drivers": [
   {
@@ -33,6 +33,24 @@
  ],
  "watch": "US weekly jobless claims come out at 17:30 Dubai on Thursday 3 December and the US services survey (ISM) at 19:00 Dubai, forecast 54.6; a figure below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. On Friday 4 December at 17:30 Dubai the US jobs report is forecast to show payrolls rising by 92,000 and unemployment staying at 4.1%; weaker figures would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "Katayama-Bessent call saps energy from yen bears",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/analysis/katayama-bessent-call-saps-energy-from-yen-bears-202612031214",
+   "date": "3 Dec"
+  },
+  {
+   "title": "US initial jobless claims, week ending 28 November",
+   "site": "ChainCatcher",
+   "url": "https://www.chaincatcher.com/en/article/2309977",
+   "date": "3 Dec"
+  },
+  {
+   "title": "Kraken GBP/USD and EUR/USD minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
+   "date": "3 Dec"
+  },
   {
    "title": "Dollar rallies on U.S. growth, interest rate bets (Reuters)",
    "site": "CNBC",
@@ -86,24 +104,6 @@
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/japans-katayama-and-us-treasury-bessent-to-hold-online-talks-on-thursday-202612030208",
    "date": "3 Dec"
-  },
-  {
-   "title": "Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus",
-   "site": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/dollar-yen-intervention-federal-reserve-forex.html",
-   "date": "2 Dec"
-  },
-  {
-   "title": "Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes",
-   "site": "OilPrice.com",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html",
-   "date": "2 Dec"
-  },
-  {
-   "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
-   "site": "Investing.com",
-   "url": "https://za.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-4605575",
-   "date": "2 Dec"
   }
  ],
  "calendar": [
@@ -196,8 +196,15 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-03T10:39:56Z",
+ "calendarUpdated": "2026-12-03T13:40:15Z",
  "feed": [
+  {
+   "title": "Sterling has slipped again as the dollar firms before US data",
+   "text": "GBP/USD fell from about 1.2986 at 17:08 Dubai to a low of about 1.2969 by 17:23, while EUR/USD fell from about 1.0820 to 1.0811, a smaller share, so this was mainly a firmer dollar with the pound a little weaker, which means slightly fewer dirhams per pound. No report read names a cause for the fall, which came before the 17:30 Dubai US figures; FXStreet described the dollar as mostly firmer on the day, with sterling at new lows for the year. ChainCatcher then reported US weekly jobless claims at 181,000 against 195,000 expected, a sign of a firm US job market that tends to support the dollar, but GBP/USD barely moved on the release and held near 1.2972.",
+   "when": "2026-12-03T13:30:00Z",
+   "t": "2026-12-03T13:40:15Z",
+   "rate": 1.2975
+  },
   {
    "title": "Sterling has edged back up as the dollar eases",
    "text": "GBP/USD rose steadily from about 1.2965 at 13:40 Dubai to about 1.2985 by 14:38, while EUR/USD rose from about 1.0816 to 1.0826, a slightly smaller share, so this was mainly a softer dollar with the pound a little firmer, which means slightly more dirhams per pound. No report read names a single cause; Investing.com's live quotes at about 14:45 Dubai showed Brent crude down 1.75% at $93.66 (about £72) and the US 10-year Treasury yield down to 5.03%, and Reuters reported the yen firmer ahead of a call between Japan's finance minister and the US Treasury Secretary at about 18:00 Dubai, which has raised talk of Japanese action to support the yen. Cheaper oil and lower US yields tend to weaken the dollar.",
@@ -340,12 +347,6 @@
    "text": "GBP/USD drifted from about 1.3121 at 18:00 Dubai to a low of 1.3095 by 20:15, while EUR/USD fell by a similar share from about 1.0948 to 1.0931, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. CNBC reported US Treasury yields rising in the shortened post Thanksgiving session, with the 10 year up more than 0.06 percentage points to 4.914% and the 2 year up more than 0.04 to 4.681%, as investors weighed October's faster inflation and looked ahead to next week's US jobs figures. Higher US yields make dollar deposits more rewarding; the pound was near 1.3102 at 20:35 Dubai.",
    "t": "2026-11-27T16:40:04Z",
    "rate": 1.31017
-  },
-  {
-   "title": "The dollar has firmed as US trading began",
-   "text": "GBP/USD fell from about 1.3131 at 16:55 Dubai to a low of 1.3108 by 17:25, while EUR/USD fell by a similar share from about 1.0964 to 1.0943, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a single trigger as US traders arrived, but ING said the dollar was staying firm as markets priced further Fed rises, with two year US swap rates up about 0.10 percentage points since Wednesday, and Nordea pointed to recent strong US growth and inflation figures. The pound recovered a little to about 1.3114 by 17:38 Dubai.",
-   "t": "2026-11-27T13:40:07Z",
-   "rate": 1.31149
   }
  ]
 }
