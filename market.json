@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:39:47Z",
+ "updated": "2026-12-03T09:39:55Z",
  "headline": "Sterling is about 1.2975 dollars early on Thursday, having slipped below 1.30 overnight, as the dollar index reached 104.92, its strongest since March 2025. Expected Fed rises, US 10-year yields above 5% and dearer oil after further tanker attacks near Hormuz are supporting the dollar, while expectations of a Bank of England rise this month are limiting the pound's falls.",
  "drivers": [
   {
@@ -33,6 +33,18 @@
  ],
  "watch": "US weekly jobless claims come out at 17:30 Dubai on Thursday 3 December and the US services survey (ISM) at 19:00 Dubai, forecast 54.6; a figure below forecast would tend to weaken the dollar and so help someone selling pounds for dirhams. On Friday 4 December at 17:30 Dubai the US jobs report is forecast to show payrolls rising by 92,000 and unemployment staying at 4.1%; weaker figures would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "UK services PMI rises to nine-month high of 53.3 in November (Reuters)",
+   "site": "PiQ",
+   "url": "https://piqmarkets.com/story/uk-services-pmi-rises-to-nine-month-high-of-53-3-in-november",
+   "date": "3 Dec"
+  },
+  {
+   "title": "UK Services Sector Beats November Forecasts",
+   "site": "IUX24",
+   "url": "https://www.iux24.com/news/uk-services-sector-posts-stronger-november-growth-than-initially-estimated-20261203/",
+   "date": "3 Dec"
+  },
   {
    "title": "Dollar rallies on US growth, interest rate bets (Reuters)",
    "site": "Free Malaysia Today",
@@ -91,18 +103,6 @@
    "title": "Private companies added 76,000 jobs in November, close to expectations",
    "site": "CNBC",
    "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "date": "2 Dec"
-  },
-  {
-   "title": "Canadian dollar edges higher as oil gains offset broad U.S. dollar strength",
-   "site": "Investing.com",
-   "url": "https://investing.com/news/forex-news/canadian-dollar-edges-higher-as-oil-gains-offset-broad-us-dollar-strength-5061679",
-   "date": "2 Dec"
-  },
-  {
-   "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
-   "site": "Investing.com",
-   "url": "https://in.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5734653",
    "date": "2 Dec"
   }
  ],
@@ -196,8 +196,15 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-03T07:39:47Z",
+ "calendarUpdated": "2026-12-03T09:39:55Z",
  "feed": [
+  {
+   "title": "UK services growth was stronger than first estimated",
+   "text": "The final S&P Global survey put UK services at 53.3 in November, a nine-month high, against a first estimate of 52.0, with firms' price rises the slowest since July, according to Reuters as summarised by PiQ. Stronger UK activity tends to support the pound, but softer price pressures may ease the Bank of England's concern before its 17 December decision, and GBP/USD jumped briefly from 1.2965 at 13:31 Dubai to a high of about 1.2984 within two minutes before settling back near 1.2966. Earlier, at 13:00 Dubai, GBP/USD fell from about 1.2967 to 1.2952 in five minutes while EUR/USD fell by a smaller share, from about 1.0818 to 1.0810, so the dollar firmed broadly with the pound slightly softer; no report read names a cause for that dip.",
+   "when": "2026-12-03T09:30:00Z",
+   "t": "2026-12-03T09:39:55Z",
+   "rate": 1.29649
+  },
   {
    "title": "Sterling has recovered a little through the Dubai morning",
    "text": "GBP/USD touched a low of about 1.2959 at 10:00 Dubai, then rose steadily to about 1.2978 by 11:35, while EUR/USD rose by a much smaller share, from about 1.0816 to 1.0820, so the pound did better than the euro and the move was mainly sterling rather than a weaker dollar, which means slightly more dirhams per pound. No report read names a UK cause for the morning's rise, and no UK or US figure was out. The wider picture is unchanged: Reuters reported the dollar index at a 21-month high of 104.97 on Thursday, with traders fully pricing a quarter point Fed rise next week and seeing about a 9% chance of a half point rise.",
@@ -339,12 +346,6 @@
    "text": "GBP/USD moved between 1.3113 and 1.3125 through the London morning, then rose from about 1.3120 at 10:55 UTC to a high of 1.3131 by 11:25 before slipping back to about 1.3121 by 11:35. EUR/USD stayed almost flat near 1.0958 over the same period, so the small rise was in the pound rather than a weaker dollar, but no report read names a cause, and with no UK or US figures due and US markets open only for a shortened Black Friday session, trading remains thin. Trading Economics notes the pound is still about 1.5% lower over the past month after touching a one year low of 1.3032 on 23 November.",
    "t": "2026-11-27T11:39:36Z",
    "rate": 1.31224
-  },
-  {
-   "title": "Sterling is holding steady in quiet Black Friday trade",
-   "text": "GBP/USD has moved in a narrow band this morning, rising from 1.3113 to a high of 1.3128 around 05:30 UTC before settling near 1.3117, with a low of 1.3111 since the last update. There are no major US or UK figures today and US markets are only open for a shortened session, so trading is thin; expected Fed rises continue to support the dollar, while bets on a Bank of England rise in December are stopping the pound from falling further. FXStreet notes that the pound is on course for its first weekly gain in four weeks.",
-   "t": "2026-11-27T08:39:43Z",
-   "rate": 1.31127
   }
  ]
 }
