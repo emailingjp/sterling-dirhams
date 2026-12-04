@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:39:48Z",
+ "updated": "2026-12-04T09:40:00Z",
  "headline": "Sterling is about 1.2945 dollars on Friday morning, its lowest since April 2025, after the dollar index ended Thursday above 105 for the first time since March 2025. Expected Fed rises and US 10-year yields near 5.1% are supporting the dollar, while expectations of a Bank of England rise this month are limiting the pound's falls, and today's US jobs report at 17:30 Dubai is the next test.",
  "drivers": [
   {
@@ -33,6 +33,18 @@
  ],
  "watch": "Today, Friday 4 December, at 17:30 Dubai the US jobs report is forecast to show payrolls rising by about 90,000, unemployment staying at 4.1% and hourly wages rising 0.3% in the month; weaker figures would tend to weaken the dollar and so help someone selling pounds for dirhams. The University of Michigan consumer survey follows at 19:00 Dubai.",
  "sources": [
+  {
+   "title": "FX daily: Risk-off wave can overshadow Payrolls",
+   "site": "FXStreet (ING)",
+   "url": "https://www.fxstreet.com/analysis/fx-daily-risk-off-wave-can-overshadow-payrolls-202612040851",
+   "date": "4 Dec"
+  },
+  {
+   "title": "Pound hits fresh 20-month lows with US Dollar rallying ahead of the NFP release",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/pound-hits-fresh-20-month-lows-with-us-dollar-rallying-ahead-of-the-nfp-release-202612040818",
+   "date": "4 Dec"
+  },
   {
    "title": "FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom",
    "site": "Investing.com",
@@ -91,18 +103,6 @@
    "title": "US ISM Services PMI rose to 55.8 in November",
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/us-ism-services-pmi-rose-to-558-in-november-202612031505",
-   "date": "3 Dec"
-  },
-  {
-   "title": "US ISM Services rises to 55.8 as new orders surge but employment contracts",
-   "site": "ActionForex",
-   "url": "https://www.actionforex.com/live-comments/662993-us-ism-services-rises-to-55-8-as-new-orders-surge-but-employment-contracts/",
-   "date": "3 Dec"
-  },
-  {
-   "title": "Services PMI at 55.8%; November 2026 ISM Services PMI Report",
-   "site": "PR Newswire",
-   "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
    "date": "3 Dec"
   }
  ],
@@ -196,8 +196,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-04T08:39:48Z",
+ "calendarUpdated": "2026-12-04T09:40:00Z",
  "feed": [
+  {
+   "title": "Sterling has slipped as falling share prices send investors to the dollar",
+   "text": "GBP/USD fell from about 1.2945 at 12:44 Dubai to about 1.2923 by 13:00, then settled near 1.2925, while EUR/USD fell from about 1.0808 to 1.0798, a smaller share, so this was mainly a firmer dollar with the pound a little weaker as well, which means slightly fewer dirhams per pound. ING reported at 12:51 Dubai that US share futures were down about 1% after reports that OpenAI's November revenue fell 20% short of its internal targets, and that the dollar, the yen and the Swiss franc all gained as investors moved into safer currencies. No UK figure was out at the time, and traders are still waiting for the US jobs report at 17:30 Dubai.",
+   "t": "2026-12-04T09:40:00Z",
+   "rate": 1.29253
+  },
   {
    "title": "Sterling has edged back up as the dollar eases before the jobs report",
    "text": "GBP/USD rose from about 1.2935 at 12:15 Dubai to about 1.2952 by 12:25, briefly touching 1.2954, then settled near 1.2949, while EUR/USD rose from about 1.0802 to 1.0812, a slightly smaller share, so this was mainly a softer dollar, which means slightly more dirhams per pound. No report read names a cause for this particular move and no UK or US figure was out; Investing.com reported Brent crude down 1.2% at $91.78 (about £71) a barrel on Friday morning as lower oil eased Middle East supply fears, and cheaper oil tends to weaken the dollar. Traders are waiting for the US jobs report at 17:30 Dubai.",
@@ -341,13 +347,6 @@
    "text": "GBP/USD rose from a low of about 1.3015 at 20:40 Dubai to about 1.3036 by 22:20, while EUR/USD rose by a similar share from about 1.0862 to 1.0881, so this was a slightly softer dollar rather than UK news, which means slightly more dirhams per pound. No report found explains the move: US two-year Treasury yields were up more than 6 basis points at 4.768% on the day, according to CNBC, which would normally support the dollar, and the dollar remains near a 20-month high.",
    "t": "2026-11-30T18:39:15Z",
    "rate": 1.30339
-  },
-  {
-   "title": "The dollar firmed briefly after a strong Chicago factory survey",
-   "text": "The Chicago purchasing managers' index came out at 18:45 Dubai at 57.4, against 55 expected and 55.3 in October, a sign of a stronger US economy that supports a December Fed rise and so the dollar. GBP/USD slipped from about 1.3033 to a low of 1.3013 by 19:01 Dubai while EUR/USD fell by a similar share, so this was a firmer dollar rather than UK news, which briefly meant fewer dirhams per pound. The move then reversed, with GBP/USD back near 1.3033 by 19:19 and about 1.3028 at 19:35; no source names a cause for the recovery, though Newsquawk notes that reactions to this survey alone have tended to fade unless the national figures agree.",
-   "when": "2026-11-30T14:45:00Z",
-   "t": "2026-11-30T15:39:29Z",
-   "rate": 1.30214
   }
  ]
 }
