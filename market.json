@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:39:44Z",
+ "updated": "2026-12-04T15:39:39Z",
  "headline": "Sterling is about 1.2986 dollars on Friday evening, up from near its lowest since April 2025 this morning, after the US jobs report showed a surprise fall of 6,000 jobs in November and slower pay growth, though the dollar has since won back part of that fall. A quarter point Fed rise on 9 December is still almost fully expected, so the question now is whether weaker jobs figures soften the outlook for rises after that.",
  "drivers": [
   {
@@ -24,15 +24,27 @@
   }
  ],
  "lower": [
-  "A firm University of Michigan consumer survey at 19:00 Dubai today, or Fed comments that keep rises after December in play despite the weak jobs report, which would support the dollar and mean fewer dirhams per pound.",
+  "Fed comments that keep rises after December in play despite the weak jobs report, or signs that firmer US consumer confidence is turning into spending, which would support the dollar and mean fewer dirhams per pound.",
   "Further attacks on Gulf shipping pushing oil back up, or US Treasury yields rising further above 5%, both of which tend to draw money into the dollar."
  ],
  "higher": [
   "Further signs that the US job market is cooling after November's fall in payrolls, which would make Fed rises after December less likely, weaken the dollar and mean more dirhams per pound.",
   "Firm UK news or Bank of England comments that keep a December rise in play, which would lift the pound, or joint US and Japanese action to support the yen, which would tend to weaken the dollar more widely."
  ],
- "watch": "Today, Friday 4 December, at 19:00 Dubai the University of Michigan consumer sentiment survey is forecast at 53.4 against 51.0 last month; a weaker reading would tend to weaken the dollar and so help someone selling pounds for dirhams. The Fed's decision follows on Wednesday 9 December, where a quarter point rise is almost fully priced.",
+ "watch": "The week's scheduled US figures are now out. The Fed's decision follows on Wednesday 9 December at 23:00 Dubai, where a quarter point rise is almost fully priced; any hint that rises will slow after that would tend to weaken the dollar and so help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "US Michigan Consumer Sentiment Prel (Dec) 55.7 vs. Exp. 53 (Prev. 51.5)",
+   "site": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/us-michigan-consumer-sentiment-prel-dec-557-vs-exp-53-prev-515",
+   "date": "4 Dec"
+  },
+  {
+   "title": "US December Michigan Consumer Sentiment Index at 55.7, Beating Market Forecasts",
+   "site": "Bloomingbit",
+   "url": "https://en.bloomingbit.io/feed/news/125917",
+   "date": "4 Dec"
+  },
   {
    "title": "U.S. currency gauge trims losses after jobs report",
    "site": "TipRanks (The Fly)",
@@ -91,18 +103,6 @@
    "title": "FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom",
    "site": "Investing.com",
    "url": "https://uk.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-on-defensives-as-us-payrolls-loom-5018226",
-   "date": "4 Dec"
-  },
-  {
-   "title": "GBP/USD and EUR/USD minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
-   "date": "4 Dec"
-  },
-  {
-   "title": "GBP/USD Price Forecast: Bears flirt with 1.2950, April 2025 low as focus remains on US NFP",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-bears-flirt-with-12950-april-2025-low-as-focus-remains-on-us-nfp-202612040457",
    "date": "4 Dec"
   }
  ],
@@ -196,8 +196,15 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-04T14:39:44Z",
+ "calendarUpdated": "2026-12-04T15:39:39Z",
  "feed": [
+  {
+   "title": "US consumers are more cheerful, but the dollar has barely moved",
+   "text": "The University of Michigan survey of US consumers rose to 55.7 in December, against 53 expected and 51.5 in November, its highest for ten months, while expected inflation a year ahead fell to 3.5% from 3.7% and over five years to 3.2% from 3.3%. Firmer confidence tends to support the dollar, but lower inflation expectations ease pressure for further Fed rises, so the two pulled in opposite directions. GBP/USD edged up from 1.2994 to 1.2998 within three minutes of the release, then settled near 1.2990.",
+   "when": "2026-12-04T15:00:00Z",
+   "t": "2026-12-04T15:39:39Z",
+   "rate": 1.29886
+  },
   {
    "title": "The dollar has won back part of its fall after the jobs report",
    "text": "After the jump on the weak US jobs report, GBP/USD eased from about 1.3004 at 17:39 Dubai to about 1.2975 by 18:24 and stood near 1.2986 at 18:38, while EUR/USD slipped from about 1.0850 to 1.0815, so the dollar firmed across the board and there are slightly fewer dirhams per pound than at the peak. The Fly reported at 18:25 Dubai that the dollar index had trimmed its losses to 104.98, down 0.1% on the day, after sliding as far as 104.65, and that markets still expect a Fed rise next week while scaling back bets on rises next year; no report read names a specific trigger for the recovery. GBP/USD is still above where it stood before the 17:30 Dubai release.",
@@ -341,13 +348,6 @@
    "text": "GBP/USD drifted from 1.3089 at 10:35 UTC to a low of 1.3067 at 11:23 and stood near 1.3069 at 11:38, in an hour with no scheduled UK or US figure. No source names a specific cause. The dollar has stayed firm on bets that the Fed will raise rates in December and probably again in January, which CME FedWatch puts at about a 70% chance according to FXStreet, as traders wait for the US factory survey and JOLTS job openings at 15:00 UTC.",
    "t": "2026-12-01T11:39:10Z",
    "rate": 1.30693
-  },
-  {
-   "title": "Sterling has edged up after a firm UK factory survey",
-   "text": "The UK factory survey (PMI) came out at 13:30 Dubai at 53.0, against 52.7 expected and 52.8 in October, its highest since May, and S&P Global said a Bank of England rise in December is now practically nailed on; expected Bank of England rises support the pound. GBP/USD edged up from about 1.3078 to 1.3082 within two minutes, then rose to a high of 1.3091 at 14:09 Dubai after euro area inflation came in below forecast at 3.7% against 3.9%, and was about 1.3087 at 14:35. Since the last update the pound has risen about 0.15% against the dollar while the euro has risen about 0.06%, so this was mainly a firmer pound with a slightly softer dollar, which means slightly more dirhams per pound.",
-   "when": "2026-12-01T09:30:00Z",
-   "t": "2026-12-01T10:39:33Z",
-   "rate": 1.30848
   }
  ]
 }
