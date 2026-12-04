@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:39:44Z",
+ "updated": "2026-12-04T08:39:48Z",
  "headline": "Sterling is about 1.2945 dollars on Friday morning, its lowest since April 2025, after the dollar index ended Thursday above 105 for the first time since March 2025. Expected Fed rises and US 10-year yields near 5.1% are supporting the dollar, while expectations of a Bank of England rise this month are limiting the pound's falls, and today's US jobs report at 17:30 Dubai is the next test.",
  "drivers": [
   {
@@ -34,15 +34,21 @@
  "watch": "Today, Friday 4 December, at 17:30 Dubai the US jobs report is forecast to show payrolls rising by about 90,000, unemployment staying at 4.1% and hourly wages rising 0.3% in the month; weaker figures would tend to weaken the dollar and so help someone selling pounds for dirhams. The University of Michigan consumer survey follows at 19:00 Dubai.",
  "sources": [
   {
-   "title": "GBP/USD Price Forecast: Bears flirt with 1.2950, April 2025 low as focus remains on US NFP",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-bears-flirt-with-12950-april-2025-low-as-focus-remains-on-us-nfp-202612040457",
+   "title": "FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom",
+   "site": "Investing.com",
+   "url": "https://uk.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-on-defensives-as-us-payrolls-loom-5018226",
    "date": "4 Dec"
   },
   {
-   "title": "Kraken GBP/USD minute prices",
+   "title": "GBP/USD and EUR/USD minute prices",
    "site": "Kraken",
    "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
+   "date": "4 Dec"
+  },
+  {
+   "title": "GBP/USD Price Forecast: Bears flirt with 1.2950, April 2025 low as focus remains on US NFP",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-bears-flirt-with-12950-april-2025-low-as-focus-remains-on-us-nfp-202612040457",
    "date": "4 Dec"
   },
   {
@@ -97,12 +103,6 @@
    "title": "Services PMI at 55.8%; November 2026 ISM Services PMI Report",
    "site": "PR Newswire",
    "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
-   "date": "3 Dec"
-  },
-  {
-   "title": "Katayama-Bessent call saps energy from yen bears",
-   "site": "FXStreet",
-   "url": "https://fxstreet.com/analysis/katayama-bessent-call-saps-energy-from-yen-bears-202612031214",
    "date": "3 Dec"
   }
  ],
@@ -196,8 +196,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-04T05:39:44Z",
+ "calendarUpdated": "2026-12-04T08:39:48Z",
  "feed": [
+  {
+   "title": "Sterling has edged back up as the dollar eases before the jobs report",
+   "text": "GBP/USD rose from about 1.2935 at 12:15 Dubai to about 1.2952 by 12:25, briefly touching 1.2954, then settled near 1.2949, while EUR/USD rose from about 1.0802 to 1.0812, a slightly smaller share, so this was mainly a softer dollar, which means slightly more dirhams per pound. No report read names a cause for this particular move and no UK or US figure was out; Investing.com reported Brent crude down 1.2% at $91.78 (about £71) a barrel on Friday morning as lower oil eased Middle East supply fears, and cheaper oil tends to weaken the dollar. Traders are waiting for the US jobs report at 17:30 Dubai.",
+   "t": "2026-12-04T08:39:48Z",
+   "rate": 1.29469
+  },
   {
    "title": "Sterling has slipped to a fresh 20-month low before the US jobs report",
    "text": "GBP/USD fell from about 1.2954 at 09:34 Dubai to about 1.2945 by 09:37, while EUR/USD fell from about 1.0810 to 1.0805, a smaller share, so this was a firmer dollar with the pound a little weaker as well, which means slightly fewer dirhams per pound. No report read names a cause for this particular move; FXStreet described sterling as on track for heavy weekly losses near its lowest since April 2025, with bets on Fed rises into 2027 and geopolitical tension keeping the dollar near a 21-month high ahead of today's US jobs report at 17:30 Dubai.",
@@ -342,13 +348,6 @@
    "when": "2026-11-30T14:45:00Z",
    "t": "2026-11-30T15:39:29Z",
    "rate": 1.30214
-  },
-  {
-   "title": "The dollar has firmed further as US traders arrive",
-   "text": "GBP/USD fell from about 1.3058 at 16:50 Dubai to 1.3038 by 17:35, while EUR/USD fell from about 1.0901 to 1.0891, so this was mainly a firmer dollar, with the pound slightly weaker than the euro, which means slightly fewer dirhams per pound. Germany's November inflation came out at 17:00 Dubai at 2.6% against 2.7% expected, which weighed a little on European currencies, and investingLive described the dollar as the strongest major currency, with the two year US yield up 0.01 percentage points at 4.714% and a quarter point Fed rise on 9 December almost fully priced. No report read names a UK cause for the pound's share of the fall.",
-   "when": "2026-11-30T13:00:00Z",
-   "t": "2026-11-30T13:39:18Z",
-   "rate": 1.30358
   }
  ]
 }
