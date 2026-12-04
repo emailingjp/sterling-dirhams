@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T13:40:56Z",
- "headline": "Sterling is about 1.3003 dollars on Friday afternoon, up from near its lowest since April 2025 this morning, after the US jobs report showed a surprise fall of 6,000 jobs in November and slower pay growth. A quarter point Fed rise on 9 December is still almost fully expected, so the question now is whether weaker jobs figures soften the outlook for rises after that.",
+ "updated": "2026-12-04T14:39:44Z",
+ "headline": "Sterling is about 1.2986 dollars on Friday evening, up from near its lowest since April 2025 this morning, after the US jobs report showed a surprise fall of 6,000 jobs in November and slower pay growth, though the dollar has since won back part of that fall. A quarter point Fed rise on 9 December is still almost fully expected, so the question now is whether weaker jobs figures soften the outlook for rises after that.",
  "drivers": [
   {
    "title": "The Fed",
@@ -33,6 +33,18 @@
  ],
  "watch": "Today, Friday 4 December, at 19:00 Dubai the University of Michigan consumer sentiment survey is forecast at 53.4 against 51.0 last month; a weaker reading would tend to weaken the dollar and so help someone selling pounds for dirhams. The Fed's decision follows on Wednesday 9 December, where a quarter point rise is almost fully priced.",
  "sources": [
+  {
+   "title": "U.S. currency gauge trims losses after jobs report",
+   "site": "TipRanks (The Fly)",
+   "url": "https://www.tipranks.com/news/the-fly-forex/u-s-currency-gauge-trims-losses-after-jobs-report",
+   "date": "4 Dec"
+  },
+  {
+   "title": "US Non-Farm Payrolls Fall by 6,000, Dollar and Treasury Yields Retreat",
+   "site": "FXEmpire",
+   "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783",
+   "date": "4 Dec"
+  },
   {
    "title": "The Employment Situation, November 2026",
    "site": "US Bureau of Labor Statistics",
@@ -91,18 +103,6 @@
    "title": "GBP/USD Price Forecast: Bears flirt with 1.2950, April 2025 low as focus remains on US NFP",
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-bears-flirt-with-12950-april-2025-low-as-focus-remains-on-us-nfp-202612040457",
-   "date": "4 Dec"
-  },
-  {
-   "title": "British Pound declines to near 1.2950 ahead of US NFP release",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/british-pound-declines-to-near-12950-ahead-of-us-nfp-release-202612040132",
-   "date": "4 Dec"
-  },
-  {
-   "title": "Brent edges up 6 cents to $93 after 2.51% drop",
-   "site": "PiQ",
-   "url": "https://piqmarkets.com/story/brent-edges-up-6-cents-to-93-after-2-51-drop",
    "date": "4 Dec"
   }
  ],
@@ -196,8 +196,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-04T13:40:56Z",
+ "calendarUpdated": "2026-12-04T14:39:44Z",
  "feed": [
+  {
+   "title": "The dollar has won back part of its fall after the jobs report",
+   "text": "After the jump on the weak US jobs report, GBP/USD eased from about 1.3004 at 17:39 Dubai to about 1.2975 by 18:24 and stood near 1.2986 at 18:38, while EUR/USD slipped from about 1.0850 to 1.0815, so the dollar firmed across the board and there are slightly fewer dirhams per pound than at the peak. The Fly reported at 18:25 Dubai that the dollar index had trimmed its losses to 104.98, down 0.1% on the day, after sliding as far as 104.65, and that markets still expect a Fed rise next week while scaling back bets on rises next year; no report read names a specific trigger for the recovery. GBP/USD is still above where it stood before the 17:30 Dubai release.",
+   "t": "2026-12-04T14:39:44Z",
+   "rate": 1.29872
+  },
   {
    "title": "The dollar has weakened after US jobs fell in November",
    "text": "The US jobs report showed employers cut 6,000 jobs in November against forecasts of about 80,000 to 92,000 added, with September and October revised down by 78,000 in all and hourly pay up 0.2% against 0.3% expected, although unemployment eased to 4.0% from 4.1%. A weaker job market and softer pay growth make further Fed rises after December less likely, which weakens the dollar and means more dirhams per pound. GBP/USD rose from 1.2950 just before the 17:30 Dubai release to about 1.2981 within a minute and about 1.3003 by 17:38, its first time above 1.30 today, while EUR/USD rose from about 1.0801 to 1.0849, so this was a broad fall in the dollar.",
@@ -342,12 +348,6 @@
    "when": "2026-12-01T09:30:00Z",
    "t": "2026-12-01T10:39:33Z",
    "rate": 1.30848
-  },
-  {
-   "title": "The dollar has softened as London trading begins",
-   "text": "GBP/USD rose from about 1.3049 at 11:21 Dubai to a high of 1.3079 at 12:02, while EUR/USD rose by a similar share from about 1.0890 to 1.0913, so this was mainly a softer dollar around the London open, which means slightly more dirhams per pound. No report read names a cause: FXStreet described the dollar index as consolidating below 104.50 after Monday's 20-month high, and said traders had raised their bets on a Bank of England rise in December to about 87%, according to LSEG data. Sterling then gave back part of the gain, to about 1.3067 by 12:36 Dubai, while the euro held near 1.0915.",
-   "t": "2026-12-01T08:40:07Z",
-   "rate": 1.30669
   }
  ]
 }
