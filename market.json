@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:40:00Z",
+ "updated": "2026-12-04T11:40:17Z",
  "headline": "Sterling is about 1.2945 dollars on Friday morning, its lowest since April 2025, after the dollar index ended Thursday above 105 for the first time since March 2025. Expected Fed rises and US 10-year yields near 5.1% are supporting the dollar, while expectations of a Bank of England rise this month are limiting the pound's falls, and today's US jobs report at 17:30 Dubai is the next test.",
  "drivers": [
   {
@@ -33,6 +33,18 @@
  ],
  "watch": "Today, Friday 4 December, at 17:30 Dubai the US jobs report is forecast to show payrolls rising by about 90,000, unemployment staying at 4.1% and hourly wages rising 0.3% in the month; weaker figures would tend to weaken the dollar and so help someone selling pounds for dirhams. The University of Michigan consumer survey follows at 19:00 Dubai.",
  "sources": [
+  {
+   "title": "DXY at a fresh YTD high ahead of NFP; GBP/USD prints a fresh 2026 low",
+   "site": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/market-analysis-dxy-at-a-fresh-ytd-high-ahead-of-nfp-aud-lags-amid-ai-led-risk-aversion-gbpusd-prints-a-fresh-2026-low",
+   "date": "4 Dec"
+  },
+  {
+   "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
+   "site": "Investing.com",
+   "url": "https://au.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-4813210",
+   "date": "4 Dec"
+  },
   {
    "title": "FX daily: Risk-off wave can overshadow Payrolls",
    "site": "FXStreet (ING)",
@@ -91,18 +103,6 @@
    "title": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
    "site": "Investing.com",
    "url": "https://uk.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5015785",
-   "date": "3 Dec"
-  },
-  {
-   "title": "Japanese Yen strengthens ahead of US-Japan talks",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-ahead-of-katayama-bessent-talks-202612031236",
-   "date": "3 Dec"
-  },
-  {
-   "title": "US ISM Services PMI rose to 55.8 in November",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/us-ism-services-pmi-rose-to-558-in-november-202612031505",
    "date": "3 Dec"
   }
  ],
@@ -196,8 +196,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-04T09:40:00Z",
+ "calendarUpdated": "2026-12-04T11:40:17Z",
  "feed": [
+  {
+   "title": "Sterling has crept back up from its low before the jobs report",
+   "text": "GBP/USD rose from a low of about 1.2916 at 14:15 Dubai to about 1.2930 by 15:10 while EUR/USD slipped, so the pound firmed on its own at first; from 15:10 both rose, GBP/USD to about 1.2943 by 15:38 and EUR/USD from about 1.0790 to 1.0803, which points to a slightly softer dollar and means slightly more dirhams per pound. No report read names a cause for this move and no UK or US figure came out in that time; at 14:30 Dubai Newsquawk still had the dollar index at a fresh high for the year of 105.26, after a weak UK construction survey of 43.0 against 44.3 expected. Traders are waiting for the US jobs report at 17:30 Dubai, forecast at about 90,000 jobs.",
+   "t": "2026-12-04T11:40:17Z",
+   "rate": 1.29425
+  },
   {
    "title": "Sterling has slipped as falling share prices send investors to the dollar",
    "text": "GBP/USD fell from about 1.2945 at 12:44 Dubai to about 1.2923 by 13:00, then settled near 1.2925, while EUR/USD fell from about 1.0808 to 1.0798, a smaller share, so this was mainly a firmer dollar with the pound a little weaker as well, which means slightly fewer dirhams per pound. ING reported at 12:51 Dubai that US share futures were down about 1% after reports that OpenAI's November revenue fell 20% short of its internal targets, and that the dollar, the yen and the Swiss franc all gained as investors moved into safer currencies. No UK figure was out at the time, and traders are still waiting for the US jobs report at 17:30 Dubai.",
@@ -341,12 +347,6 @@
    "text": "GBP/USD drifted up from about 1.3034 at 22:40 Dubai on Monday to about 1.3054 by 07:40 Dubai on Tuesday, while EUR/USD rose by a slightly smaller share from about 1.0883 to 1.0895, so this was mainly a slightly softer dollar in quiet Asian trade, which means slightly more dirhams per pound. No report read names a cause: Reuters described the dollar as steady near a 20-month high on Tuesday morning, with traders waiting for this week's US labour figures, and there was no UK news overnight.",
    "t": "2026-12-01T03:39:47Z",
    "rate": 1.30538
-  },
-  {
-   "title": "The dollar has eased slightly in late US trade",
-   "text": "GBP/USD rose from a low of about 1.3015 at 20:40 Dubai to about 1.3036 by 22:20, while EUR/USD rose by a similar share from about 1.0862 to 1.0881, so this was a slightly softer dollar rather than UK news, which means slightly more dirhams per pound. No report found explains the move: US two-year Treasury yields were up more than 6 basis points at 4.768% on the day, according to CNBC, which would normally support the dollar, and the dollar remains near a 20-month high.",
-   "t": "2026-11-30T18:39:15Z",
-   "rate": 1.30339
   }
  ]
 }
