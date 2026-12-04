@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:39:39Z",
+ "updated": "2026-12-04T17:39:24Z",
  "headline": "Sterling is about 1.2986 dollars on Friday evening, up from near its lowest since April 2025 this morning, after the US jobs report showed a surprise fall of 6,000 jobs in November and slower pay growth, though the dollar has since won back part of that fall. A quarter point Fed rise on 9 December is still almost fully expected, so the question now is whether weaker jobs figures soften the outlook for rises after that.",
  "drivers": [
   {
@@ -33,6 +33,12 @@
  ],
  "watch": "The week's scheduled US figures are now out. The Fed's decision follows on Wednesday 9 December at 23:00 Dubai, where a quarter point rise is almost fully priced; any hint that rises will slow after that would tend to weaken the dollar and so help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+   "site": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+   "date": "4 Dec"
+  },
   {
    "title": "US Michigan Consumer Sentiment Prel (Dec) 55.7 vs. Exp. 53 (Prev. 51.5)",
    "site": "Newsquawk",
@@ -97,12 +103,6 @@
    "title": "Pound hits fresh 20-month lows with US Dollar rallying ahead of the NFP release",
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/pound-hits-fresh-20-month-lows-with-us-dollar-rallying-ahead-of-the-nfp-release-202612040818",
-   "date": "4 Dec"
-  },
-  {
-   "title": "FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom",
-   "site": "Investing.com",
-   "url": "https://uk.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-on-defensives-as-us-payrolls-loom-5018226",
    "date": "4 Dec"
   }
  ],
@@ -196,8 +196,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-04T15:39:39Z",
+ "calendarUpdated": "2026-12-04T17:39:24Z",
  "feed": [
+  {
+   "title": "Sterling has edged up in quiet late Friday trading",
+   "text": "GBP/USD drifted up from about 1.2986 at 19:30 Dubai to a high near 1.3007 at 21:10, its second time above 1.30 today, and stood near 1.2997 at 21:38. No report read names a cause for this small move; it came in thin trading as London trading wound down for the weekend, with the dollar still a little weaker on the day after the US jobs report showed a fall in November payrolls and a quarter point Fed rise on 9 December still almost fully expected.",
+   "t": "2026-12-04T17:39:24Z",
+   "rate": 1.29961
+  },
   {
    "title": "US consumers are more cheerful, but the dollar has barely moved",
    "text": "The University of Michigan survey of US consumers rose to 55.7 in December, against 53 expected and 51.5 in November, its highest for ten months, while expected inflation a year ahead fell to 3.5% from 3.7% and over five years to 3.2% from 3.3%. Firmer confidence tends to support the dollar, but lower inflation expectations ease pressure for further Fed rises, so the two pulled in opposite directions. GBP/USD edged up from 1.2994 to 1.2998 within three minutes of the release, then settled near 1.2990.",
@@ -342,12 +348,6 @@
    "text": "GBP/USD slipped from about 1.3065 at 17:00 Dubai to 1.3048 by 17:03 and was about 1.3044 at 17:37, while EUR/USD fell by a similar share from about 1.0917 to 1.0899 over the afternoon, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a single cause for the drop at 17:00, but CNBC reported US Treasury yields rising during the day, with the 10-year back above 5% at 5.008% and the 2-year up more than 5 basis points at 4.789%, and higher US yields tend to draw money into the dollar.",
    "t": "2026-12-01T13:39:16Z",
    "rate": 1.30438
-  },
-  {
-   "title": "Sterling has given back some of the morning's gains",
-   "text": "GBP/USD drifted from 1.3089 at 10:35 UTC to a low of 1.3067 at 11:23 and stood near 1.3069 at 11:38, in an hour with no scheduled UK or US figure. No source names a specific cause. The dollar has stayed firm on bets that the Fed will raise rates in December and probably again in January, which CME FedWatch puts at about a 70% chance according to FXStreet, as traders wait for the US factory survey and JOLTS job openings at 15:00 UTC.",
-   "t": "2026-12-01T11:39:10Z",
-   "rate": 1.30693
   }
  ]
 }
