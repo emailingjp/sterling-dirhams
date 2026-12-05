@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:39:24Z",
+ "updated": "2026-12-05T04:45:47Z",
  "headline": "Sterling is about 1.2986 dollars on Friday evening, up from near its lowest since April 2025 this morning, after the US jobs report showed a surprise fall of 6,000 jobs in November and slower pay growth, though the dollar has since won back part of that fall. A quarter point Fed rise on 9 December is still almost fully expected, so the question now is whether weaker jobs figures soften the outlook for rises after that.",
  "drivers": [
   {
@@ -33,6 +33,18 @@
  ],
  "watch": "The week's scheduled US figures are now out. The Fed's decision follows on Wednesday 9 December at 23:00 Dubai, where a quarter point rise is almost fully priced; any hint that rises will slow after that would tend to weaken the dollar and so help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "US F-16 crashes near Strait of Hormuz; Pentagon said to suspect Iran downed it with missile",
+   "site": "Times of Israel",
+   "url": "https://www.timesofisrael.com/us-f-16-crashes-near-strait-of-hormuz-pentagon-said-to-suspect-iran-downed-it-with-missile/",
+   "date": "5 Dec"
+  },
+  {
+   "title": "Live blog, 5 December 2026",
+   "site": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+   "date": "5 Dec"
+  },
   {
    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
    "site": "CNBC",
@@ -91,18 +103,6 @@
    "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
    "site": "Investing.com",
    "url": "https://au.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-4813210",
-   "date": "4 Dec"
-  },
-  {
-   "title": "FX daily: Risk-off wave can overshadow Payrolls",
-   "site": "FXStreet (ING)",
-   "url": "https://www.fxstreet.com/analysis/fx-daily-risk-off-wave-can-overshadow-payrolls-202612040851",
-   "date": "4 Dec"
-  },
-  {
-   "title": "Pound hits fresh 20-month lows with US Dollar rallying ahead of the NFP release",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/pound-hits-fresh-20-month-lows-with-us-dollar-rallying-ahead-of-the-nfp-release-202612040818",
    "date": "4 Dec"
   }
  ],
@@ -196,8 +196,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-04T17:39:24Z",
+ "calendarUpdated": "2026-12-05T04:45:47Z",
  "feed": [
+  {
+   "title": "Sterling has slipped after a US jet came down near Hormuz",
+   "text": "The Wall Street Journal reported late on Friday that a US F-16 had crashed near the Strait of Hormuz and that its pilot was rescued; the Washington Post said the Pentagon suspects an Iranian missile, while President Trump said nobody yet knows whether it was hit or failed. Fresh tension in the Gulf tends to lift the dollar as a safe haven, which means fewer dirhams per pound. Kraken's weekend price for GBP/USD fell from 1.2990 at Friday's close to about 1.2955 between 02:45 and 03:15 Dubai, in thin and jumpy trading, and has held near 1.2962 since, a fall of about 0.2% that is only a guide to Monday's reopening.",
+   "t": "2026-12-05T04:45:47Z",
+   "rate": 1.29612
+  },
   {
    "title": "Sterling has edged up in quiet late Friday trading",
    "text": "GBP/USD drifted up from about 1.2986 at 19:30 Dubai to a high near 1.3007 at 21:10, its second time above 1.30 today, and stood near 1.2997 at 21:38. No report read names a cause for this small move; it came in thin trading as London trading wound down for the weekend, with the dollar still a little weaker on the day after the US jobs report showed a fall in November payrolls and a quarter point Fed rise on 9 December still almost fully expected.",
@@ -342,12 +348,6 @@
    "when": "2026-12-01T15:00:00Z",
    "t": "2026-12-01T15:39:01Z",
    "rate": 1.30245
-  },
-  {
-   "title": "The dollar has firmed as US bond yields climb",
-   "text": "GBP/USD slipped from about 1.3065 at 17:00 Dubai to 1.3048 by 17:03 and was about 1.3044 at 17:37, while EUR/USD fell by a similar share from about 1.0917 to 1.0899 over the afternoon, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a single cause for the drop at 17:00, but CNBC reported US Treasury yields rising during the day, with the 10-year back above 5% at 5.008% and the 2-year up more than 5 basis points at 4.789%, and higher US yields tend to draw money into the dollar.",
-   "t": "2026-12-01T13:39:16Z",
-   "rate": 1.30438
   }
  ]
 }
