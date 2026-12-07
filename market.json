@@ -1,38 +1,62 @@
 {
- "updated": "2026-12-06T13:44:50Z",
- "headline": "Sterling is about 1.2986 dollars on Friday evening, up from near its lowest since April 2025 this morning, after the US jobs report showed a surprise fall of 6,000 jobs in November and slower pay growth, though the dollar has since won back part of that fall. A quarter point Fed rise on 9 December is still almost fully expected, so the question now is whether weaker jobs figures soften the outlook for rises after that.",
+ "updated": "2026-12-07T03:39:59Z",
+ "headline": "Sterling is about 1.2980 dollars early on Monday, close to where it ended on Friday, after the reopening of the banks' market erased a weekend dip caused by attacks on Gulf shipping. A quarter point Fed rise on Wednesday 9 December is still widely expected, so the week turns on what the Fed signals about rises after that and on the US inflation figures due on Thursday.",
  "drivers": [
   {
    "title": "The Fed",
-   "text": "CME FedWatch implied about a 91.3% chance of a quarter point Fed rise on 9 December and 8.7% for a half point, according to FXStreet on 4 December, and all 93 economists in a Reuters poll expect a rise to 4.00% to 4.25%. Expected Fed rises support the dollar, which means fewer dirhams per pound."
+   "text": "A quarter point Fed rise to 4.25% is expected at the end of the two-day meeting on Wednesday 9 December, and FXStreet reported on 4 December that the bets were unshaken by the fall of 6,000 jobs in November. President Trump demanded a giant rate cut in a post on Sunday 6 December, according to FXStreet. Expected Fed rises support the dollar, which means fewer dirhams per pound."
   },
   {
    "title": "US bond yields and the strong dollar",
-   "text": "The US 10-year Treasury yield closed Thursday 3 December at about 5.08%, and the dollar index ended the day near 105.03 after touching 105.10, according to a Reuters New York report as summarised by The Library. US weekly jobless claims fell to 181,000, which Reuters described as the lowest in 57 and a half years; a firm US job market and high yields both draw money into the dollar."
+   "text": "The US 10-year Treasury yield closed on Thursday 3 December at about 5.08%, and the dollar index touched 105.10, its highest since March 2025, according to Reuters. Sterling touched a 20-month low near 1.2918 on Friday 4 December before the jobs report; high US yields draw money into the dollar."
   },
   {
    "title": "Oil and the Gulf",
-   "text": "Brent crude was $93.00 (about £72) a barrel at 01:31 GMT on 4 December after settling 2.51% lower on Thursday, as investors trimmed positions before the weekend and US crude stocks rose, according to ANZ analysts cited by PiQ. Tanker attacks near the Strait of Hormuz continue; dearer oil and Gulf tension tend to lift the dollar."
+   "text": "Brent crude was $92.10 (about £71) a barrel early on Friday 4 December after a 2.5% fall on Thursday, according to Reuters as carried by 3News. Over the weekend UKMTO reported two tankers struck off the UAE coast and Iran's Revolutionary Guards said five more had been hit in the eastern Strait of Hormuz; dearer oil and Gulf tension tend to lift the dollar as a safe haven."
   },
   {
    "title": "The Bank of England",
-   "text": "Markets price nearly an 80% chance of a quarter point Bank of England rise to 4.25%, according to FXStreet on 4 December, ahead of the decision on 17 December. Deputy Governor Sarah Breeden said on 1 December that the case for a further rise is in play but not assured; expected rises support the pound."
+   "text": "Markets price nearly an 80% chance of a quarter point Bank of England rise to 4.25% on 17 December, according to FXStreet on 4 December, and Governor Andrew Bailey speaks on Monday 7 December. Expected rises support the pound, while cooling UK jobs figures weigh on it."
   },
   {
    "title": "The yen",
-   "text": "US Treasury Secretary Scott Bessent and Japan's finance minister Satsuki Katayama agreed in a call on 3 December to coordinate closely on currencies after a further fall in the yen, according to reports summarised by The Library, though the contact was verbal and no intervention has been reported. Joint action to support the yen would tend to weaken the dollar more widely."
+   "text": "The yen was about 160.75 per dollar early on Monday 7 December, near the four-month low of 161.47 reached on 2 December, and the US and Japanese finance ministers agreed on 3 December to coordinate closely on currencies. Joint action to support the yen would tend to weaken the dollar more widely."
   }
  ],
  "lower": [
-  "Fed comments that keep rises after December in play despite the weak jobs report, or signs that firmer US consumer confidence is turning into spending, which would support the dollar and mean fewer dirhams per pound.",
+  "A Fed statement on Wednesday that keeps further rises in play despite the weak jobs report, or hotter than expected US inflation on Thursday, would support the dollar and mean fewer dirhams per pound.",
   "Further attacks on Gulf shipping pushing oil back up, or US Treasury yields rising further above 5%, both of which tend to draw money into the dollar."
  ],
  "higher": [
-  "Further signs that the US job market is cooling after November's fall in payrolls, which would make Fed rises after December less likely, weaken the dollar and mean more dirhams per pound.",
-  "Firm UK news or Bank of England comments that keep a December rise in play, which would lift the pound, or joint US and Japanese action to support the yen, which would tend to weaken the dollar more widely."
+  "A Fed hint that rises will slow after December, or US inflation below the 3.7% expected on Thursday, would weaken the dollar and mean more dirhams per pound.",
+  "A firm tone on rates from Governor Bailey or firm UK growth figures on Friday, which would lift the pound, or joint US and Japanese action to support the yen, which would tend to weaken the dollar more widely."
  ],
- "watch": "The week's scheduled US figures are now out. The Fed's decision follows on Wednesday 9 December at 23:00 Dubai, where a quarter point rise is almost fully priced; any hint that rises will slow after that would tend to weaken the dollar and so help someone selling pounds for dirhams.",
+ "watch": "Bank of England Governor Andrew Bailey speaks today, Monday 7 December, at 13:15 Dubai; a firm tone on rates would tend to lift the pound and help someone selling pounds for dirhams. The Fed's decision follows on Wednesday 9 December at 23:00 Dubai, where a rise to 4.25% is expected, and US inflation comes on Thursday at 17:30 Dubai, forecast at 3.7% a year; a softer result, or any Fed hint that rises will slow, would tend to weaken the dollar and so help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "British Pound holds steady below 1.3000 as receding Fed hike bets keep USD on back foot",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-holds-steady-below-13000-as-receding-fed-hike-bets-keep-usd-on-back-foot-202612070116",
+   "date": "7 Dec"
+  },
+  {
+   "title": "British Pound rebounds on US NFP losses, Fed hike bets unshaken",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-rebounds-on-us-nfp-losses-fed-hike-bets-unshaken-202612041511",
+   "date": "4 Dec"
+  },
+  {
+   "title": "Iran says three tankers hit mines in Hormuz as oil prices fall",
+   "site": "3News (Reuters)",
+   "url": "https://3news.com/news/world/iran-hormuz-tanker-mines-oil-falls",
+   "date": "4 Dec"
+  },
+  {
+   "title": "Kraken GBP/USD 15-minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=15",
+   "date": "7 Dec"
+  },
   {
    "title": "Iran says US fighter jet downed by friendly fire near Strait of Hormuz",
    "site": "ABC News (Australia)",
@@ -79,30 +103,6 @@
    "title": "U.S. currency gauge trims losses after jobs report",
    "site": "TipRanks (The Fly)",
    "url": "https://www.tipranks.com/news/the-fly-forex/u-s-currency-gauge-trims-losses-after-jobs-report",
-   "date": "4 Dec"
-  },
-  {
-   "title": "US Non-Farm Payrolls Fall by 6,000, Dollar and Treasury Yields Retreat",
-   "site": "FXEmpire",
-   "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783",
-   "date": "4 Dec"
-  },
-  {
-   "title": "The Employment Situation, November 2026",
-   "site": "US Bureau of Labor Statistics",
-   "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "date": "4 Dec"
-  },
-  {
-   "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
-   "site": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-   "date": "4 Dec"
-  },
-  {
-   "title": "Jobs report live updates, November 2026",
-   "site": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/jobs-report-live-updates-november-2026",
    "date": "4 Dec"
   }
  ],
@@ -229,8 +229,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-06T13:44:50Z",
+ "calendarUpdated": "2026-12-07T03:39:59Z",
  "feed": [
+  {
+   "title": "Sterling has won back its weekend dip as the market reopens",
+   "text": "When the banks' currency market reopened at 02:00 Dubai on Monday, sterling recovered the ground it had lost in thin weekend trading after the attacks on Gulf shipping, and FXStreet reported the dollar a little softer because Friday's surprise fall in US payrolls has trimmed bets on Fed rises next year; it also reported that President Trump demanded a giant Fed rate cut in a post on Sunday. A softer dollar means more dirhams per pound. Kraken's price for GBP/USD rose from about 1.2936 at 01:45 Dubai to 1.2969 by 02:15 and 1.2982 by 03:00, and stood near 1.2980 at 07:30, close to Friday's close of about 1.2990.",
+   "t": "2026-12-07T03:39:59Z",
+   "rate": 1.29807
+  },
   {
    "title": "Sterling has slipped further as attacks on Gulf shipping go on",
    "text": "On Saturday the UK maritime agency UKMTO reported two tankers struck by projectiles off the UAE coast near Fujairah and Dibba, one of which caught fire, and Iran's Revolutionary Guards said five more tankers had been hit by explosions and fires in the eastern Strait of Hormuz; Iran also said the US jet lost on Friday was downed by friendly fire. Continuing tension in the Gulf tends to lift the dollar as a safe haven, which means fewer dirhams per pound. Kraken's weekend price for GBP/USD held near 1.2955 through Saturday and Sunday morning, then fell to about 1.2930 between 14:00 and 17:00 Dubai on Sunday, about 0.45% below Friday's close of 1.2990; no report read names a trigger for Sunday's fall, which came in thin trading and is only a guide to Monday's reopening.",
@@ -374,12 +380,6 @@
    "text": "GBP/USD has traded between about 1.3008 and 1.3018 since Tuesday evening and was about 1.3013 at 07:38 Dubai, close to a 20-month low, while the dollar index held at 104.74 after touching 104.76, its strongest since March 2025, according to Reuters. Oil added to Tuesday's jump of more than $4 (about £3.07) a barrel after Iran's Revolutionary Guards said three tankers struck mines leaving the Strait of Hormuz, with Brent at $95.00 (about £73.00) early on Wednesday, and the 10-year Treasury yield rose to 5.0764% in Asia, a two-week high. Dearer oil and higher US yields tend to support the dollar, which keeps the number of dirhams per pound near its recent lows.",
    "t": "2026-12-02T03:40:15Z",
    "rate": 1.30136
-  },
-  {
-   "title": "The dollar has firmed further as US yields and oil climb",
-   "text": "GBP/USD slipped from about 1.3027 at 20:04 Dubai to 1.3015 by 20:08 and touched 1.3010 at 20:31, and was about 1.3013 at 22:38, while EUR/USD fell by a similar share from about 1.0874 to 1.0860, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a single cause for the drop just after 20:00 Dubai, but the 10-year Treasury yield was about 5.05% in the afternoon, up more than 10 basis points on the day, FXStreet put the dollar index at 104.68, its highest since March 2025, with a December Fed rise fully priced and more than a 65% chance of another in January on CME FedWatch, and Brent crude was up about 4% at about 94 dollars (about £72) on shipping disruption in the Strait of Hormuz. Higher US yields and dearer oil both tend to draw money into the dollar.",
-   "t": "2026-12-01T18:39:24Z",
-   "rate": 1.30148
   }
  ]
 }
