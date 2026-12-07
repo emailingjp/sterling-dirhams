@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:39:22Z",
+ "updated": "2026-12-07T19:39:02Z",
  "headline": "Sterling is about 1.2980 dollars early on Monday, close to where it ended on Friday, after the reopening of the banks' market erased a weekend dip caused by attacks on Gulf shipping. A quarter point Fed rise on Wednesday 9 December is still widely expected, so the week turns on what the Fed signals about rises after that and on the US inflation figures due on Thursday.",
  "drivers": [
   {
@@ -33,6 +33,18 @@
  ],
  "watch": "The Fed's decision comes on Wednesday 9 December at 23:00 Dubai, where a quarter point rise to 4.25% is expected, and US inflation follows on Thursday at 17:30 Dubai, forecast at 3.7% a year; a softer result, or any Fed hint that rises will slow, would tend to weaken the dollar and so help someone selling pounds for dirhams. UK growth figures on Friday matter for the pound; firm figures would tend to lift it.",
  "sources": [
+  {
+   "title": "U.S. Dollar Retreats At The Start Of Fed Week",
+   "site": "FXEmpire",
+   "url": "https://www.fxempire.com/forecasts/article/u-s-dollar-retreats-at-the-start-of-fed-week-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1650407",
+   "date": "7 Dec"
+  },
+  {
+   "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+   "site": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+   "date": "7 Dec"
+  },
   {
    "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
    "site": "CNBC",
@@ -92,18 +104,6 @@
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/british-pound-rebounds-on-us-nfp-losses-fed-hike-bets-unshaken-202612041511",
    "date": "4 Dec"
-  },
-  {
-   "title": "Iran says three tankers hit mines in Hormuz as oil prices fall",
-   "site": "3News (Reuters)",
-   "url": "https://3news.com/news/world/iran-hormuz-tanker-mines-oil-falls",
-   "date": "4 Dec"
-  },
-  {
-   "title": "Kraken GBP/USD 15-minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=15",
-   "date": "7 Dec"
   }
  ],
  "calendar": [
@@ -229,8 +229,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-07T15:39:22Z",
+ "calendarUpdated": "2026-12-07T19:39:02Z",
  "feed": [
+  {
+   "title": "Sterling has held a narrow range through the New York afternoon",
+   "text": "Kraken's price for GBP/USD has moved only between 1.2985 and 1.3001 since 19:39 Dubai, touching its high near 22:30 Dubai and standing at 1.2988 at 23:38, so the number of dirhams per pound is little changed. FXEmpire put the dollar's slight easing down to traders taking profits before Wednesday's Fed decision, with US 10-year yields slipping just below 5.00% and CME FedWatch pricing a 94.9% chance of a quarter point rise. With the Fed largely priced, the next tests for the dollar are the 10-year Treasury auction of $39 billion (about £30 billion) on Tuesday and the Fed's signals on Wednesday.",
+   "t": "2026-12-07T19:39:02Z",
+   "rate": 1.29878
+  },
   {
    "title": "The dollar has softened in the afternoon",
    "text": "Kraken's price for GBP/USD rose from 1.2980 at 19:18 Dubai to 1.2996 by 19:32 and settled near 1.2993, so there are slightly more dirhams per pound. EUR/USD rose over the same quarter hour from 1.0850 to 1.0861, so this was a softer dollar rather than a stronger pound. No report read names the trigger. During the day US 10-year yields edged down to about 5.01% and US stock futures pointed lower, as markets settle on a quarter point Fed rise on Wednesday rather than a half point one after Friday's surprise fall in jobs. Lower US yields tend to weaken the dollar.",
@@ -375,12 +381,6 @@
    "text": "GBP/USD eased from about 1.2974 at 07:40 Dubai to a low of about 1.2956 by 08:40, then recovered to about 1.2965 by 09:35, while EUR/USD fell by a smaller share from about 1.0818 to 1.0812, so this was mainly a firmer dollar with the pound slightly softer than the euro. FXStreet reported the dollar index at a fresh high of around 105.00, its strongest in almost 21 months, as markets price back to back Fed rises, with MUFG noting 43 basis points of rises priced by the January Fed meeting and 61 by March. Expected Fed rises support the dollar, which means slightly fewer dirhams per pound; no report read names a UK cause for the pound's extra softness.",
    "t": "2026-12-03T05:39:32Z",
    "rate": 1.29643
-  },
-  {
-   "title": "Sterling has slipped below 1.30 dollars overnight as the dollar firms",
-   "text": "GBP/USD held near 1.3010 through the late US session, then fell from about 1.3015 at 04:00 Dubai to 1.2991 by 05:10 and to 1.2971 by 07:20, and was about 1.2975 at 07:38 Dubai, its first time below 1.30 in this run of losses. EUR/USD fell over the same hours from about 1.0843 to 1.0818, a smaller share, while Reuters put the dollar index up 0.1% at 104.92 in Asian trading, its highest since March 2025, so this was mainly a firmer dollar, which means fewer dirhams per pound. No report read names a single cause for the overnight move; the dollar stays supported by markets pricing a 91% chance of a quarter point Fed rise on 9 December, the 10-year Treasury yield near 5.07% and Brent crude at $95.33 (about £73.50) after Iran reported two more tankers striking mines near the Strait of Hormuz.",
-   "t": "2026-12-03T03:41:09Z",
-   "rate": 1.2973
   }
  ]
 }
