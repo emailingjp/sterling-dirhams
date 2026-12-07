@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:39:19Z",
+ "updated": "2026-12-07T12:39:47Z",
  "headline": "Sterling is about 1.2980 dollars early on Monday, close to where it ended on Friday, after the reopening of the banks' market erased a weekend dip caused by attacks on Gulf shipping. A quarter point Fed rise on Wednesday 9 December is still widely expected, so the week turns on what the Fed signals about rises after that and on the US inflation figures due on Thursday.",
  "drivers": [
   {
@@ -33,6 +33,18 @@
  ],
  "watch": "The Fed's decision comes on Wednesday 9 December at 23:00 Dubai, where a quarter point rise to 4.25% is expected, and US inflation follows on Thursday at 17:30 Dubai, forecast at 3.7% a year; a softer result, or any Fed hint that rises will slow, would tend to weaken the dollar and so help someone selling pounds for dirhams. UK growth figures on Friday matter for the pound; firm figures would tend to lift it.",
  "sources": [
+  {
+   "title": "Sterling today: Pound edges up as dollar eases before Fed",
+   "site": "Investing.com",
+   "url": "https://za.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-before-fed-4614084",
+   "date": "7 Dec"
+  },
+  {
+   "title": "GBP/USD Price Forecast: Downside pauses as US Dollar's rally is being questioned",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-downside-pauses-as-us-dollars-rally-is-being-questioned-202612070622",
+   "date": "7 Dec"
+  },
   {
    "title": "Modernising UK financial markets: from experimentation to adoption, speech by Andrew Bailey",
    "site": "Bank of England",
@@ -92,18 +104,6 @@
    "site": "CBS News",
    "url": "https://cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands",
    "date": "6 Dec"
-  },
-  {
-   "title": "US F-16 crashes near Strait of Hormuz; Pentagon said to suspect Iran downed it with missile",
-   "site": "Times of Israel",
-   "url": "https://www.timesofisrael.com/us-f-16-crashes-near-strait-of-hormuz-pentagon-said-to-suspect-iran-downed-it-with-missile/",
-   "date": "5 Dec"
-  },
-  {
-   "title": "Live blog, 5 December 2026",
-   "site": "Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
-   "date": "5 Dec"
   }
  ],
  "calendar": [
@@ -229,8 +229,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-07T09:39:19Z",
+ "calendarUpdated": "2026-12-07T12:39:47Z",
  "feed": [
+  {
+   "title": "Sterling has eased against the dollar while the euro firms",
+   "text": "Kraken's price for GBP/USD slipped from about 1.3000 at 13:40 Dubai to 1.2990 by 14:00, recovered to near 1.3000 around 15:20, then eased again to about 1.2988 by 16:30, so there are slightly fewer dirhams per pound. Over the same three hours EUR/USD rose from about 1.0847 to 1.0860, so this was a small softening of the pound rather than a stronger dollar. No report read names a cause; Investing.com noted that markets see a European Central Bank rise next week as almost certain and a quarter point Fed rise on Wednesday as fully priced.",
+   "t": "2026-12-07T12:39:47Z",
+   "rate": 1.29832
+  },
   {
    "title": "Governor Bailey gave no fresh steer on rates",
    "text": "Bank of England Governor Andrew Bailey spoke at 09:15 London time on plans for tokenised financial markets, and the published text of his speech says nothing about interest rates or inflation. With no new signal on whether the Bank will raise rates on 17 December, the pound gained no support and GBP/USD eased from 1.3011 just before the speech to 1.3001 within ten minutes, and stayed near 1.3000 half an hour later.",
@@ -375,12 +381,6 @@
    "text": "US private payrolls (ADP) rose by 76,000 in November against 80,000 expected in a Reuters poll, with October revised down to 67,000, and GBP/USD barely moved, from 1.3025 at 17:15 Dubai to about 1.3019 by 17:30. Later, GBP/USD fell from about 1.3023 at 20:03 Dubai to 1.3010 by 20:20 and was about 1.3012 at 20:38, while EUR/USD fell by a similar share from about 1.0854 to 1.0841, so this was a firmer dollar rather than UK news, which means slightly fewer dirhams per pound. No report read names a cause for the evening move, which came around the London 4pm close; the dollar index stayed near 104.70, close to a 21-month high, with markets pricing an 88.4% chance of a Fed rise next week and Brent crude above $95 (about £73) a barrel, according to Investing.com.",
    "t": "2026-12-02T16:40:04Z",
    "rate": 1.30128
-  },
-  {
-   "title": "Sterling has risen a little as the dollar eased in the afternoon",
-   "text": "GBP/USD drifted to a low of about 1.3012 at 14:15 Dubai, then rose from 1.3015 at 15:05 to a high of about 1.3035 at 15:45, while EUR/USD rose by a similar share from about 1.0855 to 1.0866, so this was a slightly softer dollar rather than UK news, which means slightly more dirhams per pound; sterling had eased back to about 1.3023 by 16:35 Dubai. No report read names a cause for the afternoon move, and no UK or US figure was due. The dollar remains supported overall, with the 10-year Treasury yield holding around 5.07% after three days of rises and markets pricing about an 88% chance of a Fed rise this month according to Trading Economics, and ING's Francesco Pesole told Investing.com that fighting the dollar while short-dated US rates are rising remains difficult; the next US figure is private payrolls (ADP) at 17:15 Dubai, where a weaker number would tend to mean more dirhams per pound.",
-   "t": "2026-12-02T12:39:50Z",
-   "rate": 1.30245
   }
  ]
 }
