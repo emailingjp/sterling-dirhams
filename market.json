@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:39:13Z",
+ "updated": "2026-12-07T09:39:19Z",
  "headline": "Sterling is about 1.2980 dollars early on Monday, close to where it ended on Friday, after the reopening of the banks' market erased a weekend dip caused by attacks on Gulf shipping. A quarter point Fed rise on Wednesday 9 December is still widely expected, so the week turns on what the Fed signals about rises after that and on the US inflation figures due on Thursday.",
  "drivers": [
   {
@@ -31,8 +31,26 @@
   "A Fed hint that rises will slow after December, or US inflation below the 3.7% expected on Thursday, would weaken the dollar and mean more dirhams per pound.",
   "A firm tone on rates from Governor Bailey or firm UK growth figures on Friday, which would lift the pound, or joint US and Japanese action to support the yen, which would tend to weaken the dollar more widely."
  ],
- "watch": "Bank of England Governor Andrew Bailey speaks today, Monday 7 December, at 13:15 Dubai; a firm tone on rates would tend to lift the pound and help someone selling pounds for dirhams. The Fed's decision follows on Wednesday 9 December at 23:00 Dubai, where a rise to 4.25% is expected, and US inflation comes on Thursday at 17:30 Dubai, forecast at 3.7% a year; a softer result, or any Fed hint that rises will slow, would tend to weaken the dollar and so help someone selling pounds for dirhams.",
+ "watch": "The Fed's decision comes on Wednesday 9 December at 23:00 Dubai, where a quarter point rise to 4.25% is expected, and US inflation follows on Thursday at 17:30 Dubai, forecast at 3.7% a year; a softer result, or any Fed hint that rises will slow, would tend to weaken the dollar and so help someone selling pounds for dirhams. UK growth figures on Friday matter for the pound; firm figures would tend to lift it.",
  "sources": [
+  {
+   "title": "Modernising UK financial markets: from experimentation to adoption, speech by Andrew Bailey",
+   "site": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+   "date": "7 Dec"
+  },
+  {
+   "title": "Markets price a December BoE hike, economists don't: can Bailey settle it?",
+   "site": "investingLive",
+   "url": "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/",
+   "date": "7 Dec"
+  },
+  {
+   "title": "Kraken GBP/USD minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
+   "date": "7 Dec"
+  },
   {
    "title": "Forex Today: US Dollar holds steady to start critical Fed week",
    "site": "FXStreet",
@@ -86,24 +104,6 @@
    "site": "Times of Israel",
    "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
    "date": "5 Dec"
-  },
-  {
-   "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-   "site": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-   "date": "4 Dec"
-  },
-  {
-   "title": "US Michigan Consumer Sentiment Prel (Dec) 55.7 vs. Exp. 53 (Prev. 51.5)",
-   "site": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/us-michigan-consumer-sentiment-prel-dec-557-vs-exp-53-prev-515",
-   "date": "4 Dec"
-  },
-  {
-   "title": "US December Michigan Consumer Sentiment Index at 55.7, Beating Market Forecasts",
-   "site": "Bloomingbit",
-   "url": "https://en.bloomingbit.io/feed/news/125917",
-   "date": "4 Dec"
   }
  ],
  "calendar": [
@@ -229,8 +229,15 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-07T08:39:13Z",
+ "calendarUpdated": "2026-12-07T09:39:19Z",
  "feed": [
+  {
+   "title": "Governor Bailey gave no fresh steer on rates",
+   "text": "Bank of England Governor Andrew Bailey spoke at 09:15 London time on plans for tokenised financial markets, and the published text of his speech says nothing about interest rates or inflation. With no new signal on whether the Bank will raise rates on 17 December, the pound gained no support and GBP/USD eased from 1.3011 just before the speech to 1.3001 within ten minutes, and stayed near 1.3000 half an hour later.",
+   "when": "2026-12-07T09:15:00Z",
+   "t": "2026-12-07T09:39:19Z",
+   "rate": 1.29998
+  },
   {
    "title": "Sterling has edged back above 1.30 as London opens",
    "text": "Kraken's price for GBP/USD climbed steadily from 1.2989 at 12:00 Dubai, as London trading began, to 1.3000 by 12:10 and about 1.3009 by 12:38, while EUR/USD rose from about 1.0821 to 1.0844 over the same hour, so the dollar softened across the board and there are slightly more dirhams per pound. No report read names a cause for the move; FXStreet said at 11:32 Dubai that the dollar index was holding in a tight range below 105.00 with US stock futures down between 0.2% and 0.5%, after Friday's surprise fall in US payrolls. Bank of England Governor Andrew Bailey speaks at 13:15 Dubai.",
@@ -374,12 +381,6 @@
    "text": "GBP/USD drifted to a low of about 1.3012 at 14:15 Dubai, then rose from 1.3015 at 15:05 to a high of about 1.3035 at 15:45, while EUR/USD rose by a similar share from about 1.0855 to 1.0866, so this was a slightly softer dollar rather than UK news, which means slightly more dirhams per pound; sterling had eased back to about 1.3023 by 16:35 Dubai. No report read names a cause for the afternoon move, and no UK or US figure was due. The dollar remains supported overall, with the 10-year Treasury yield holding around 5.07% after three days of rises and markets pricing about an 88% chance of a Fed rise this month according to Trading Economics, and ING's Francesco Pesole told Investing.com that fighting the dollar while short-dated US rates are rising remains difficult; the next US figure is private payrolls (ADP) at 17:15 Dubai, where a weaker number would tend to mean more dirhams per pound.",
    "t": "2026-12-02T12:39:50Z",
    "rate": 1.30245
-  },
-  {
-   "title": "Sterling has edged up in a quiet London morning",
-   "text": "GBP/USD has moved in a narrow band between about 1.3011 and 1.3023 since 07:40 Dubai and was about 1.3021 at 12:38 Dubai, a small rise that leaves it close to the 1.3000 level and near a 20-month low. No report read names a cause for the morning's small gain, and no UK figure was due. The dollar stays supported by Tuesday's jump in US yields, with the 10-year Treasury near 5.07% and the 2-year near 4.85% according to Saxo, by markets pricing a Fed rise next week and two more before June, and by Brent crude at $95.50 (about £73.35) after tanker attacks near the Strait of Hormuz; the next US figure is private payrolls (ADP) at 17:15 Dubai, where a weaker number would tend to mean more dirhams per pound.",
-   "t": "2026-12-02T08:39:29Z",
-   "rate": 1.30211
   }
  ]
 }
