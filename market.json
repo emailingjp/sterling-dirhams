@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:39:16Z",
+ "updated": "2026-12-08T10:39:05Z",
  "headline": "Sterling is about 1.2980 dollars early on Tuesday, a shade below 1.30 and close to where it was last night, in quiet trading before the Fed's decision on Wednesday. A quarter point Fed rise is widely expected, so the week turns on what the Fed signals about rises after that, on Thursday's US inflation figures and, for the pound, on the Bank of England's decision on 17 December.",
  "drivers": [
   {
@@ -33,6 +33,12 @@
  ],
  "watch": "No major US or UK figure is due on Tuesday; the 10-year Treasury auction in the evening Dubai time is the day's test for US yields. The Fed's decision comes on Wednesday 9 December at 23:00 Dubai, with a quarter point rise expected, and US inflation follows on Thursday at 17:30 Dubai, forecast at 3.7% a year; a softer result, or any Fed hint that rises will slow, would tend to weaken the dollar and so help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "GBP/USD Trades Near 1.3000 as Markets Await Fed Rate Decision",
+   "site": "FinScans",
+   "url": "https://finscans.com/news/2026/12/08/gbpusd-trades-near-13000-as-markets-await-fed-rate-decision",
+   "date": "8 Dec"
+  },
   {
    "title": "Pound to Dollar Forecast: GBP Steady at 1.2987 as Markets Await Fed",
    "site": "Currency News",
@@ -97,12 +103,6 @@
    "title": "Modernising UK financial markets: from experimentation to adoption, speech by Andrew Bailey",
    "site": "Bank of England",
    "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
-   "date": "7 Dec"
-  },
-  {
-   "title": "Markets price a December BoE hike, economists don't: can Bailey settle it?",
-   "site": "investingLive",
-   "url": "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/",
    "date": "7 Dec"
   }
  ],
@@ -229,8 +229,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-08T08:39:16Z",
+ "calendarUpdated": "2026-12-08T10:39:05Z",
  "feed": [
+  {
+   "title": "Sterling has edged back up to 1.30",
+   "text": "Kraken's price for GBP/USD rose from about 1.2980 at 12:40 Dubai to 1.2991 by 13:20, then from 1.2987 at 14:00 to a high of 1.3004 at 14:25, and stood near 1.3000 at 14:38, so there are slightly more dirhams per pound than at midday. EUR/USD fell from about 1.0853 to 1.0842 over the first part of the rise and only firmed a little, to 1.0851, after 14:00, so most of the gain was a firmer pound rather than a weaker dollar, but no report read names a cause. FinScans reported on 8 December that BNY Mellon sees a risk the Fed signals a less firm path on Wednesday than markets price, which would weaken the dollar, though a quarter point rise itself is widely expected.",
+   "t": "2026-12-08T10:39:05Z",
+   "rate": 1.29991
+  },
   {
    "title": "Sterling has swung in a narrow range as London opens",
    "text": "Kraken's price for GBP/USD dipped to about 1.2974 at 09:10 Dubai, climbed to 1.2996 between 11:55 and 12:15 as London trading began, then eased back to about 1.2981 by 12:35, so the number of dirhams per pound is little changed since this morning. EUR/USD fell over the same London opening minutes, from about 1.0870 to 1.0855, so the brief rise was a firmer pound rather than a weaker dollar, but no report read names a cause for it. The reports read this morning still describe a market waiting for Wednesday's Fed decision, with a quarter point rise widely expected, while markets price an almost 90% chance of a Bank of England rise next week, which supports the pound.",
@@ -374,13 +380,6 @@
    "text": "GBP/USD rose steadily from about 1.2965 at 13:40 Dubai to about 1.2985 by 14:38, while EUR/USD rose from about 1.0816 to 1.0826, a slightly smaller share, so this was mainly a softer dollar with the pound a little firmer, which means slightly more dirhams per pound. No report read names a single cause; Investing.com's live quotes at about 14:45 Dubai showed Brent crude down 1.75% at $93.66 (about £72) and the US 10-year Treasury yield down to 5.03%, and Reuters reported the yen firmer ahead of a call between Japan's finance minister and the US Treasury Secretary at about 18:00 Dubai, which has raised talk of Japanese action to support the yen. Cheaper oil and lower US yields tend to weaken the dollar.",
    "t": "2026-12-03T10:39:56Z",
    "rate": 1.29831
-  },
-  {
-   "title": "UK services growth was stronger than first estimated",
-   "text": "The final S&P Global survey put UK services at 53.3 in November, a nine-month high, against a first estimate of 52.0, with firms' price rises the slowest since July, according to Reuters as summarised by PiQ. Stronger UK activity tends to support the pound, but softer price pressures may ease the Bank of England's concern before its 17 December decision, and GBP/USD jumped briefly from 1.2965 at 13:31 Dubai to a high of about 1.2984 within two minutes before settling back near 1.2966. Earlier, at 13:00 Dubai, GBP/USD fell from about 1.2967 to 1.2952 in five minutes while EUR/USD fell by a smaller share, from about 1.0818 to 1.0810, so the dollar firmed broadly with the pound slightly softer; no report read names a cause for that dip.",
-   "when": "2026-12-03T09:30:00Z",
-   "t": "2026-12-03T09:39:55Z",
-   "rate": 1.29649
   }
  ]
 }
