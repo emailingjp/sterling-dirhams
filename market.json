@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:38:58Z",
+ "updated": "2026-12-08T16:39:15Z",
  "headline": "Sterling is about 1.2980 dollars early on Tuesday, a shade below 1.30 and close to where it was last night, in quiet trading before the Fed's decision on Wednesday. A quarter point Fed rise is widely expected, so the week turns on what the Fed signals about rises after that, on Thursday's US inflation figures and, for the pound, on the Bank of England's decision on 17 December.",
  "drivers": [
   {
@@ -33,6 +33,18 @@
  ],
  "watch": "No major US or UK figure is due on Tuesday; the 10-year Treasury auction in the evening Dubai time is the day's test for US yields. The Fed's decision comes on Wednesday 9 December at 23:00 Dubai, with a quarter point rise expected, and US inflation follows on Thursday at 17:30 Dubai, forecast at 3.7% a year; a softer result, or any Fed hint that rises will slow, would tend to weaken the dollar and so help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "Treasury yields hold steady as Fed begins final 2026 policy meeting",
+   "site": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/71013",
+   "date": "8 Dec"
+  },
+  {
+   "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
+   "site": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/dollar-aud-euro-federal-reserve-forex.html",
+   "date": "8 Dec"
+  },
   {
    "title": "Treasury yields are little changed ahead of Fed's December meeting",
    "site": "CNBC",
@@ -90,18 +102,6 @@
    "site": "CNBC",
    "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
    "date": "7 Dec"
-  },
-  {
-   "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
-   "site": "CNBC",
-   "url": "https://www.cnbc.com/amp/2026/12/07/treasury-yields-bonds-fed.html",
-   "date": "7 Dec"
-  },
-  {
-   "title": "European market wrap: dollar slips, stocks find little comfort",
-   "site": "FXBrokerTrust",
-   "url": "https://www.fxbrokertrust.com/insights/european-market-wrap-dollar-slips-stocks-find-little-comfort",
-   "date": "7 Dec"
   }
  ],
  "calendar": [
@@ -115,6 +115,17 @@
    "previous": "",
    "good": "A firm tone on rates",
    "why": "Talk of Bank of England rises lifts the pound."
+  },
+  {
+   "t": "2026-12-08T14:30:00Z",
+   "ccy": "USD",
+   "impact": "Medium",
+   "name": "US: Treasury Sec Bessent Speaks",
+   "title": "Treasury Sec Bessent Speaks",
+   "forecast": "",
+   "previous": "",
+   "good": "A cautious tone on further rises",
+   "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   },
   {
    "t": "2026-12-09T19:00:00Z",
@@ -227,8 +238,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-08T14:38:58Z",
+ "calendarUpdated": "2026-12-08T16:39:15Z",
  "feed": [
+  {
+   "title": "The dollar has weakened again and sterling is above 1.30",
+   "text": "Kraken's price for GBP/USD rose from about 1.2984 at 19:30 Dubai to a high of 1.3010 at 20:00, and stood near 1.3004 at 20:35, so there are slightly more dirhams per pound than at teatime. EUR/USD rose over the same half hour from about 1.0841 to 1.0867, so this was a softer dollar rather than a firmer pound, but no report read names a cause for the move. The Fed began its two day meeting on Tuesday, with markets pricing a 95% chance of a quarter point rise when it ends on Wednesday at 23:00 Dubai, and the 10-year Treasury sale at 22:00 Dubai tonight is the next test for US yields and the dollar.",
+   "t": "2026-12-08T16:39:15Z",
+   "rate": 1.30035
+  },
   {
    "title": "The dollar has eased and sterling is back at 1.30",
    "text": "Kraken's price for GBP/USD rose from about 1.2987 at 16:40 Dubai to a high of 1.3003 at 18:35 and stood near 1.3000 at 18:38, so there are slightly more dirhams per pound than this afternoon. EUR/USD rose over the same two hours from about 1.0839 to 1.0857, so this was a softer dollar rather than a firmer pound, but no report read names a cause. CNBC described US Treasury yields as little changed on 8 December, with markets pricing a 95% chance of a quarter point Fed rise on Wednesday, and the $39 billion (about £30 billion) 10-year Treasury sale at 22:00 Dubai remains the next test for US yields and the dollar.",
@@ -370,13 +387,6 @@
    "text": "GBP/USD fell from about 1.2980 at 20:05 Dubai to about 1.2965 by 20:35, while EUR/USD fell from about 1.0824 to 1.0810, a similar share, so this was a broadly firmer dollar rather than a weaker pound, which means slightly fewer dirhams per pound. No report read names a cause for this particular move; it follows the dollar index touching 105.10 earlier in the day, its highest in 21 months, as markets keep expecting a Fed rise on 9 December.",
    "t": "2026-12-03T16:39:25Z",
    "rate": 1.29666
-  },
-  {
-   "title": "US services growth beat forecasts but the dollar barely moved",
-   "text": "The ISM survey put US services at 55.8 in November against about 54.5 expected and 54.5 in October, with new orders up at 61.9, though prices paid eased to 68.5 from 73.0 and employment slipped back below 50. Stronger US activity usually supports the dollar and the case for Fed rises, which means fewer dirhams per pound, but GBP/USD instead edged up from about 1.2974 just before 19:00 Dubai to 1.2985 by 19:11 and settled near 1.2980, while EUR/USD rose by a similar share, and no report read names a cause for that small easing in the dollar. A single Kraken price of 1.3100 at 18:45 Dubai was one isolated trade, with the next minute back at about 1.2969, so it was not a real move in the market.",
-   "when": "2026-12-03T15:00:00Z",
-   "t": "2026-12-03T15:39:35Z",
-   "rate": 1.29807
   }
  ]
 }
