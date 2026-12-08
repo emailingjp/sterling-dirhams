@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:39:10Z",
+ "updated": "2026-12-08T14:38:58Z",
  "headline": "Sterling is about 1.2980 dollars early on Tuesday, a shade below 1.30 and close to where it was last night, in quiet trading before the Fed's decision on Wednesday. A quarter point Fed rise is widely expected, so the week turns on what the Fed signals about rises after that, on Thursday's US inflation figures and, for the pound, on the Bank of England's decision on 17 December.",
  "drivers": [
   {
@@ -34,16 +34,20 @@
  "watch": "No major US or UK figure is due on Tuesday; the 10-year Treasury auction in the evening Dubai time is the day's test for US yields. The Fed's decision comes on Wednesday 9 December at 23:00 Dubai, with a quarter point rise expected, and US inflation follows on Thursday at 17:30 Dubai, forecast at 3.7% a year; a softer result, or any Fed hint that rises will slow, would tend to weaken the dollar and so help someone selling pounds for dirhams.",
  "sources": [
   {
-   "name": "CNBC, Treasury yields little changed ahead of Fed's December meeting, 8 December 2026",
-   "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+   "title": "Treasury yields are little changed ahead of Fed's December meeting",
+   "site": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+   "date": "8 Dec"
+  },
+  {
+   "title": "Kraken public GBP/USD and EUR/USD prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5",
+   "date": "8 Dec"
   },
   {
    "name": "Saxo, Market Quick Take, 8 December 2026",
    "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--risk-sentiment-trying-to-recover-from-tuesday-dip--8-december-2026-08122026"
-  },
-  {
-   "name": "Kraken public GBP/USD and EUR/USD prices, 8 December 2026",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5"
   },
   {
    "title": "GBP/USD Trades Near 1.3000 as Markets Await Fed Rate Decision",
@@ -223,8 +227,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-08T12:39:10Z",
+ "calendarUpdated": "2026-12-08T14:38:58Z",
  "feed": [
+  {
+   "title": "The dollar has eased and sterling is back at 1.30",
+   "text": "Kraken's price for GBP/USD rose from about 1.2987 at 16:40 Dubai to a high of 1.3003 at 18:35 and stood near 1.3000 at 18:38, so there are slightly more dirhams per pound than this afternoon. EUR/USD rose over the same two hours from about 1.0839 to 1.0857, so this was a softer dollar rather than a firmer pound, but no report read names a cause. CNBC described US Treasury yields as little changed on 8 December, with markets pricing a 95% chance of a quarter point Fed rise on Wednesday, and the $39 billion (about £30 billion) 10-year Treasury sale at 22:00 Dubai remains the next test for US yields and the dollar.",
+   "t": "2026-12-08T14:38:58Z",
+   "rate": 1.29974
+  },
   {
    "title": "The dollar has firmed in the early afternoon",
    "text": "Kraken's price for GBP/USD slipped from about 1.3008 at 15:05 Dubai to 1.2982 by 15:55, then held between 1.2978 and 1.2990 to 16:35, so there are slightly fewer dirhams per pound than at lunchtime. EUR/USD fell over the same hour from about 1.0852 to 1.0834, so this was a firmer dollar rather than a weaker pound, but no report read names a cause. CNBC put the US 10-year yield a shade higher at 5.012% at 11:19 Dubai, with markets pricing a 95% chance of a quarter point Fed rise on Wednesday; higher US yields tend to support the dollar, and the $39 billion (about £30 billion) 10-year Treasury sale at 22:00 Dubai is the next test for them.",
@@ -367,13 +377,6 @@
    "when": "2026-12-03T15:00:00Z",
    "t": "2026-12-03T15:39:35Z",
    "rate": 1.29807
-  },
-  {
-   "title": "Sterling has slipped again as the dollar firms before US data",
-   "text": "GBP/USD fell from about 1.2986 at 17:08 Dubai to a low of about 1.2969 by 17:23, while EUR/USD fell from about 1.0820 to 1.0811, a smaller share, so this was mainly a firmer dollar with the pound a little weaker, which means slightly fewer dirhams per pound. No report read names a cause for the fall, which came before the 17:30 Dubai US figures; FXStreet described the dollar as mostly firmer on the day, with sterling at new lows for the year. ChainCatcher then reported US weekly jobless claims at 181,000 against 195,000 expected, a sign of a firm US job market that tends to support the dollar, but GBP/USD barely moved on the release and held near 1.2972.",
-   "when": "2026-12-03T13:30:00Z",
-   "t": "2026-12-03T13:40:15Z",
-   "rate": 1.2975
   }
  ]
 }
