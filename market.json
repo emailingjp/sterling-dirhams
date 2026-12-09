@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:39:14Z",
+ "updated": "2026-12-09T17:39:05Z",
  "headline": "Sterling is about 1.3018 dollars early on Wednesday, a little above 1.30 after three days of small gains, with the market waiting for the Fed's decision at 23:00 Dubai tonight. A quarter point Fed rise is almost fully priced, so the dollar's next move turns on what the Fed signals about January and beyond, then on Thursday's US inflation figures and the Bank of England's decision on 17 December.",
  "drivers": [
   {
@@ -34,20 +34,20 @@
  "watch": "The Fed's decision comes tonight, Wednesday 9 December, at 23:00 Dubai with new projections, and Chair Kevin Warsh's press conference follows at 23:30; a quarter point rise is expected, and any hint that rises will slow after that would tend to weaken the dollar and so help someone selling pounds for dirhams. US inflation follows on Thursday at 17:30 Dubai, forecast at 3.7% a year with core at 2.9%, and a softer result would help in the same way.",
  "sources": [
   {
+   "title": "Reuters via Investing.com: Sterling eyes fourth straight day of gains ahead of Fed rate call, 9 December 2026",
+   "url": "https://za.investing.com/news/economy-news/sterling-eyes-fourth-straight-day-of-gains-ahead-of-fed-rate-call-4619556"
+  },
+  {
+   "title": "Kraken public GBP/USD minute prices",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1"
+  },
+  {
    "name": "TMGM (FXStreet): US Dollar consolidates below 21-month high as Fed decision looms, 9 December 2026",
    "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/us-dollar-consolidates-below-21-month-high-as-fed-decision-looms-202612091505"
   },
   {
    "name": "CNBC (Reuters): Dollar holds firm ahead of expected Fed hike, 9 December 2026",
    "url": "https://www.cnbc.com/amp/2026/12/09/dollar-kiwi-federal-reserve-forex-rate.html"
-  },
-  {
-   "name": "Kraken public GBP/USD and EUR/USD minute prices",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1"
-  },
-  {
-   "title": "Sterling eyes fourth straight day of gains ahead of Fed rate call (Reuters, via Investing.com), 9 December 2026",
-   "url": "https://za.investing.com/news/economy-news/sterling-eyes-fourth-straight-day-of-gains-ahead-of-fed-rate-call-4619556"
   },
   {
    "title": "Kraken GBP/USD and EUR/USD five-minute prices, 9 December 2026",
@@ -230,8 +230,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-09T15:39:14Z",
+ "calendarUpdated": "2026-12-09T17:39:05Z",
  "feed": [
+  {
+   "title": "Sterling has drifted a little lower before the Fed",
+   "text": "Kraken's price for GBP/USD dipped from about 1.3046 at 19:39 Dubai to 1.3039 at 19:50, rose to about 1.3049 at 19:56 and then eased to about 1.3036 by 21:05, standing near 1.3041 at 21:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD slipped over the same hours from about 1.0881 to 1.0865, so this was a slightly firmer dollar rather than a weaker pound, but no report read names a cause. Reuters said on Wednesday that a quarter point Fed rise is largely priced and unlikely to give the dollar much fresh impetus, so the next move is likely to come with the decision at 23:00 Dubai and the press conference at 23:30.",
+   "t": "2026-12-09T17:39:05Z",
+   "rate": 1.30407
+  },
   {
    "title": "Sterling jumped and then gave the gain back",
    "text": "Kraken's price for GBP/USD dipped to about 1.3043 at 19:02 Dubai, rose to 1.3059 by 19:12 and had drifted back to about 1.3047 by 19:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD rose and fell in step, from about 1.0869 to 1.0887 and back to 1.0881, so this was the dollar moving rather than the pound, but no report read names a cause. FXStreet, republished by TMGM on 9 December, described the dollar as trading with a mild negative bias and traders staying on the sidelines before the Fed's decision at 23:00 Dubai, with the 10-year US Treasury yield down 5 basis points at 4.97% and a quarter point rise fully priced.",
@@ -372,12 +378,6 @@
    "when": "2026-12-04T15:00:00Z",
    "t": "2026-12-04T15:39:39Z",
    "rate": 1.29886
-  },
-  {
-   "title": "The dollar has won back part of its fall after the jobs report",
-   "text": "After the jump on the weak US jobs report, GBP/USD eased from about 1.3004 at 17:39 Dubai to about 1.2975 by 18:24 and stood near 1.2986 at 18:38, while EUR/USD slipped from about 1.0850 to 1.0815, so the dollar firmed across the board and there are slightly fewer dirhams per pound than at the peak. The Fly reported at 18:25 Dubai that the dollar index had trimmed its losses to 104.98, down 0.1% on the day, after sliding as far as 104.65, and that markets still expect a Fed rise next week while scaling back bets on rises next year; no report read names a specific trigger for the recovery. GBP/USD is still above where it stood before the 17:30 Dubai release.",
-   "t": "2026-12-04T14:39:44Z",
-   "rate": 1.29872
   }
  ]
 }
