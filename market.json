@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:39:13Z",
+ "updated": "2026-12-09T08:39:21Z",
  "headline": "Sterling is about 1.3018 dollars early on Wednesday, a little above 1.30 after three days of small gains, with the market waiting for the Fed's decision at 23:00 Dubai tonight. A quarter point Fed rise is almost fully priced, so the dollar's next move turns on what the Fed signals about January and beyond, then on Thursday's US inflation figures and the Bank of England's decision on 17 December.",
  "drivers": [
   {
@@ -33,6 +33,12 @@
  ],
  "watch": "The Fed's decision comes tonight, Wednesday 9 December, at 23:00 Dubai with new projections, and Chair Kevin Warsh's press conference follows at 23:30; a quarter point rise is expected, and any hint that rises will slow after that would tend to weaken the dollar and so help someone selling pounds for dirhams. US inflation follows on Thursday at 17:30 Dubai, forecast at 3.7% a year with core at 2.9%, and a softer result would help in the same way.",
  "sources": [
+  {
+   "title": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
+   "site": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190",
+   "date": "9 Dec"
+  },
   {
    "title": "British Pound faces downside as US Dollar gains ahead of Fed rate decision",
    "site": "FXStreet via TMGM",
@@ -96,12 +102,6 @@
   {
    "name": "Saxo, Market Quick Take, 8 December 2026",
    "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--risk-sentiment-trying-to-recover-from-tuesday-dip--8-december-2026-08122026"
-  },
-  {
-   "title": "GBP/USD Trades Near 1.3000 as Markets Await Fed Rate Decision",
-   "site": "FinScans",
-   "url": "https://finscans.com/news/2026/12/08/gbpusd-trades-near-13000-as-markets-await-fed-rate-decision",
-   "date": "8 Dec"
   }
  ],
  "calendar": [
@@ -238,8 +238,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-09T06:39:13Z",
+ "calendarUpdated": "2026-12-09T08:39:21Z",
  "feed": [
+  {
+   "title": "Sterling has edged back up since the London open",
+   "text": "Kraken's price for GBP/USD rose from about 1.3000 at 10:45 Dubai to about 1.3024 at 12:30, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same hours from about 1.0851 to 1.0859, so part of the move was a slightly softer dollar and part a firmer pound. No report found this morning names a cause; the market is waiting for the Fed's decision at 23:00 Dubai, with a quarter point rise almost fully priced.",
+   "t": "2026-12-09T08:39:21Z",
+   "rate": 1.30239
+  },
   {
    "title": "The dollar has firmed a little this morning",
    "text": "Kraken's price for GBP/USD eased from about 1.3019 at 07:30 Dubai to 1.3004 at 10:35, giving back the overnight gain, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same hours from about 1.0863 to 1.0853, so this was mostly a firmer dollar rather than a weaker pound, but no report read names a cause. An FXStreet report republished by TMGM on 9 December described traders as waiting on the sidelines before the Fed's decision at 23:00 Dubai tonight, with markets pricing about a 95% chance of a quarter point rise and a 68% chance of another in January, which keeps the dollar supported.",
@@ -381,12 +387,6 @@
    "text": "GBP/USD fell from about 1.2945 at 12:44 Dubai to about 1.2923 by 13:00, then settled near 1.2925, while EUR/USD fell from about 1.0808 to 1.0798, a smaller share, so this was mainly a firmer dollar with the pound a little weaker as well, which means slightly fewer dirhams per pound. ING reported at 12:51 Dubai that US share futures were down about 1% after reports that OpenAI's November revenue fell 20% short of its internal targets, and that the dollar, the yen and the Swiss franc all gained as investors moved into safer currencies. No UK figure was out at the time, and traders are still waiting for the US jobs report at 17:30 Dubai.",
    "t": "2026-12-04T09:40:00Z",
    "rate": 1.29253
-  },
-  {
-   "title": "Sterling has edged back up as the dollar eases before the jobs report",
-   "text": "GBP/USD rose from about 1.2935 at 12:15 Dubai to about 1.2952 by 12:25, briefly touching 1.2954, then settled near 1.2949, while EUR/USD rose from about 1.0802 to 1.0812, a slightly smaller share, so this was mainly a softer dollar, which means slightly more dirhams per pound. No report read names a cause for this particular move and no UK or US figure was out; Investing.com reported Brent crude down 1.2% at $91.78 (about £71) a barrel on Friday morning as lower oil eased Middle East supply fears, and cheaper oil tends to weaken the dollar. Traders are waiting for the US jobs report at 17:30 Dubai.",
-   "t": "2026-12-04T08:39:48Z",
-   "rate": 1.29469
   }
  ]
 }
