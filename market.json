@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T15:39:24Z",
- "headline": "Sterling is about 1.3035 dollars early on Thursday, a little lower overnight as the dollar held its gains from the Fed's quarter point rise and its signal of two more rises in 2027. The next test is the US inflation figure at 17:30 Dubai today, then the Bank of England's decision on 17 December.",
+ "updated": "2026-12-10T16:39:11Z",
+ "headline": "Sterling is about 1.2940 dollars on Thursday evening, down from about 1.3035 in the morning, as the dollar firmed after US inflation figures that matched forecasts and left the Fed's plan for two more rises in 2027 in place. The next tests are UK growth figures on Friday at 11:00 Dubai and the Bank of England's decision on 17 December.",
  "drivers": [
   {
    "title": "The Fed",
@@ -30,6 +30,12 @@
  "watch": "UK growth for October comes on Friday 11 December at 11:00 Dubai, forecast at 0.1% on the month; a stronger result would make a Bank of England rise more likely and so tend to help someone selling pounds for dirhams. The Bank of England decides on Thursday 17 December, and a rise there would tend to support the pound.",
  "sources": [
   {
+   "title": "Kraken public GBP/USD and EUR/USD minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
+   "date": "10 Dec"
+  },
+  {
    "title": "Dollar firms as markets absorb Fed and CPI, ready for a breakout?",
    "site": "ActionForex",
    "url": "https://www.actionforex.com/action-insight/market-overview/663732-dollar-firms-as-markets-absorb-fed-and-cpi-ready-for-a-breakout/",
@@ -39,12 +45,6 @@
    "title": "US CPI inflation holds steady at 3.7% in November as anticipated",
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930",
-   "date": "10 Dec"
-  },
-  {
-   "title": "GBP/USD and EUR/USD one minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
    "date": "10 Dec"
   },
   {
@@ -236,8 +236,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-10T15:39:24Z",
+ "calendarUpdated": "2026-12-10T16:39:11Z",
  "feed": [
+  {
+   "title": "Sterling has dipped and partly recovered as the dollar firmed",
+   "text": "Kraken's price for GBP/USD fell from about 1.2953 at 19:44 Dubai to 1.2930 at 20:00, recovered to about 1.2948 by 20:12 and stood near 1.2941 at 20:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0795 to 1.0779 and then recovered to about 1.0790, so this was a broadly firmer dollar rather than a weaker pound. No report read names a cause for the fall between 19:45 and 20:00 Dubai.",
+   "t": "2026-12-10T16:39:11Z",
+   "rate": 1.29449
+  },
   {
    "title": "Sterling has held near its low as the dollar keeps its gains",
    "text": "Kraken's price for GBP/USD has stayed between about 1.2945 and 1.2961 since the fall to 1.2950 at 18:39 Dubai, and stood near 1.2953 at 19:36, so there are about as many dirhams per pound as at the last update; EUR/USD slipped from about 1.0798 to 1.0793 over the same hour. ActionForex said on Thursday that markets now put the chance of a Fed rise in January at about 80.4%, up from about 75.8% before the US inflation figure, with the dollar index up about 0.4% on the day near 105. Firmer bets on another Fed rise keep US interest rates attractive and support the dollar, which means fewer dirhams per pound; no report read names a separate cause for the drop between 18:30 and 18:39 Dubai.",
@@ -378,12 +384,6 @@
    "text": "Overnight trading was quiet: Kraken's price for GBP/USD held between about 1.2977 and 1.3000 from midnight Dubai, eased from 1.2990 at 04:00 to 1.2977 by 06:00, and stood at 1.2979 at 07:30, so the number of dirhams per pound is little changed since last night. FXStreet put the drift down to caution before Wednesday's Fed decision, where a quarter point rise is widely expected, while a firm warning last week from Bank of England policymaker Megan Greene that the Bank is behind the curve on inflation keeps markets pricing an almost 90% chance of a UK rise next week, which supports the pound. Brent crude fell for a fourth session to $89.34 (about £69) a barrel, its lowest since 24 November, as signs of surplus supply outweighed further attacks on tankers in the Strait of Hormuz; cheaper oil takes a little support away from the dollar.",
    "t": "2026-12-08T03:39:34Z",
    "rate": 1.29785
-  },
-  {
-   "title": "Sterling has held a narrow range through the New York afternoon",
-   "text": "Kraken's price for GBP/USD has moved only between 1.2985 and 1.3001 since 19:39 Dubai, touching its high near 22:30 Dubai and standing at 1.2988 at 23:38, so the number of dirhams per pound is little changed. FXEmpire put the dollar's slight easing down to traders taking profits before Wednesday's Fed decision, with US 10-year yields slipping just below 5.00% and CME FedWatch pricing a 94.9% chance of a quarter point rise. With the Fed largely priced, the next tests for the dollar are the 10-year Treasury auction of $39 billion (about £30 billion) on Tuesday and the Fed's signals on Wednesday.",
-   "t": "2026-12-07T19:39:02Z",
-   "rate": 1.29878
   }
  ]
 }
