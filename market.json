@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:38:58Z",
+ "updated": "2026-12-10T12:39:06Z",
  "headline": "Sterling is about 1.3035 dollars early on Thursday, a little lower overnight as the dollar held its gains from the Fed's quarter point rise and its signal of two more rises in 2027. The next test is the US inflation figure at 17:30 Dubai today, then the Bank of England's decision on 17 December.",
  "drivers": [
   {
@@ -29,6 +29,12 @@
  ],
  "watch": "US inflation for November comes today, Thursday 10 December, at 17:30 Dubai, forecast at 3.7% a year; a softer result would tend to weaken the dollar and so help someone selling pounds for dirhams, while a hotter one would back the Fed's plan for more rises. The Bank of England decides on Thursday 17 December, and a rise there would tend to support the pound.",
  "sources": [
+  {
+   "title": "Pound Sterling Price News and Forecast: GBP extends reversal below 1.3030",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/pound-sterling-price-news-and-forecast-gbp-extends-reversal-below-13030-202612101144",
+   "date": "10 Dec"
+  },
   {
    "title": "United States Dollar Index holds ground ahead of CPI inflation data",
    "site": "FXStreet",
@@ -94,10 +100,6 @@
    "site": "Al Jazeera",
    "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
    "date": "9 Dec"
-  },
-  {
-   "title": "Reuters via Investing.com: Sterling eyes fourth straight day of gains ahead of Fed rate call, 9 December 2026",
-   "url": "https://za.investing.com/news/economy-news/sterling-eyes-fourth-straight-day-of-gains-ahead-of-fed-rate-call-4619556"
   }
  ],
  "calendar": [
@@ -234,8 +236,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-10T10:38:58Z",
+ "calendarUpdated": "2026-12-10T12:39:06Z",
  "feed": [
+  {
+   "title": "Sterling has slipped as the dollar firmed before US inflation",
+   "text": "Kraken's price for GBP/USD eased from about 1.3031 at 14:30 Dubai to 1.3011 at 16:00, then recovered to about 1.3017 by 16:35, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0867 to 1.0855, so this was mostly a slightly firmer dollar rather than a weaker pound. FXStreet said on Thursday that cautious markets and the Fed's rate rise on Wednesday were giving the dollar a modest lift, with no UK figures today to support the pound, as traders wait for US inflation at 17:30 Dubai, forecast at 3.7% a year.",
+   "t": "2026-12-10T12:39:06Z",
+   "rate": 1.30161
+  },
   {
    "title": "Sterling rose a little and then eased back",
    "text": "Kraken's price for GBP/USD rose from about 1.3022 at 13:36 Dubai to 1.3040 at 14:18, then eased to about 1.3029 by 14:33, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same stretch from about 1.0859 to 1.0865, so this was mostly a slightly softer dollar rather than a firmer pound, but no report read names a cause. FXStreet said on Thursday that the dollar index was little changed as traders waited for the US inflation figure at 17:30 Dubai, forecast at 3.7% a year.",
@@ -376,12 +384,6 @@
    "when": "2026-12-07T09:15:00Z",
    "t": "2026-12-07T09:39:19Z",
    "rate": 1.29998
-  },
-  {
-   "title": "Sterling has edged back above 1.30 as London opens",
-   "text": "Kraken's price for GBP/USD climbed steadily from 1.2989 at 12:00 Dubai, as London trading began, to 1.3000 by 12:10 and about 1.3009 by 12:38, while EUR/USD rose from about 1.0821 to 1.0844 over the same hour, so the dollar softened across the board and there are slightly more dirhams per pound. No report read names a cause for the move; FXStreet said at 11:32 Dubai that the dollar index was holding in a tight range below 105.00 with US stock futures down between 0.2% and 0.5%, after Friday's surprise fall in US payrolls. Bank of England Governor Andrew Bailey speaks at 13:15 Dubai.",
-   "t": "2026-12-07T08:39:13Z",
-   "rate": 1.30069
   }
  ]
 }
