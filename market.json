@@ -1,38 +1,58 @@
 {
- "updated": "2026-12-09T19:39:31Z",
- "headline": "Sterling is about 1.30 dollars late on Wednesday after the Fed raised rates by a quarter point and its officials pencilled in two more rises for 2027, which briefly pushed the pound down to about 1.2970. The next tests are Thursday's US inflation figures and the Bank of England's decision on 17 December.",
+ "updated": "2026-12-10T03:39:48Z",
+ "headline": "Sterling is about 1.3035 dollars early on Thursday, a little lower overnight as the dollar held its gains from the Fed's quarter point rise and its signal of two more rises in 2027. The next test is the US inflation figure at 17:30 Dubai today, then the Bank of England's decision on 17 December.",
  "drivers": [
   {
    "title": "The Fed",
-   "text": "The Fed raised its range by a quarter point to 4.00% to 4.25% on 9 December by a 12 to 0 vote, its second rise this year. Its new projections put the median rate at 4.6% at the end of 2027, against 4.1% in September, which implies two more quarter point rises next year; the 2028 median rose to 4.1% from 3.9%. Expected Fed rises support the dollar, which means fewer dirhams per pound."
+   "text": "The Fed raised its range by a quarter point to 4.00% to 4.25% on 9 December by a 12 to 0 vote, its second rise this year, and its officials' median projection of 4.6% at the end of 2027 implies two more quarter point rises next year. Chair Kevin Warsh said inflation remains elevated but is not deteriorating, and that the Fed is not behind the curve. Expected Fed rises support the dollar, which means fewer dirhams per pound."
   },
   {
-   "title": "US bond yields and the strong dollar",
-   "text": "The US 10-year Treasury yield was about 5.03% on Tuesday 8 December, according to CNBC, and Tuesday's 10-year sale met strong demand at 4.977%. The dollar index was 104.83 on Tuesday, close to the 105.10 reached last week, its highest since March 2025, and FXStreet reported on 9 December that sterling is heading for its steepest yearly fall against the dollar since 2022. High US yields draw money into the dollar; a 30-year Treasury sale of $22 billion (about £17 billion) follows on Thursday."
+   "title": "US bond yields and the dollar",
+   "text": "CNBC reported that Treasury yields fell broadly after the decision, which it called unusual after a rate rise, and US shares closed flat after falling more than 1% during the afternoon. The dollar index was about 104.6 on Thursday morning according to Trading Economics, close to last week's 105.10, its highest since March 2025. High US yields draw money into the dollar; a 30-year Treasury sale of $22 billion (about £17 billion) follows today."
   },
   {
    "title": "Oil and the Gulf",
-   "text": "Brent crude was $90.64 (about £70) a barrel at 05:24 Dubai on Wednesday, little changed after four straight falls, according to Investing.com. Iran's Revolutionary Guards said several tankers struck naval mines in the Strait of Hormuz and a Qatari LNG tanker was hit by a projectile, while industry figures showed US crude stocks rising by 2.23 million barrels against 1.5 million expected. Dearer oil and Gulf tension tend to lift the dollar as a safe haven, while a supply surplus works the other way."
+   "text": "Brent crude was $89.52 (about £69) a barrel on 10 December, down 0.2%, according to Trading Economics, which said signs of ample supply outweighed further attacks on tankers in the Gulf; US crude stocks rose by 2.36 million barrels, the fifth weekly build in a row, according to the EIA. Dearer oil and Gulf tension tend to lift the dollar as a safe haven, while a supply surplus works the other way."
   },
   {
    "title": "The Bank of England",
    "text": "LSEG data show about an 80% chance of a quarter point Bank of England rise to 4.25% on 17 December, according to FXStreet on 9 December, though many economists expect the Bank to wait until February. FXStreet also reported Governor Andrew Bailey as saying further rises are more likely than not if energy prices fail to fall. Expected rises support the pound."
-  },
-  {
-   "title": "The yen",
-   "text": "The yen was about 160.75 per dollar early on Monday 7 December, near the four-month low of 161.47 reached on 2 December, and the US and Japanese finance ministers agreed on 3 December to coordinate closely on currencies. Joint action to support the yen would tend to weaken the dollar more widely."
   }
  ],
  "lower": [
-  "A Fed statement, projections or press conference tonight that signal further rises in January and after, or US inflation on Thursday above the 3.7% expected, would support the dollar and mean fewer dirhams per pound.",
-  "More attacks on Gulf shipping that push oil back up, or US 10-year yields climbing further above 5%, would tend to draw money into the dollar; growing doubt about a Bank of England rise on 17 December would weigh on the pound."
+  "US inflation today above the 3.7% expected would back the Fed's plan for more rises next year, supporting the dollar and meaning fewer dirhams per pound.",
+  "More attacks on Gulf shipping that push oil back up, or US yields climbing back above 5%, would tend to draw money into the dollar; growing doubt about a Bank of England rise on 17 December would weigh on the pound."
  ],
  "higher": [
-  "A Fed hint tonight that rises will pause after December, or US inflation on Thursday below the 3.7% expected, would weaken the dollar and mean more dirhams per pound.",
+  "US inflation today below the 3.7% expected would cast doubt on the Fed's two further rises, weakening the dollar and meaning more dirhams per pound.",
   "Firm UK growth figures on Friday or firm talk from Bank of England policymakers would lift the pound, and oil continuing to fall on the supply surplus would tend to weaken the dollar."
  ],
- "watch": "US inflation comes on Thursday 10 December at 17:30 Dubai, forecast at 3.7% a year with core at 2.9%; a softer result would tend to weaken the dollar and so help someone selling pounds for dirhams, while a hotter one would back the Fed's plan for more rises. The Bank of England decides on Thursday 17 December, and a rise there would tend to support the pound.",
+ "watch": "US inflation for November comes today, Thursday 10 December, at 17:30 Dubai, forecast at 3.7% a year; a softer result would tend to weaken the dollar and so help someone selling pounds for dirhams, while a hotter one would back the Fed's plan for more rises. The Bank of England decides on Thursday 17 December, and a rise there would tend to support the pound.",
  "sources": [
+  {
+   "title": "Australian Dollar weakens below 0.6600 after Fed rate hike, traders await US CPI inflation data",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/australian-dollar-weakens-below-06600-after-fed-rate-hike-traders-await-us-cpi-inflation-data-202612100222",
+   "date": "10 Dec"
+  },
+  {
+   "title": "New Zealand Dollar holds losses below 0.5450 as Fed delivers hawkish rate hike, US CPI data eyed",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/new-zealand-dollar-holds-losses-below-05450-as-fed-delivers-hawkish-rate-hike-us-cpi-data-eyed-202612100130",
+   "date": "10 Dec"
+  },
+  {
+   "title": "Stock market today: Live updates",
+   "site": "CNBC",
+   "url": "https://cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+   "date": "9 Dec"
+  },
+  {
+   "title": "Brent crude oil",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "date": "10 Dec"
+  },
   {
    "title": "Federal Reserve issues FOMC statement",
    "site": "Federal Reserve",
@@ -70,30 +90,6 @@
   {
    "title": "Kraken GBP/USD and EUR/USD five-minute prices, 9 December 2026",
    "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5"
-  },
-  {
-   "title": "GBP/USD Forecast: Sterling Holds Above $1.30 as Fed Rate Decision Looms",
-   "site": "InvestingCube",
-   "url": "https://investingcube.com/forex/gbp-usd-forecast-sterling-holds-above-1-30-as-fed-rate-decision-looms",
-   "date": "9 Dec"
-  },
-  {
-   "title": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
-   "site": "Reuters via Investing.com",
-   "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190",
-   "date": "9 Dec"
-  },
-  {
-   "title": "British Pound faces downside as US Dollar gains ahead of Fed rate decision",
-   "site": "FXStreet via TMGM",
-   "url": "https://www.tmgm.com/en/analysis/market-news/article/british-pound-faces-downside-as-us-dollar-gains-ahead-of-fed-rate-decision-202612090055",
-   "date": "9 Dec"
-  },
-  {
-   "title": "British Pound faces downside as US Dollar gains ahead of Fed rate decision",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/british-pound-faces-downside-as-us-dollar-gains-ahead-of-fed-rate-decision-202612090055",
-   "date": "9 Dec"
   }
  ],
  "calendar": [
@@ -230,8 +226,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-09T19:39:31Z",
+ "calendarUpdated": "2026-12-10T03:39:48Z",
  "feed": [
+  {
+   "title": "The dollar has firmed overnight after the Fed's signal of more rises",
+   "text": "In Asian trading the dollar held most of its gain from the Fed's quarter point rise and its projection of two more rises in 2027, with FXStreet reporting that the hawkish stance is supporting the dollar against the Australian and New Zealand dollars. Kraken's GBP/USD eased from about 1.3048 at 03:30 Dubai to 1.3025 at 06:30 and stood near 1.3036 at 07:30, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same hours from about 1.0890 to 1.0871, so this was a firmer dollar rather than a weaker pound.",
+   "t": "2026-12-10T03:39:48Z",
+   "rate": 1.30344
+  },
   {
    "title": "The Fed has raised rates and signalled more next year",
    "text": "The Fed raised its range by a quarter point to 4.00% to 4.25%, as expected, but its new projections show the median official expecting the rate to reach 4.6% by the end of 2027, against 4.1% in September, which implies two more rises next year. A longer run of Fed rises means higher US yields and a firmer dollar, so fewer dirhams per pound: Kraken's GBP/USD fell from 1.3038 at 22:59 Dubai to 1.2970 by 23:14. It recovered to about 1.3013 by 23:38 as Chair Kevin Warsh's press conference got under way, and no report read yet explains that recovery.",
@@ -372,12 +374,6 @@
    "text": "The Wall Street Journal reported late on Friday that a US F-16 had crashed near the Strait of Hormuz and that its pilot was rescued; the Washington Post said the Pentagon suspects an Iranian missile, while President Trump said nobody yet knows whether it was hit or failed. Fresh tension in the Gulf tends to lift the dollar as a safe haven, which means fewer dirhams per pound. Kraken's weekend price for GBP/USD fell from 1.2990 at Friday's close to about 1.2955 between 02:45 and 03:15 Dubai, in thin and jumpy trading, and has held near 1.2962 since, a fall of about 0.2% that is only a guide to Monday's reopening.",
    "t": "2026-12-05T04:45:47Z",
    "rate": 1.29612
-  },
-  {
-   "title": "Sterling has edged up in quiet late Friday trading",
-   "text": "GBP/USD drifted up from about 1.2986 at 19:30 Dubai to a high near 1.3007 at 21:10, its second time above 1.30 today, and stood near 1.2997 at 21:38. No report read names a cause for this small move; it came in thin trading as London trading wound down for the weekend, with the dollar still a little weaker on the day after the US jobs report showed a fall in November payrolls and a quarter point Fed rise on 9 December still almost fully expected.",
-   "t": "2026-12-04T17:39:24Z",
-   "rate": 1.29961
   }
  ]
 }
