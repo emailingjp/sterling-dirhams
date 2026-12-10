@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:38:58Z",
+ "updated": "2026-12-10T10:38:58Z",
  "headline": "Sterling is about 1.3035 dollars early on Thursday, a little lower overnight as the dollar held its gains from the Fed's quarter point rise and its signal of two more rises in 2027. The next test is the US inflation figure at 17:30 Dubai today, then the Bank of England's decision on 17 December.",
  "drivers": [
   {
@@ -29,6 +29,12 @@
  ],
  "watch": "US inflation for November comes today, Thursday 10 December, at 17:30 Dubai, forecast at 3.7% a year; a softer result would tend to weaken the dollar and so help someone selling pounds for dirhams, while a hotter one would back the Fed's plan for more rises. The Bank of England decides on Thursday 17 December, and a rise there would tend to support the pound.",
  "sources": [
+  {
+   "title": "United States Dollar Index holds ground ahead of CPI inflation data",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/united-states-dollar-index-holds-ground-ahead-of-cpi-inflation-data-202612100208",
+   "date": "10 Dec"
+  },
   {
    "title": "GBP/USD and EUR/USD one minute prices",
    "site": "Kraken",
@@ -92,10 +98,6 @@
   {
    "title": "Reuters via Investing.com: Sterling eyes fourth straight day of gains ahead of Fed rate call, 9 December 2026",
    "url": "https://za.investing.com/news/economy-news/sterling-eyes-fourth-straight-day-of-gains-ahead-of-fed-rate-call-4619556"
-  },
-  {
-   "name": "TMGM (FXStreet): US Dollar consolidates below 21-month high as Fed decision looms, 9 December 2026",
-   "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/us-dollar-consolidates-below-21-month-high-as-fed-decision-looms-202612091505"
   }
  ],
  "calendar": [
@@ -232,8 +234,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-10T09:38:58Z",
+ "calendarUpdated": "2026-12-10T10:38:58Z",
  "feed": [
+  {
+   "title": "Sterling rose a little and then eased back",
+   "text": "Kraken's price for GBP/USD rose from about 1.3022 at 13:36 Dubai to 1.3040 at 14:18, then eased to about 1.3029 by 14:33, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same stretch from about 1.0859 to 1.0865, so this was mostly a slightly softer dollar rather than a firmer pound, but no report read names a cause. FXStreet said on Thursday that the dollar index was little changed as traders waited for the US inflation figure at 17:30 Dubai, forecast at 3.7% a year.",
+   "t": "2026-12-10T10:38:58Z",
+   "rate": 1.30313
+  },
   {
    "title": "Sterling has edged back up as the dollar eased",
    "text": "Kraken's price for GBP/USD rose from about 1.3008 at 12:39 Dubai to 1.3027 at 13:24, dipped to 1.3020 at 13:33 and stood near 1.3023 at 13:36, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same hour from about 1.0845 to 1.0859, so this was a slightly softer dollar rather than a firmer pound, but no report read names a cause. Markets are waiting for the US inflation figure at 17:30 Dubai today, forecast at 3.7% a year.",
@@ -374,12 +382,6 @@
    "text": "Kraken's price for GBP/USD climbed steadily from 1.2989 at 12:00 Dubai, as London trading began, to 1.3000 by 12:10 and about 1.3009 by 12:38, while EUR/USD rose from about 1.0821 to 1.0844 over the same hour, so the dollar softened across the board and there are slightly more dirhams per pound. No report read names a cause for the move; FXStreet said at 11:32 Dubai that the dollar index was holding in a tight range below 105.00 with US stock futures down between 0.2% and 0.5%, after Friday's surprise fall in US payrolls. Bank of England Governor Andrew Bailey speaks at 13:15 Dubai.",
    "t": "2026-12-07T08:39:13Z",
    "rate": 1.30069
-  },
-  {
-   "title": "Sterling has won back its weekend dip as the market reopens",
-   "text": "When the banks' currency market reopened at 02:00 Dubai on Monday, sterling recovered the ground it had lost in thin weekend trading after the attacks on Gulf shipping, and FXStreet reported the dollar a little softer because Friday's surprise fall in US payrolls has trimmed bets on Fed rises next year; it also reported that President Trump demanded a giant Fed rate cut in a post on Sunday. A softer dollar means more dirhams per pound. Kraken's price for GBP/USD rose from about 1.2936 at 01:45 Dubai to 1.2969 by 02:15 and 1.2982 by 03:00, and stood near 1.2980 at 07:30, close to Friday's close of about 1.2990.",
-   "t": "2026-12-07T03:39:59Z",
-   "rate": 1.29807
   }
  ]
 }
