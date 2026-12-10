@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:39:48Z",
+ "updated": "2026-12-10T08:39:31Z",
  "headline": "Sterling is about 1.3035 dollars early on Thursday, a little lower overnight as the dollar held its gains from the Fed's quarter point rise and its signal of two more rises in 2027. The next test is the US inflation figure at 17:30 Dubai today, then the Bank of England's decision on 17 December.",
  "drivers": [
   {
@@ -29,6 +29,18 @@
  ],
  "watch": "US inflation for November comes today, Thursday 10 December, at 17:30 Dubai, forecast at 3.7% a year; a softer result would tend to weaken the dollar and so help someone selling pounds for dirhams, while a hotter one would back the Fed's plan for more rises. The Bank of England decides on Thursday 17 December, and a rise there would tend to support the pound.",
  "sources": [
+  {
+   "title": "Forex Today: US Dollar stabilizes after Fed decision, focus shifts to inflation data",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-after-fed-decision-focus-shifts-to-inflation-data-202612100748",
+   "date": "10 Dec"
+  },
+  {
+   "title": "US Dollar Index Price Forecast: Holds gains above 104.50, bullish vibe remains intact",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/news/us-dollar-index-price-forecast-holds-gains-above-10450-bullish-vibe-remains-intact-202612100654",
+   "date": "10 Dec"
+  },
   {
    "title": "Australian Dollar weakens below 0.6600 after Fed rate hike, traders await US CPI inflation data",
    "site": "FXStreet",
@@ -82,14 +94,6 @@
   {
    "name": "TMGM (FXStreet): US Dollar consolidates below 21-month high as Fed decision looms, 9 December 2026",
    "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/us-dollar-consolidates-below-21-month-high-as-fed-decision-looms-202612091505"
-  },
-  {
-   "name": "CNBC (Reuters): Dollar holds firm ahead of expected Fed hike, 9 December 2026",
-   "url": "https://www.cnbc.com/amp/2026/12/09/dollar-kiwi-federal-reserve-forex-rate.html"
-  },
-  {
-   "title": "Kraken GBP/USD and EUR/USD five-minute prices, 9 December 2026",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5"
   }
  ],
  "calendar": [
@@ -226,8 +230,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-10T03:39:48Z",
+ "calendarUpdated": "2026-12-10T08:39:31Z",
  "feed": [
+  {
+   "title": "The dollar has firmed as London trading got going",
+   "text": "Kraken's price for GBP/USD slipped from about 1.3036 at 11:00 Dubai to 1.3023 at 11:30, recovered to 1.3030 and then fell from about 1.3027 at 11:55 to 1.3004 at 12:15, standing near 1.3008 at 12:35, so there are fewer dirhams per pound than at the last update. EUR/USD fell further over the same quarter hour, from about 1.0867 to 1.0847, so this was a broadly firmer dollar rather than a weaker pound, but no report read names a cause. FXStreet said on Thursday morning that GBP/USD was correcting lower after four days of gains while holding above 1.3000, with Nasdaq futures down about 1% and the market waiting for US inflation at 17:30 Dubai; weaker shares usually favour the dollar.",
+   "t": "2026-12-10T08:39:31Z",
+   "rate": 1.30084
+  },
   {
    "title": "The dollar has firmed overnight after the Fed's signal of more rises",
    "text": "In Asian trading the dollar held most of its gain from the Fed's quarter point rise and its projection of two more rises in 2027, with FXStreet reporting that the hawkish stance is supporting the dollar against the Australian and New Zealand dollars. Kraken's GBP/USD eased from about 1.3048 at 03:30 Dubai to 1.3025 at 06:30 and stood near 1.3036 at 07:30, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same hours from about 1.0890 to 1.0871, so this was a firmer dollar rather than a weaker pound.",
@@ -368,12 +378,6 @@
    "text": "On Saturday the UK maritime agency UKMTO reported two tankers struck by projectiles off the UAE coast near Fujairah and Dibba, one of which caught fire, and Iran's Revolutionary Guards said five more tankers had been hit by explosions and fires in the eastern Strait of Hormuz; Iran also said the US jet lost on Friday was downed by friendly fire. Continuing tension in the Gulf tends to lift the dollar as a safe haven, which means fewer dirhams per pound. Kraken's weekend price for GBP/USD held near 1.2955 through Saturday and Sunday morning, then fell to about 1.2930 between 14:00 and 17:00 Dubai on Sunday, about 0.45% below Friday's close of 1.2990; no report read names a trigger for Sunday's fall, which came in thin trading and is only a guide to Monday's reopening.",
    "t": "2026-12-06T13:44:50Z",
    "rate": 1.29275
-  },
-  {
-   "title": "Sterling has slipped after a US jet came down near Hormuz",
-   "text": "The Wall Street Journal reported late on Friday that a US F-16 had crashed near the Strait of Hormuz and that its pilot was rescued; the Washington Post said the Pentagon suspects an Iranian missile, while President Trump said nobody yet knows whether it was hit or failed. Fresh tension in the Gulf tends to lift the dollar as a safe haven, which means fewer dirhams per pound. Kraken's weekend price for GBP/USD fell from 1.2990 at Friday's close to about 1.2955 between 02:45 and 03:15 Dubai, in thin and jumpy trading, and has held near 1.2962 since, a fall of about 0.2% that is only a guide to Monday's reopening.",
-   "t": "2026-12-05T04:45:47Z",
-   "rate": 1.29612
   }
  ]
 }
