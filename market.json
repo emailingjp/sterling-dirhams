@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:39:06Z",
+ "updated": "2026-12-10T13:39:24Z",
  "headline": "Sterling is about 1.3035 dollars early on Thursday, a little lower overnight as the dollar held its gains from the Fed's quarter point rise and its signal of two more rises in 2027. The next test is the US inflation figure at 17:30 Dubai today, then the Bank of England's decision on 17 December.",
  "drivers": [
   {
@@ -20,15 +20,27 @@
   }
  ],
  "lower": [
-  "US inflation today above the 3.7% expected would back the Fed's plan for more rises next year, supporting the dollar and meaning fewer dirhams per pound.",
-  "More attacks on Gulf shipping that push oil back up, or US yields climbing back above 5%, would tend to draw money into the dollar; growing doubt about a Bank of England rise on 17 December would weigh on the pound."
+  "With US inflation as expected, the Fed's plan for more rises stands; more attacks on Gulf shipping that push oil back up, or US yields climbing back above 5%, would tend to draw money into the dollar and mean fewer dirhams per pound.",
+  "Weak UK growth figures on Friday, or growing doubt about a Bank of England rise on 17 December, would weigh on the pound."
  ],
  "higher": [
-  "US inflation today below the 3.7% expected would cast doubt on the Fed's two further rises, weakening the dollar and meaning more dirhams per pound.",
-  "Firm UK growth figures on Friday or firm talk from Bank of England policymakers would lift the pound, and oil continuing to fall on the supply surplus would tend to weaken the dollar."
+  "Firm UK growth figures on Friday, forecast at 0.1% for October, or firm talk from Bank of England policymakers would lift the pound.",
+  "Oil continuing to fall on the supply surplus, or US data that cast doubt on the Fed's two further rises, would tend to weaken the dollar and mean more dirhams per pound."
  ],
- "watch": "US inflation for November comes today, Thursday 10 December, at 17:30 Dubai, forecast at 3.7% a year; a softer result would tend to weaken the dollar and so help someone selling pounds for dirhams, while a hotter one would back the Fed's plan for more rises. The Bank of England decides on Thursday 17 December, and a rise there would tend to support the pound.",
+ "watch": "UK growth for October comes on Friday 11 December at 11:00 Dubai, forecast at 0.1% on the month; a stronger result would make a Bank of England rise more likely and so tend to help someone selling pounds for dirhams. The Bank of England decides on Thursday 17 December, and a rise there would tend to support the pound.",
  "sources": [
+  {
+   "title": "Gas pushed CPI down 0.1%, but core inflation's 3-month pace is 3.6%",
+   "site": "The Company Chronicle (from BLS data)",
+   "url": "https://thecompanychronicle.com/story/november-cpi-core-3-month-pace-3-6-percent-gasoline-december-10-2026",
+   "date": "10 Dec"
+  },
+  {
+   "title": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated",
+   "site": "Morningstar",
+   "url": "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated",
+   "date": "10 Dec"
+  },
   {
    "title": "Pound Sterling Price News and Forecast: GBP extends reversal below 1.3030",
    "site": "FXStreet",
@@ -87,18 +99,6 @@
    "title": "Federal Reserve issues FOMC statement",
    "site": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "date": "9 Dec"
-  },
-  {
-   "title": "Summary of Economic Projections",
-   "site": "Federal Reserve",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
-   "date": "9 Dec"
-  },
-  {
-   "title": "US Federal Reserve raises interest rates in final meeting of the year",
-   "site": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
    "date": "9 Dec"
   }
  ],
@@ -236,8 +236,15 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-10T12:39:06Z",
+ "calendarUpdated": "2026-12-10T13:39:24Z",
  "feed": [
+  {
+   "title": "US inflation has come in as expected and the dollar has firmed",
+   "text": "US consumer prices fell 0.1% in November and were 3.7% higher than a year earlier, with core prices up 0.2% on the month and 2.9% on the year; all four figures matched forecasts, and cheaper petrol caused the monthly fall. A result in line with forecasts leaves the Fed's plan for two more rises in 2027 in place, so it gave no reason to sell the dollar. Kraken's GBP/USD jumped from 1.3022 to 1.3054 in the first minute after the release, then fell to 1.2995 by 17:33 Dubai and stood near 1.2998 at 17:38, so there are slightly fewer dirhams per pound; EUR/USD fell from about 1.0856 to 1.0835 at the same time, which shows that the dollar firmed, but no report read yet explains why.",
+   "when": "2026-12-10T13:30:00Z",
+   "t": "2026-12-10T13:39:24Z",
+   "rate": 1.29998
+  },
   {
    "title": "Sterling has slipped as the dollar firmed before US inflation",
    "text": "Kraken's price for GBP/USD eased from about 1.3031 at 14:30 Dubai to 1.3011 at 16:00, then recovered to about 1.3017 by 16:35, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0867 to 1.0855, so this was mostly a slightly firmer dollar rather than a weaker pound. FXStreet said on Thursday that cautious markets and the Fed's rate rise on Wednesday were giving the dollar a modest lift, with no UK figures today to support the pound, as traders wait for US inflation at 17:30 Dubai, forecast at 3.7% a year.",
@@ -377,13 +384,6 @@
    "text": "Kraken's price for GBP/USD slipped from about 1.3000 at 13:40 Dubai to 1.2990 by 14:00, recovered to near 1.3000 around 15:20, then eased again to about 1.2988 by 16:30, so there are slightly fewer dirhams per pound. Over the same three hours EUR/USD rose from about 1.0847 to 1.0860, so this was a small softening of the pound rather than a stronger dollar. No report read names a cause; Investing.com noted that markets see a European Central Bank rise next week as almost certain and a quarter point Fed rise on Wednesday as fully priced.",
    "t": "2026-12-07T12:39:47Z",
    "rate": 1.29832
-  },
-  {
-   "title": "Governor Bailey gave no fresh steer on rates",
-   "text": "Bank of England Governor Andrew Bailey spoke at 09:15 London time on plans for tokenised financial markets, and the published text of his speech says nothing about interest rates or inflation. With no new signal on whether the Bank will raise rates on 17 December, the pound gained no support and GBP/USD eased from 1.3011 just before the speech to 1.3001 within ten minutes, and stayed near 1.3000 half an hour later.",
-   "when": "2026-12-07T09:15:00Z",
-   "t": "2026-12-07T09:39:19Z",
-   "rate": 1.29998
   }
  ]
 }
