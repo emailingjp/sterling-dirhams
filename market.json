@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:39:17Z",
+ "updated": "2026-12-11T08:39:40Z",
  "headline": "Sterling is about 1.2934 dollars late on Friday morning, up from a low near 1.2899 overnight but still close to its weakest since April 2025, after the dollar reached a 21-month high on Thursday as US shares fell about 3% and the Fed signalled more rises. UK growth was flat in October, slightly below forecast, and the Bank of England decides on 17 December.",
  "drivers": [
   {
@@ -33,6 +33,18 @@
  ],
  "watch": "The Fed's Christopher Waller speaks at 23:00 Dubai tonight, Friday 11 December; firm words on further rises would tend to lift the dollar and mean fewer dirhams per pound. The Bank of England decides on Thursday 17 December, where a rise or firm guidance would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "Forex Today: US Dollar stabilizes near 21-month high, markets await comments from Fed officials",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723",
+   "date": "11 Dec"
+  },
+  {
+   "title": "US Dollar Index (DXY) eases from 21-month top; holds above 105.50",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/us-dollar-index-dxy-eases-from-21-month-top-holds-above-10550-as-bulls-retain-control-202612110241",
+   "date": "11 Dec"
+  },
   {
    "title": "GDP monthly estimate, UK: October 2026",
    "site": "Office for National Statistics",
@@ -91,18 +103,6 @@
    "title": "US CPI inflation holds steady at 3.7% in November as anticipated",
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930",
-   "date": "10 Dec"
-  },
-  {
-   "title": "Gas pushed CPI down 0.1%, but core inflation's 3-month pace is 3.6%",
-   "site": "The Company Chronicle (from BLS data)",
-   "url": "https://thecompanychronicle.com/story/november-cpi-core-3-month-pace-3-6-percent-gasoline-december-10-2026",
-   "date": "10 Dec"
-  },
-  {
-   "title": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated",
-   "site": "Morningstar",
-   "url": "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated",
    "date": "10 Dec"
   }
  ],
@@ -240,8 +240,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-11T07:39:17Z",
+ "calendarUpdated": "2026-12-11T08:39:40Z",
  "feed": [
+  {
+   "title": "Sterling has risen further as the dollar eased and oil fell",
+   "text": "FXStreet said on Friday morning that the dollar index had slipped back from Thursday's 21-month high above 105.70 but held above 105.50, and that US crude oil had fallen more than 3% on the day; cheaper oil tends to weaken the dollar, which means more dirhams per pound. Kraken's price for GBP/USD rose from about 1.2935 at 11:39 Dubai to 1.2947 by 11:45, held near 1.2945 until 12:24, then rose to 1.2962 by 12:28 and stood near 1.2960 at 12:39, while EUR/USD rose from about 1.0794 to 1.0824 over the same stretch, so this was a broadly weaker dollar. No report read names a cause for the rise between 12:24 and 12:28 Dubai.",
+   "t": "2026-12-11T08:39:40Z",
+   "rate": 1.2961
+  },
   {
    "title": "UK growth has stalled in October but sterling has risen as the dollar eased",
    "text": "The ONS said the UK economy did not grow in October, against a forecast of 0.1% and after 0.2% in September, although output in the three months to October was 0.6% higher than in the three months to July. A weaker result makes a Bank of England rise less likely and so would usually weigh on the pound, and Kraken's GBP/USD dipped from about 1.2910 at 11:00 Dubai to 1.2905 at 11:05. It then rose to 1.2920 by 11:14 and about 1.2934 at 11:36, while EUR/USD rose from about 1.0775 to 1.0794 over the same stretch, so this was a broadly weaker dollar, which means more dirhams per pound; no report read yet names a cause for the dollar's fall.",
@@ -383,12 +389,6 @@
    "text": "Kraken's price for GBP/USD rose from about 1.2987 at 16:40 Dubai to a high of 1.3003 at 18:35 and stood near 1.3000 at 18:38, so there are slightly more dirhams per pound than this afternoon. EUR/USD rose over the same two hours from about 1.0839 to 1.0857, so this was a softer dollar rather than a firmer pound, but no report read names a cause. CNBC described US Treasury yields as little changed on 8 December, with markets pricing a 95% chance of a quarter point Fed rise on Wednesday, and the $39 billion (about £30 billion) 10-year Treasury sale at 22:00 Dubai remains the next test for US yields and the dollar.",
    "t": "2026-12-08T14:38:58Z",
    "rate": 1.29974
-  },
-  {
-   "title": "The dollar has firmed in the early afternoon",
-   "text": "Kraken's price for GBP/USD slipped from about 1.3008 at 15:05 Dubai to 1.2982 by 15:55, then held between 1.2978 and 1.2990 to 16:35, so there are slightly fewer dirhams per pound than at lunchtime. EUR/USD fell over the same hour from about 1.0852 to 1.0834, so this was a firmer dollar rather than a weaker pound, but no report read names a cause. CNBC put the US 10-year yield a shade higher at 5.012% at 11:19 Dubai, with markets pricing a 95% chance of a quarter point Fed rise on Wednesday; higher US yields tend to support the dollar, and the $39 billion (about £30 billion) 10-year Treasury sale at 22:00 Dubai is the next test for them.",
-   "t": "2026-12-08T12:39:10Z",
-   "rate": 1.29855
   }
  ]
 }
