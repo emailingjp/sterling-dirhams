@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T03:39:34Z",
- "headline": "Sterling is about 1.2900 dollars on Friday morning, close to last week's low of 1.2918 and its weakest since April 2025, after the dollar reached a 21-month high on Thursday as US shares fell about 3% and the Fed signalled more rises. UK growth figures for October come at 11:00 Dubai today, and the Bank of England decides on 17 December.",
+ "updated": "2026-12-11T07:39:17Z",
+ "headline": "Sterling is about 1.2934 dollars late on Friday morning, up from a low near 1.2899 overnight but still close to its weakest since April 2025, after the dollar reached a 21-month high on Thursday as US shares fell about 3% and the Fed signalled more rises. UK growth was flat in October, slightly below forecast, and the Bank of England decides on 17 December.",
  "drivers": [
   {
    "title": "The Fed",
@@ -25,14 +25,26 @@
  ],
  "lower": [
   "A further fall in US shares, or more doubts over the financing of AI projects, would tend to send money into the dollar and mean fewer dirhams per pound.",
-  "UK growth figures below the 0.1% forecast today, or growing doubt about a Bank of England rise on 17 December, would weigh on the pound."
+  "Flat UK growth in October could add to doubts about a Bank of England rise on 17 December, and any further sign of that would weigh on the pound."
  ],
  "higher": [
-  "UK growth above the 0.1% forecast today, or firm talk from Bank of England policymakers, would make a rise on 17 December more likely and lift the pound.",
+  "Firm talk from Bank of England policymakers before 17 December would make a rise more likely and lift the pound.",
   "Calmer share markets, or US figures that cast doubt on the Fed's two further rises, would tend to weaken the dollar and mean more dirhams per pound."
  ],
- "watch": "UK growth for October comes today, Friday 11 December, at 11:00 Dubai, forecast at 0.1% on the month after 0.2% in September; a stronger result would make a Bank of England rise more likely and so tend to help someone selling pounds for dirhams. The Fed's Christopher Waller speaks at 23:00 Dubai tonight, and the Bank of England decides on Thursday 17 December.",
+ "watch": "The Fed's Christopher Waller speaks at 23:00 Dubai tonight, Friday 11 December; firm words on further rises would tend to lift the dollar and mean fewer dirhams per pound. The Bank of England decides on Thursday 17 December, where a rise or firm guidance would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "GDP monthly estimate, UK: October 2026",
+   "site": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026",
+   "date": "11 Dec"
+  },
+  {
+   "title": "United Kingdom GDP arrives at 0% MoM in October, misses 0.1% expected",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/united-kingdom-gdp-arrives-at-0-mom-in-october-misses-01-expected-202612110702",
+   "date": "11 Dec"
+  },
   {
    "title": "Stock Market Today, December 10, 2026: Dow Falls 1,587 Points",
    "site": "Vista Partners",
@@ -91,18 +103,6 @@
    "title": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated",
    "site": "Morningstar",
    "url": "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated",
-   "date": "10 Dec"
-  },
-  {
-   "title": "Pound Sterling Price News and Forecast: GBP extends reversal below 1.3030",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/pound-sterling-price-news-and-forecast-gbp-extends-reversal-below-13030-202612101144",
-   "date": "10 Dec"
-  },
-  {
-   "title": "United States Dollar Index holds ground ahead of CPI inflation data",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/united-states-dollar-index-holds-ground-ahead-of-cpi-inflation-data-202612100208",
    "date": "10 Dec"
   }
  ],
@@ -240,8 +240,15 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-11T03:39:34Z",
+ "calendarUpdated": "2026-12-11T07:39:17Z",
  "feed": [
+  {
+   "title": "UK growth has stalled in October but sterling has risen as the dollar eased",
+   "text": "The ONS said the UK economy did not grow in October, against a forecast of 0.1% and after 0.2% in September, although output in the three months to October was 0.6% higher than in the three months to July. A weaker result makes a Bank of England rise less likely and so would usually weigh on the pound, and Kraken's GBP/USD dipped from about 1.2910 at 11:00 Dubai to 1.2905 at 11:05. It then rose to 1.2920 by 11:14 and about 1.2934 at 11:36, while EUR/USD rose from about 1.0775 to 1.0794 over the same stretch, so this was a broadly weaker dollar, which means more dirhams per pound; no report read yet names a cause for the dollar's fall.",
+   "when": "2026-12-11T07:00:00Z",
+   "t": "2026-12-11T07:39:17Z",
+   "rate": 1.29353
+  },
   {
    "title": "Sterling has slipped overnight as US shares closed at their lows",
    "text": "US shares kept falling into Thursday's close, with the Dow Jones down 3.13%, the S&P 500 down 2.91% and the Nasdaq down 3.03%, as steady US inflation, the Fed's firm stance and fresh worries over the financing of AI data centres hit sentiment; the 10-year Treasury yield ended little changed near 4.93%. When shares fall this hard, investors tend to move into the dollar for safety, which means fewer dirhams per pound. Kraken's price for GBP/USD fell from about 1.2925 at 22:30 Dubai to a low near 1.2899 at 00:45, and has stayed between about 1.2900 and 1.2915 since, near 1.2902 at 07:30; EUR/USD fell from about 1.0782 to 1.0751 over the same stretch and is now near 1.0765, so this was mainly a stronger dollar.",
@@ -382,12 +389,6 @@
    "text": "Kraken's price for GBP/USD slipped from about 1.3008 at 15:05 Dubai to 1.2982 by 15:55, then held between 1.2978 and 1.2990 to 16:35, so there are slightly fewer dirhams per pound than at lunchtime. EUR/USD fell over the same hour from about 1.0852 to 1.0834, so this was a firmer dollar rather than a weaker pound, but no report read names a cause. CNBC put the US 10-year yield a shade higher at 5.012% at 11:19 Dubai, with markets pricing a 95% chance of a quarter point Fed rise on Wednesday; higher US yields tend to support the dollar, and the $39 billion (about £30 billion) 10-year Treasury sale at 22:00 Dubai is the next test for them.",
    "t": "2026-12-08T12:39:10Z",
    "rate": 1.29855
-  },
-  {
-   "title": "Sterling has edged back up to 1.30",
-   "text": "Kraken's price for GBP/USD rose from about 1.2980 at 12:40 Dubai to 1.2991 by 13:20, then from 1.2987 at 14:00 to a high of 1.3004 at 14:25, and stood near 1.3000 at 14:38, so there are slightly more dirhams per pound than at midday. EUR/USD fell from about 1.0853 to 1.0842 over the first part of the rise and only firmed a little, to 1.0851, after 14:00, so most of the gain was a firmer pound rather than a weaker dollar, but no report read names a cause. FinScans reported on 8 December that BNY Mellon sees a risk the Fed signals a less firm path on Wednesday than markets price, which would weaken the dollar, though a quarter point rise itself is widely expected.",
-   "t": "2026-12-08T10:39:05Z",
-   "rate": 1.29991
   }
  ]
 }
