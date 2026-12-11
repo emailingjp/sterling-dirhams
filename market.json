@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:40:21Z",
+ "updated": "2026-12-11T16:39:26Z",
  "headline": "Sterling is about 1.2934 dollars late on Friday morning, up from a low near 1.2899 overnight but still close to its weakest since April 2025, after the dollar reached a 21-month high on Thursday as US shares fell about 3% and the Fed signalled more rises. UK growth was flat in October, slightly below forecast, and the Bank of England decides on 17 December.",
  "drivers": [
   {
@@ -33,6 +33,12 @@
  ],
  "watch": "The Fed's Christopher Waller speaks at 23:00 Dubai tonight, Friday 11 December; firm words on further rises would tend to lift the dollar and mean fewer dirhams per pound. The Bank of England decides on Thursday 17 December, where a rise or firm guidance would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "British Pound resumes decline, GBP/USD holds near YTD low",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/news/british-pound-resumes-decline-gbp-usd-holds-near-ytd-low-202612111629",
+   "date": "11 Dec"
+  },
   {
    "title": "Wall St seesaws as AI recovery is met with oil weakness, rate-hike bets",
    "site": "Reuters via Investing.com",
@@ -97,12 +103,6 @@
    "title": "Euro sinks toward 1.0800 as Wall Street sell-off fuels US Dollar demand",
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706",
-   "date": "10 Dec"
-  },
-  {
-   "title": "Kraken public GBP/USD and EUR/USD minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
    "date": "10 Dec"
   }
  ],
@@ -240,8 +240,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-11T15:40:21Z",
+ "calendarUpdated": "2026-12-11T16:39:26Z",
  "feed": [
+  {
+   "title": "Sterling has slipped this evening while the euro held steady",
+   "text": "Kraken's price for GBP/USD eased from about 1.2933 at 19:40 Dubai to 1.2925 by 20:00 and a low near 1.2915 at 20:30, and stood near 1.2921 at 20:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD was about 1.0783 at both ends of that stretch, so this was a softer pound rather than a firmer dollar. An FXStreet note on Friday afternoon said the pound had resumed its decline, pointing to October's flat UK growth and a dollar still firm after the Fed's rise, but no report read names a cause for this particular slip.",
+   "t": "2026-12-11T16:39:26Z",
+   "rate": 1.29207
+  },
   {
    "title": "Sterling has dipped as US trading opened and then recovered",
    "text": "Kraken's price for GBP/USD eased from about 1.2946 at 17:40 Dubai to 1.2941 by 18:30, then fell to a low near 1.2919 between 19:00 and 19:15 after Wall Street opened, and recovered to about 1.2934 by 19:35, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0806 to 1.0783 before recovering to about 1.0786, so this was a slightly firmer dollar rather than a weaker pound. Reuters said US shares struggled for direction at the open as a recovery in AI stocks met falling oil and bets on further Fed rises, but no report read names a cause for the dip itself.",
@@ -383,13 +389,6 @@
    "text": "Kraken's price for GBP/USD eased from about 1.3019 at 07:30 Dubai to 1.3004 at 10:35, giving back the overnight gain, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same hours from about 1.0863 to 1.0853, so this was mostly a firmer dollar rather than a weaker pound, but no report read names a cause. An FXStreet report republished by TMGM on 9 December described traders as waiting on the sidelines before the Fed's decision at 23:00 Dubai tonight, with markets pricing about a 95% chance of a quarter point rise and a 68% chance of another in January, which keeps the dollar supported.",
    "t": "2026-12-09T06:39:13Z",
    "rate": 1.30036
-  },
-  {
-   "title": "A strong US bond sale has left the dollar little changed",
-   "text": "The US Treasury sold $39 billion (about £30 billion) of 10-year notes at a yield of 4.977% on Tuesday evening, slightly below the 4.986% traded just before the sale, with bids worth 2.64 times the amount on offer against a recent average of 2.53, according to Fixed Income News Australia. Strong demand keeps US yields from rising, which would otherwise support the dollar. Kraken's price for GBP/USD went from 1.3010 at the 22:00 Dubai deadline to 1.3013 four minutes later and was back at about 1.3006 by 22:07, so the sale made almost no difference to dirhams per pound.",
-   "when": "2026-12-08T18:00:00Z",
-   "t": "2026-12-09T03:40:28Z",
-   "rate": 1.30175
   }
  ]
 }
