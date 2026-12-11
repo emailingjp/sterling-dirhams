@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:39:08Z",
+ "updated": "2026-12-11T19:39:24Z",
  "headline": "Sterling is about 1.2934 dollars late on Friday morning, up from a low near 1.2899 overnight but still close to its weakest since April 2025, after the dollar reached a 21-month high on Thursday as US shares fell about 3% and the Fed signalled more rises. UK growth was flat in October, slightly below forecast, and the Bank of England decides on 17 December.",
  "drivers": [
   {
@@ -31,8 +31,20 @@
   "Firm talk from Bank of England policymakers before 17 December would make a rise more likely and lift the pound.",
   "Calmer share markets, or US figures that cast doubt on the Fed's two further rises, would tend to weaken the dollar and mean more dirhams per pound."
  ],
- "watch": "The Fed's Christopher Waller speaks at 23:00 Dubai tonight, Friday 11 December; firm words on further rises would tend to lift the dollar and mean fewer dirhams per pound. The Bank of England decides on Thursday 17 December, where a rise or firm guidance would tend to help someone selling pounds for dirhams.",
+ "watch": "The Bank of England decides on Thursday 17 December, where a rise or firm guidance would tend to help someone selling pounds for dirhams.",
  "sources": [
+  {
+   "title": "Watch live: Fed Governor Waller speaks on payments at the 2026 Transatlantic Forum on GeoEconomics",
+   "site": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/xtv391fkteisadz76l72wklk/watch-live-fed-governor-waller-speaks-on-payments-at-the-2026-transatlantic-foru",
+   "date": "11 Dec"
+  },
+  {
+   "title": "2026 Speeches",
+   "site": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
+   "date": "11 Dec"
+  },
   {
    "name": "Kraken public OHLC prices, GBP/USD and EUR/USD minute bars, 11 December 2026",
    "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1"
@@ -90,18 +102,6 @@
    "site": "Vista Partners",
    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
    "date": "10 Dec"
-  },
-  {
-   "title": "British Pound tumbles as risk aversion and hawkish Fed lift US Dollar",
-   "site": "FXStreet",
-   "url": "https://fxstreet.com/news/british-pound-tumbles-as-risk-aversion-and-hawkish-fed-lift-us-dollar-202612101731",
-   "date": "10 Dec"
-  },
-  {
-   "title": "GBP/USD and EUR/USD minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=15",
-   "date": "11 Dec"
   }
  ],
  "calendar": [
@@ -238,8 +238,14 @@
    "why": "Talk of fewer or slower Fed rises weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-11T17:39:08Z",
+ "calendarUpdated": "2026-12-11T19:39:24Z",
  "feed": [
+  {
+   "title": "The Fed's Waller has spoken on payments and sterling barely moved",
+   "text": "Governor Christopher Waller's appearance on Friday evening was billed as a talk on payments at the 2026 Transatlantic Forum on GeoEconomics, and no report read gives remarks from it on interest rates, inflation or the dollar; the Federal Reserve had not posted a text by 23:38 Dubai. Kraken's price for GBP/USD was about 1.2910 at 23:00 Dubai, rose to 1.2914 by 23:08, fell back to 1.2909 at 23:16 and stood near 1.2913 at 23:38, while EUR/USD hardly changed at about 1.0779 to 1.0780, so there are about as many dirhams per pound as at the last update.",
+   "t": "2026-12-11T19:39:24Z",
+   "rate": 1.29133
+  },
   {
    "title": "Sterling has slipped as the dollar firmed late in London trading",
    "text": "Kraken's price for GBP/USD held near 1.2915 to 1.2917 from 20:50 to 21:12 Dubai, then fell to about 1.2902 by 21:30 and stood near 1.2903 at 21:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0784 to 1.0770, so this was a slightly firmer dollar rather than a weaker pound. No report read names a cause for the move, which came as London trading wound down for the weekend; the next scheduled item is the Fed's Christopher Waller at 23:00 Dubai.",
@@ -381,12 +387,6 @@
    "text": "Kraken's price for GBP/USD rose from about 1.3022 at 15:44 Dubai to about 1.3035 by 15:55 and stood near 1.3038 at 16:35, so there are slightly more dirhams per pound than at the last update. EUR/USD rose only from about 1.0858 to 1.0862 over the same ten minutes, so this was mostly a firmer pound rather than a weaker dollar, but no report read names a cause. Investing Cube noted on Wednesday morning that sterling was extending its recovery from last week's lows while markets wait for the Fed's decision at 23:00 Dubai, with a quarter point rise about 95% priced.",
    "t": "2026-12-09T12:39:13Z",
    "rate": 1.30385
-  },
-  {
-   "title": "Sterling has edged back up since the London open",
-   "text": "Kraken's price for GBP/USD rose from about 1.3000 at 10:45 Dubai to about 1.3024 at 12:30, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same hours from about 1.0851 to 1.0859, so part of the move was a slightly softer dollar and part a firmer pound. No report found this morning names a cause; the market is waiting for the Fed's decision at 23:00 Dubai, with a quarter point rise almost fully priced.",
-   "t": "2026-12-09T08:39:21Z",
-   "rate": 1.30239
   }
  ]
 }
