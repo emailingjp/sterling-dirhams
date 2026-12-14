@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:39:28Z",
+ "updated": "2026-12-14T17:39:28Z",
  "headline": "Sterling is about 1.2906 dollars on Monday morning, little changed from Friday and still close to its weakest since April 2025, as expected Fed rises keep the dollar firm. This is a busy week for the pound, with UK jobs figures on Tuesday, UK inflation on Wednesday and the Bank of England's decision on Thursday.",
  "drivers": [
   {
@@ -29,6 +29,14 @@
  ],
  "watch": "UK jobs figures come out on Tuesday 15 December at 11:00 Dubai, with unemployment forecast at 4.6% and pay growth at 3.4%; a lower jobless rate or firmer pay would tend to help someone selling pounds for dirhams. UK inflation follows on Wednesday at 11:00 Dubai, forecast at 3.7%, and the Bank of England decides on Thursday at 16:00 Dubai.",
  "sources": [
+  {
+   "name": "FinScans: Pound Sterling slides to 20-month lows as rate gap widens against dollar, 14 December 2026",
+   "url": "https://finscans.com/news/2026/12/14/pound-sterling-slides-to-20-month-lows-as-rate-gap-widens"
+  },
+  {
+   "name": "Kraken public GBP/USD and EUR/USD prices, 14 December 2026",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5"
+  },
   {
    "title": "GBP/USD Price Forecast: Slides to fresh eight-month low below 1.2900",
    "site": "FXStreet",
@@ -88,18 +96,6 @@
    "site": "Kraken",
    "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=60",
    "date": "14 Dec"
-  },
-  {
-   "title": "Watch live: Fed Governor Waller speaks on payments at the 2026 Transatlantic Forum on GeoEconomics",
-   "site": "StockNow",
-   "url": "https://stocknow.ai/en/breaking-news/xtv391fkteisadz76l72wklk/watch-live-fed-governor-waller-speaks-on-payments-at-the-2026-transatlantic-foru",
-   "date": "11 Dec"
-  },
-  {
-   "title": "2026 Speeches",
-   "site": "Federal Reserve Board",
-   "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
-   "date": "11 Dec"
   }
  ],
  "calendar": [
@@ -280,8 +276,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-14T15:39:28Z",
+ "calendarUpdated": "2026-12-14T17:39:28Z",
  "feed": [
+  {
+   "title": "Sterling has slipped to another low as the dollar stays firm",
+   "text": "Kraken's price for GBP/USD fell from about 1.2858 at 19:40 Dubai to about 1.2837 by 21:25 Dubai and stood near 1.2843 at 21:35, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell with it from 20:55 to 21:00 Dubai, from about 1.0741 to 1.0734, then recovered while the pound stayed lower, so this was a firmer dollar with the pound a little weaker as well. FinScans reported on Monday that the pound had broken below 1.2900 to a 20-month low as the gap between US and UK interest rates widens, but no scheduled figure came out this evening and no report read names a single event behind this latest dip.",
+   "t": "2026-12-14T17:39:28Z",
+   "rate": 1.28428
+  },
   {
    "title": "Sterling has edged lower to a fresh eight-month low",
    "text": "Kraken's price for GBP/USD slipped from about 1.2864 at 18:40 Dubai to about 1.2855 by 18:52 Dubai and has held between 1.2850 and 1.2865 since, standing near 1.2860 at 19:37, so there are slightly fewer dirhams per pound than at the last update. EUR/USD eased over the same stretch from about 1.0749 to 1.0744, so this was mostly the same firm dollar that has run all day, with FXStreet putting the dollar index at a fresh 21-month high of 105.78 on Monday. No scheduled US or UK figure came out this afternoon, and no report read names a single event behind this latest dip.",
@@ -422,12 +424,6 @@
    "text": "Kraken's price for GBP/USD rose from about 1.3008 at 12:39 Dubai to 1.3027 at 13:24, dipped to 1.3020 at 13:33 and stood near 1.3023 at 13:36, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same hour from about 1.0845 to 1.0859, so this was a slightly softer dollar rather than a firmer pound, but no report read names a cause. Markets are waiting for the US inflation figure at 17:30 Dubai today, forecast at 3.7% a year.",
    "t": "2026-12-10T09:38:58Z",
    "rate": 1.3024
-  },
-  {
-   "title": "The dollar has firmed as London trading got going",
-   "text": "Kraken's price for GBP/USD slipped from about 1.3036 at 11:00 Dubai to 1.3023 at 11:30, recovered to 1.3030 and then fell from about 1.3027 at 11:55 to 1.3004 at 12:15, standing near 1.3008 at 12:35, so there are fewer dirhams per pound than at the last update. EUR/USD fell further over the same quarter hour, from about 1.0867 to 1.0847, so this was a broadly firmer dollar rather than a weaker pound, but no report read names a cause. FXStreet said on Thursday morning that GBP/USD was correcting lower after four days of gains while holding above 1.3000, with Nasdaq futures down about 1% and the market waiting for US inflation at 17:30 Dubai; weaker shares usually favour the dollar.",
-   "t": "2026-12-10T08:39:31Z",
-   "rate": 1.30084
   }
  ]
 }
