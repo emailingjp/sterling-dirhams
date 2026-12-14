@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:39:54Z",
+ "updated": "2026-12-14T15:39:28Z",
  "headline": "Sterling is about 1.2906 dollars on Monday morning, little changed from Friday and still close to its weakest since April 2025, as expected Fed rises keep the dollar firm. This is a busy week for the pound, with UK jobs figures on Tuesday, UK inflation on Wednesday and the Bank of England's decision on Thursday.",
  "drivers": [
   {
@@ -29,6 +29,12 @@
  ],
  "watch": "UK jobs figures come out on Tuesday 15 December at 11:00 Dubai, with unemployment forecast at 4.6% and pay growth at 3.4%; a lower jobless rate or firmer pay would tend to help someone selling pounds for dirhams. UK inflation follows on Wednesday at 11:00 Dubai, forecast at 3.7%, and the Bank of England decides on Thursday at 16:00 Dubai.",
  "sources": [
+  {
+   "title": "GBP/USD Price Forecast: Slides to fresh eight-month low below 1.2900",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/news/gbp-usd-price-forecast-slides-to-fresh-eight-month-low-below-12900-202612141135",
+   "date": "14 Dec"
+  },
   {
    "title": "Dollar edges higher as traders await slew of key central bank decisions",
    "site": "Reuters via NewsBreak",
@@ -94,10 +100,6 @@
    "site": "Federal Reserve Board",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "date": "11 Dec"
-  },
-  {
-   "name": "Kraken public OHLC prices, GBP/USD and EUR/USD minute bars, 11 December 2026",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1"
   }
  ],
  "calendar": [
@@ -278,8 +280,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-14T14:39:54Z",
+ "calendarUpdated": "2026-12-14T15:39:28Z",
  "feed": [
+  {
+   "title": "Sterling has edged lower to a fresh eight-month low",
+   "text": "Kraken's price for GBP/USD slipped from about 1.2864 at 18:40 Dubai to about 1.2855 by 18:52 Dubai and has held between 1.2850 and 1.2865 since, standing near 1.2860 at 19:37, so there are slightly fewer dirhams per pound than at the last update. EUR/USD eased over the same stretch from about 1.0749 to 1.0744, so this was mostly the same firm dollar that has run all day, with FXStreet putting the dollar index at a fresh 21-month high of 105.78 on Monday. No scheduled US or UK figure came out this afternoon, and no report read names a single event behind this latest dip.",
+   "t": "2026-12-14T15:39:28Z",
+   "rate": 1.2859
+  },
   {
    "title": "Sterling has fallen again as the dollar firmed into the New York open",
    "text": "Kraken's price for GBP/USD rose to about 1.2886 at 18:17 Dubai, then fell to about 1.2867 by 18:38 Dubai as New York trading began, so there are fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0760 to 1.0750, so this was mostly a firmer dollar, with the pound a little weaker as well. An updated Reuters report on Monday put sterling down 0.4% on the day at $1.2869, near its weakest since April 2025, and the dollar up 0.3% at 105.78 against six major currencies, but no report read names a single event behind this afternoon's fall.",
@@ -420,12 +428,6 @@
    "text": "Kraken's price for GBP/USD slipped from about 1.3036 at 11:00 Dubai to 1.3023 at 11:30, recovered to 1.3030 and then fell from about 1.3027 at 11:55 to 1.3004 at 12:15, standing near 1.3008 at 12:35, so there are fewer dirhams per pound than at the last update. EUR/USD fell further over the same quarter hour, from about 1.0867 to 1.0847, so this was a broadly firmer dollar rather than a weaker pound, but no report read names a cause. FXStreet said on Thursday morning that GBP/USD was correcting lower after four days of gains while holding above 1.3000, with Nasdaq futures down about 1% and the market waiting for US inflation at 17:30 Dubai; weaker shares usually favour the dollar.",
    "t": "2026-12-10T08:39:31Z",
    "rate": 1.30084
-  },
-  {
-   "title": "The dollar has firmed overnight after the Fed's signal of more rises",
-   "text": "In Asian trading the dollar held most of its gain from the Fed's quarter point rise and its projection of two more rises in 2027, with FXStreet reporting that the hawkish stance is supporting the dollar against the Australian and New Zealand dollars. Kraken's GBP/USD eased from about 1.3048 at 03:30 Dubai to 1.3025 at 06:30 and stood near 1.3036 at 07:30, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same hours from about 1.0890 to 1.0871, so this was a firmer dollar rather than a weaker pound.",
-   "t": "2026-12-10T03:39:48Z",
-   "rate": 1.30344
   }
  ]
 }
