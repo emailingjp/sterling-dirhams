@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:40:26Z",
+ "updated": "2026-12-14T08:40:15Z",
  "headline": "Sterling is about 1.2906 dollars on Monday morning, little changed from Friday and still close to its weakest since April 2025, as expected Fed rises keep the dollar firm. This is a busy week for the pound, with UK jobs figures on Tuesday, UK inflation on Wednesday and the Bank of England's decision on Thursday.",
  "drivers": [
   {
@@ -29,6 +29,18 @@
  ],
  "watch": "UK jobs figures come out on Tuesday 15 December at 11:00 Dubai, with unemployment forecast at 4.6% and pay growth at 3.4%; a lower jobless rate or firmer pay would tend to help someone selling pounds for dirhams. UK inflation follows on Wednesday at 11:00 Dubai, forecast at 3.7%, and the Bank of England decides on Thursday at 16:00 Dubai.",
  "sources": [
+  {
+   "title": "Dollar advances as traders await slew of key central bank decisions",
+   "site": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174",
+   "date": "14 Dec"
+  },
+  {
+   "title": "British Pound hangs near YTD low vs bullish USD, around 1.2900 ahead of BoE on Thursday",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/news/british-pound-hangs-near-ytd-low-vs-bullish-usd-around-12900-ahead-of-boe-on-thursday-202612140124",
+   "date": "14 Dec"
+  },
   {
    "title": "Australian Dollar steadies below 0.6550 as Trump and Xi meeting looms (FXStreet)",
    "site": "TMGM",
@@ -85,18 +97,6 @@
    "title": "Wall St seesaws as AI recovery is met with oil weakness, rate-hike bets",
    "site": "Reuters via Investing.com",
    "url": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
-   "date": "11 Dec"
-  },
-  {
-   "title": "GBP/USD and EUR/USD five-minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5",
-   "date": "11 Dec"
-  },
-  {
-   "title": "Pound Holds Steady as Dollar Rally and Rates Rule FX",
-   "site": "Tradingpedia",
-   "url": "https://www.tradingpedia.com/2026/12/11/pound-holds-steady-as-dollar-rally-and-rates-rule-fx/",
    "date": "11 Dec"
   }
  ],
@@ -278,8 +278,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-14T03:40:26Z",
+ "calendarUpdated": "2026-12-14T08:40:15Z",
  "feed": [
+  {
+   "title": "Sterling has slipped as the dollar firmed at the London open",
+   "text": "Kraken's price for GBP/USD held near 1.2915 until 11:15 Dubai, then fell to about 1.2888 by 12:00 Dubai as London trading got under way, and stood near 1.2891 at 12:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0782 to 1.0765, so this was mostly a firmer dollar rather than a weaker pound. Reuters reported on Monday that the dollar held near a 21-month high at 105.50 against six major currencies ahead of rate decisions this week from the ECB, the Bank of Japan and the Bank of England, which it called the closest of the three; no report read names a single cause for this morning's dip.",
+   "t": "2026-12-14T08:40:15Z",
+   "rate": 1.28918
+  },
   {
    "title": "The market has reopened with sterling little changed",
    "text": "Kraken's price for GBP/USD was about 1.2913 at the close of trading late on Friday and about 1.2914 when the market reopened at 03:00 Dubai on Monday, then eased to about 1.2905 by 07:30 Dubai, so there are about as many dirhams per pound as at the last update. EUR/USD eased over the same stretch from about 1.0785 to 1.0776, so the small dip this morning was a slightly firmer dollar rather than a weaker pound. FXStreet said on Sunday that expectations of further US rate rises are still weighing on currencies against the dollar, with markets putting the chance of another Fed rise in January at 82.7%.",
@@ -421,12 +427,6 @@
    "text": "Kraken's price for GBP/USD dipped from about 1.3046 at 19:39 Dubai to 1.3039 at 19:50, rose to about 1.3049 at 19:56 and then eased to about 1.3036 by 21:05, standing near 1.3041 at 21:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD slipped over the same hours from about 1.0881 to 1.0865, so this was a slightly firmer dollar rather than a weaker pound, but no report read names a cause. Reuters said on Wednesday that a quarter point Fed rise is largely priced and unlikely to give the dollar much fresh impetus, so the next move is likely to come with the decision at 23:00 Dubai and the press conference at 23:30.",
    "t": "2026-12-09T17:39:05Z",
    "rate": 1.30407
-  },
-  {
-   "title": "Sterling jumped and then gave the gain back",
-   "text": "Kraken's price for GBP/USD dipped to about 1.3043 at 19:02 Dubai, rose to 1.3059 by 19:12 and had drifted back to about 1.3047 by 19:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD rose and fell in step, from about 1.0869 to 1.0887 and back to 1.0881, so this was the dollar moving rather than the pound, but no report read names a cause. FXStreet, republished by TMGM on 9 December, described the dollar as trading with a mild negative bias and traders staying on the sidelines before the Fed's decision at 23:00 Dubai, with the 10-year US Treasury yield down 5 basis points at 4.97% and a quarter point rise fully priced.",
-   "t": "2026-12-09T15:39:14Z",
-   "rate": 1.30483
   }
  ]
 }
