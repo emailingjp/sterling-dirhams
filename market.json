@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:39:59Z",
+ "updated": "2026-12-15T13:39:45Z",
  "headline": "Sterling is about 1.2828 dollars late on Tuesday morning, near its weakest since April 2025, after UK unemployment rose more than expected and with the dollar still near a 21-month high on expected Fed rises. US producer prices come out at 17:30 Dubai today, ahead of UK inflation on Wednesday and the Bank of England's decision on Thursday.",
  "drivers": [
   {
@@ -27,8 +27,20 @@
   "UK inflation above the 3.7% forecast on Wednesday, or a Bank of England rise with firm guidance on Thursday, would tend to lift the pound.",
   "Softer US producer prices this afternoon or weak US retail sales on Wednesday would tend to weaken the dollar and mean more dirhams per pound."
  ],
- "watch": "US producer prices come out today, Tuesday 15 December, at 17:30 Dubai, forecast at minus 0.2% on the month; a softer figure would tend to help someone selling pounds for dirhams. UK inflation follows on Wednesday at 11:00 Dubai, forecast at 3.7%, where a higher figure would help, and the Bank of England decides on rates on Thursday.",
+ "watch": "UK inflation comes out on Wednesday 16 December at 11:00 Dubai, forecast at 3.7%, where a higher figure would tend to help someone selling pounds for dirhams. The Bank of England decides on rates on Thursday.",
  "sources": [
+  {
+   "title": "US Producer Price Index rises 5.7% YoY in November vs. 5.9% expected",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335",
+   "date": "15 Dec"
+  },
+  {
+   "title": "US November Producer Prices Fall 0.1% From Prior Month, Matching Estimates",
+   "site": "Bloomingbit",
+   "url": "https://en.bloomingbit.io/feed/news/126644",
+   "date": "15 Dec"
+  },
   {
    "name": "FXStreet: Gold rebounds toward $3,700 ahead of US PPI data, 15 December 2026",
    "url": "https://www.fxstreet.com/news/gold-rebounds-toward-3-700-ahead-of-us-ppi-data-202612151054"
@@ -84,16 +96,6 @@
    "site": "ByteWire News",
    "url": "https://bytewire.news/dollar-holds-near-21-month-high-ahead-of-central-bank-decisions/",
    "date": "14 Dec"
-  },
-  {
-   "title": "GBP/USD and EUR/USD minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=15",
-   "date": "15 Dec"
-  },
-  {
-   "name": "FinScans: Pound Sterling slides to 20-month lows as rate gap widens against dollar, 14 December 2026",
-   "url": "https://finscans.com/news/2026/12/14/pound-sterling-slides-to-20-month-lows-as-rate-gap-widens"
   }
  ],
  "calendar": [
@@ -274,8 +276,15 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-15T12:39:59Z",
+ "calendarUpdated": "2026-12-15T13:39:45Z",
  "feed": [
+  {
+   "title": "US producer prices have barely moved the dollar",
+   "text": "US producer prices fell 0.1% in November, as forecast, as petrol prices dropped 15.6%, but core producer prices excluding food and energy rose 0.4% against 0.2% expected, according to the Bureau of Labor Statistics figures reported by FXStreet. A cheaper headline points to cooler inflation while the firmer core points the other way, so the mixed report gave no clear push to further Fed rises, and FXStreet described the dollar's reaction as muted with the dollar index near 106.03, close to its 21-month high. Kraken's price for GBP/USD dipped from about 1.2823 just before 17:30 Dubai to a low near 1.2818 at 17:32, then recovered to about 1.2821 by 17:39, so the number of dirhams per pound is little changed.",
+   "when": "2026-12-15T13:30:00Z",
+   "t": "2026-12-15T13:39:45Z",
+   "rate": 1.28202
+  },
   {
    "title": "Sterling has dipped and recovered as the dollar touched a new high",
    "text": "Kraken's price for GBP/USD eased from about 1.2837 at 14:45 Dubai to a low near 1.2810 at 16:05 Dubai, then recovered to about 1.2824 by 16:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0742 to 1.0724 before recovering, so this was a firmer dollar rather than news about the pound, and FXStreet reported the dollar index briefly above 106.00, a fresh 21-month high, as markets bet on another Fed rise in January. No scheduled US or UK figure came out this afternoon, and no report read names a single event behind the dip, with traders waiting for US producer prices at 17:30 Dubai.",
@@ -416,12 +425,6 @@
    "text": "Kraken's price for GBP/USD has stayed between about 1.2945 and 1.2961 since the fall to 1.2950 at 18:39 Dubai, and stood near 1.2953 at 19:36, so there are about as many dirhams per pound as at the last update; EUR/USD slipped from about 1.0798 to 1.0793 over the same hour. ActionForex said on Thursday that markets now put the chance of a Fed rise in January at about 80.4%, up from about 75.8% before the US inflation figure, with the dollar index up about 0.4% on the day near 105. Firmer bets on another Fed rise keep US interest rates attractive and support the dollar, which means fewer dirhams per pound; no report read names a separate cause for the drop between 18:30 and 18:39 Dubai.",
    "t": "2026-12-10T15:39:24Z",
    "rate": 1.2955
-  },
-  {
-   "title": "The dollar has firmed again after the US inflation figure",
-   "text": "Kraken's price for GBP/USD fell from about 1.3000 at 17:57 Dubai to 1.2980 at 18:03, recovered to about 1.2991 by 18:25, then fell again as New York trading opened to 1.2954 at 18:36, so there are fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0839 to 1.0803, so this was a broadly firmer dollar rather than a weaker pound. No report read names a cause for the fall after 18:00 Dubai; it follows US inflation figures that matched forecasts and so left the Fed's plan for two more rises in 2027 in place.",
-   "t": "2026-12-10T14:39:15Z",
-   "rate": 1.29556
   }
  ]
 }
