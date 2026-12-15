@@ -1,34 +1,58 @@
 {
- "updated": "2026-12-14T17:39:28Z",
- "headline": "Sterling is about 1.2906 dollars on Monday morning, little changed from Friday and still close to its weakest since April 2025, as expected Fed rises keep the dollar firm. This is a busy week for the pound, with UK jobs figures on Tuesday, UK inflation on Wednesday and the Bank of England's decision on Thursday.",
+ "updated": "2026-12-15T03:40:50Z",
+ "headline": "Sterling is about 1.2835 dollars on Tuesday morning, a touch lower than on Monday evening and at its weakest since April 2025, as expected Fed rises keep the dollar near a 21-month high. UK jobs figures come out at 11:00 Dubai this morning, ahead of UK inflation on Wednesday and the Bank of England's decision on Thursday.",
  "drivers": [
   {
    "title": "The Fed",
-   "text": "The Fed raised its range by a quarter point to 4.00% to 4.25% on 9 December and signalled at least two more rises in 2027, and FXStreet said on 13 December that markets put the chance of another rise in January at 82.7%. Expected Fed rises support the dollar, which means fewer dirhams per pound."
+   "text": "The Fed raised its range by a quarter point to 4.00% to 4.25% on 9 December and its projections point to at least another half point of rises in 2027, and FXStreet reported on 15 December that the Fed's Alberto Musalem backed a few more rises through the spring. Expected Fed rises support the dollar, which means fewer dirhams per pound."
   },
   {
    "title": "The strong dollar",
-   "text": "Reuters reported on 11 December that the dollar index was near 105.5, heading for a seventh weekly gain and its highest since March 2025, helped by a retreat from shares linked to artificial intelligence. A firm dollar means fewer dirhams per pound."
+   "text": "FXStreet put the dollar index near a 21-month high of 105.97 in Asian trading on 15 December, after seven weekly gains in a row, and reports on 14 December said the dollar is up more than 7% this year. A firm dollar means fewer dirhams per pound."
+  },
+  {
+   "title": "The Bank of England",
+   "text": "FXStreet said on 15 December that money markets put the chance of a quarter point rise to 4.25% on Thursday at about 86%, though some analysts expect a hold, and Forex Factory's consensus has three of the nine policymakers voting to hold. UK growth was flat in October, slightly below forecast. Expected rises support the pound, so a hold would weigh on it."
   },
   {
    "title": "Oil and the Gulf",
    "text": "Brent crude settled at $84.77 (about £66) a barrel on 11 December, down 6.0% on the day and its lowest since 7 August, as Gulf tension eased, according to FinanceFeeds. Cheaper oil and calmer Gulf tension tend to weaken the dollar, while any fresh attacks would work the other way."
-  },
-  {
-   "title": "The Bank of England",
-   "text": "Forex Factory's consensus is for the Bank of England to raise its rate by a quarter point to 4.25% on 17 December, with three of the nine policymakers expected to vote to hold. UK growth was flat in October, slightly below forecast. Expected rises support the pound."
   }
  ],
  "lower": [
-  "UK jobs figures on Tuesday or inflation on Wednesday weaker than forecast would add to doubts about a Bank of England rise on Thursday, which would weigh on the pound.",
-  "Firm talk from Fed policymakers this week, or a further fall in shares linked to artificial intelligence, would tend to strengthen the dollar and mean fewer dirhams per pound."
+  "UK jobs figures this morning or inflation on Wednesday weaker than forecast would add to doubts about a Bank of England rise on Thursday, which would weigh on the pound.",
+  "US producer prices this afternoon or retail sales on Wednesday stronger than forecast, or further firm talk from Fed policymakers, would tend to strengthen the dollar and mean fewer dirhams per pound."
  ],
  "higher": [
-  "UK inflation above the 3.7% forecast on Wednesday, or a Bank of England rise with firm guidance on Thursday, would tend to lift the pound.",
-  "Weak US retail sales on Wednesday, or a further fall in oil, would tend to weaken the dollar and mean more dirhams per pound."
+  "A fall in UK unemployment below 4.6% or pay growth above 3.4% this morning, UK inflation above the 3.7% forecast on Wednesday, or a Bank of England rise with firm guidance on Thursday would tend to lift the pound.",
+  "Softer US producer prices this afternoon or weak US retail sales on Wednesday would tend to weaken the dollar and mean more dirhams per pound."
  ],
- "watch": "UK jobs figures come out on Tuesday 15 December at 11:00 Dubai, with unemployment forecast at 4.6% and pay growth at 3.4%; a lower jobless rate or firmer pay would tend to help someone selling pounds for dirhams. UK inflation follows on Wednesday at 11:00 Dubai, forecast at 3.7%, and the Bank of England decides on Thursday at 16:00 Dubai.",
+ "watch": "UK jobs figures come out today, Tuesday 15 December, at 11:00 Dubai, with unemployment forecast at 4.6% and pay growth at 3.4%; a lower jobless rate or firmer pay would tend to help someone selling pounds for dirhams. US producer prices follow at 17:30 Dubai, forecast at minus 0.2% on the month, where a softer figure would help, and UK inflation comes on Wednesday at 11:00 Dubai, forecast at 3.7%.",
  "sources": [
+  {
+   "title": "British Pound declines as US Dollar gains on hawkish Fed outlook",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-declines-as-us-dollar-gains-on-hawkish-fed-outlook-202612150144",
+   "date": "15 Dec"
+  },
+  {
+   "title": "United States Dollar Index hits 21-month highs amid hawkish Fed policy",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/news/united-states-dollar-index-hits-21-month-highs-amid-hawkish-fed-policy-202612150334",
+   "date": "15 Dec"
+  },
+  {
+   "title": "Dollar Holds Near 21-Month High Ahead of Central Bank Decisions",
+   "site": "ByteWire News",
+   "url": "https://bytewire.news/dollar-holds-near-21-month-high-ahead-of-central-bank-decisions/",
+   "date": "14 Dec"
+  },
+  {
+   "title": "GBP/USD and EUR/USD minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=15",
+   "date": "15 Dec"
+  },
   {
    "name": "FinScans: Pound Sterling slides to 20-month lows as rate gap widens against dollar, 14 December 2026",
    "url": "https://finscans.com/news/2026/12/14/pound-sterling-slides-to-20-month-lows-as-rate-gap-widens"
@@ -72,30 +96,6 @@
    "site": "TMGM",
    "url": "https://tmgm.com/en-in/analysis/market-news/article/australian-dollar-steadies-below-06550-as-trump-xi-meeting-looms-202612132325",
    "date": "13 Dec"
-  },
-  {
-   "title": "Oil price today: Brent $84.77, lowest settle since August",
-   "site": "FinanceFeeds",
-   "url": "https://financefeeds.com/oil-price-today-brent-84-77-sunday-futures-reopen-lowest-settle-since-august-bull-90-bear-79/",
-   "date": "13 Dec"
-  },
-  {
-   "title": "Dollar heads for eighth weekly gain versus euro on rate outlook (Reuters)",
-   "site": "Investing.com",
-   "url": "https://www.investing.com/news/economy-news/king-dollar-reigns-as-ai-trade-turns-sour-5080840",
-   "date": "11 Dec"
-  },
-  {
-   "title": "Economic calendar this week",
-   "site": "Forex Factory",
-   "url": "https://www.forexfactory.com/calendar",
-   "date": "14 Dec"
-  },
-  {
-   "title": "GBP/USD hourly prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=60",
-   "date": "14 Dec"
   }
  ],
  "calendar": [
@@ -138,9 +138,9 @@
    "impact": "High",
    "name": "US producer prices, month on month",
    "title": "PPI m/m",
-   "forecast": "-0.2%",
+   "forecast": "-0.1%",
    "previous": "0.3%",
-   "good": "Lower than -0.2%",
+   "good": "Lower than -0.1%",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
@@ -215,7 +215,7 @@
    "impact": "High",
    "name": "Bank of England vote split",
    "title": "MPC Official Bank Rate Votes",
-   "forecast": "6-0-3",
+   "forecast": "5-0-4",
    "previous": "9-0-0",
    "good": "A rise, or more votes for one",
    "why": "UK rates higher than expected lift the pound."
@@ -237,9 +237,9 @@
    "impact": "Medium",
    "name": "US: Philly Fed Manufacturing Index",
    "title": "Philly Fed Manufacturing Index",
-   "forecast": "11.8",
+   "forecast": "12.3",
    "previous": "6.3",
-   "good": "Lower than 11.8",
+   "good": "Lower than 12.3",
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   },
   {
@@ -248,9 +248,9 @@
    "impact": "Medium",
    "name": "UK retail sales, month on month",
    "title": "Retail Sales m/m",
-   "forecast": "-0.2%",
+   "forecast": "-0.3%",
    "previous": "0.7%",
-   "good": "Higher than -0.2%",
+   "good": "Higher than -0.3%",
    "why": "Stronger UK figures make a Bank of England rise more likely, which lifts the pound."
   },
   {
@@ -276,8 +276,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-14T17:39:28Z",
+ "calendarUpdated": "2026-12-15T03:40:50Z",
  "feed": [
+  {
+   "title": "Sterling has drifted to a fresh low overnight as the dollar stays firm",
+   "text": "Kraken's price for GBP/USD eased from about 1.2843 at the last update, late on Monday evening, to a low near 1.2831 at about 06:50 Dubai on Tuesday, and stood near 1.2835 at 07:30, so there are slightly fewer dirhams per pound than at the last update. EUR/USD slipped over the same stretch from about 1.0739 to 1.0734, so this was a slightly firmer dollar rather than news about the pound, with FXStreet putting the dollar index near a 21-month high of 105.97 in Asian trading. FXStreet also reported that the Fed's Alberto Musalem backed a few more rate rises through the spring, which supports the dollar; no UK news came out overnight.",
+   "t": "2026-12-15T03:40:50Z",
+   "rate": 1.28349
+  },
   {
    "title": "Sterling has slipped to another low as the dollar stays firm",
    "text": "Kraken's price for GBP/USD fell from about 1.2858 at 19:40 Dubai to about 1.2837 by 21:25 Dubai and stood near 1.2843 at 21:35, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell with it from 20:55 to 21:00 Dubai, from about 1.0741 to 1.0734, then recovered while the pound stayed lower, so this was a firmer dollar with the pound a little weaker as well. FinScans reported on Monday that the pound had broken below 1.2900 to a 20-month low as the gap between US and UK interest rates widens, but no scheduled figure came out this evening and no report read names a single event behind this latest dip.",
@@ -418,12 +424,6 @@
    "text": "Kraken's price for GBP/USD rose from about 1.3022 at 13:36 Dubai to 1.3040 at 14:18, then eased to about 1.3029 by 14:33, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same stretch from about 1.0859 to 1.0865, so this was mostly a slightly softer dollar rather than a firmer pound, but no report read names a cause. FXStreet said on Thursday that the dollar index was little changed as traders waited for the US inflation figure at 17:30 Dubai, forecast at 3.7% a year.",
    "t": "2026-12-10T10:38:58Z",
    "rate": 1.30313
-  },
-  {
-   "title": "Sterling has edged back up as the dollar eased",
-   "text": "Kraken's price for GBP/USD rose from about 1.3008 at 12:39 Dubai to 1.3027 at 13:24, dipped to 1.3020 at 13:33 and stood near 1.3023 at 13:36, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same hour from about 1.0845 to 1.0859, so this was a slightly softer dollar rather than a firmer pound, but no report read names a cause. Markets are waiting for the US inflation figure at 17:30 Dubai today, forecast at 3.7% a year.",
-   "t": "2026-12-10T09:38:58Z",
-   "rate": 1.3024
   }
  ]
 }
