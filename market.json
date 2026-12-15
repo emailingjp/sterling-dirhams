@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:39:43Z",
+ "updated": "2026-12-15T17:39:33Z",
  "headline": "Sterling is about 1.2833 dollars on Tuesday evening, near its weakest since April 2025, after UK unemployment rose more than expected and with the dollar still near a 21-month high on expected Fed rises. US producer prices gave the dollar no clear push this afternoon, and UK inflation on Wednesday and the Bank of England's decision on Thursday come next.",
  "drivers": [
   {
@@ -30,6 +30,10 @@
  "watch": "UK inflation comes out on Wednesday 16 December at 11:00 Dubai, forecast at 3.7%, where a higher figure would tend to help someone selling pounds for dirhams. The Bank of England decides on rates on Thursday.",
  "sources": [
   {
+   "name": "Kraken public GBP/USD and EUR/USD prices, 15 December 2026",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5"
+  },
+  {
    "title": "US Producer Price Index rises 5.7% YoY in November vs. 5.9% expected",
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335",
@@ -44,10 +48,6 @@
   {
    "name": "FXStreet: Gold rebounds toward $3,700 ahead of US PPI data, 15 December 2026",
    "url": "https://www.fxstreet.com/news/gold-rebounds-toward-3-700-ahead-of-us-ppi-data-202612151054"
-  },
-  {
-   "name": "Kraken public prices, GBP/USD and EUR/USD five-minute bars, 15 December 2026",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5"
   },
   {
    "title": "US Dollar extends rally to 21-month high ahead of producer inflation data",
@@ -276,8 +276,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-15T15:39:43Z",
+ "calendarUpdated": "2026-12-15T17:39:33Z",
  "feed": [
+  {
+   "title": "Sterling has edged higher as the dollar softened, with no clear cause",
+   "text": "Kraken's price for GBP/USD rose from about 1.2833 at 19:45 Dubai to a high near 1.2851 at 21:15, and stood near 1.2848 at 21:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same stretch from about 1.0745 to 1.0766, so this was a slightly softer dollar rather than news about the pound, after the dollar index's run to a 21-month high earlier in the day. No scheduled US or UK figure came out this evening, and no report read names an event behind the move.",
+   "t": "2026-12-15T17:39:33Z",
+   "rate": 1.28493
+  },
   {
    "title": "Sterling has edged up as the dollar eased, with no clear cause",
    "text": "Kraken's price for GBP/USD rose from about 1.2817 at 18:15 Dubai to a high near 1.2837 at 18:50, slipped to about 1.2823 by 19:20, and stood near 1.2833 at 19:35, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same half hour from about 1.0735 to 1.0755 before easing back, so this was a slightly softer dollar rather than news about the pound, with the dollar index still near the 21-month high of about 106 that FXStreet reported after the producer price figures. No scheduled US or UK figure came out at that time, and no report read names an event behind the move.",
@@ -419,12 +425,6 @@
    "text": "US shares sold off heavily on Thursday, with the Nasdaq down 2.2%, the Dow Jones down 2.5% and the S&P 500 down 1.9% according to FXStreet, which linked the fall to worries over spending on AI and the Fed's firm stance; the dollar index rose above 105.30, its highest for 21 months, even though the 10-year US Treasury yield fell 5 basis points to 4.91%. When shares fall this hard, investors tend to move into the dollar for safety and cash, which means fewer dirhams per pound. Kraken's price for GBP/USD fell from about 1.2950 at 21:00 Dubai to 1.2925 at 21:45 and stood near 1.2922 at 22:38, while EUR/USD fell from about 1.0801 to 1.0782 over the same stretch, so this was mainly a stronger dollar.",
    "t": "2026-12-10T18:39:18Z",
    "rate": 1.29238
-  },
-  {
-   "title": "Sterling has dipped and partly recovered as the dollar firmed",
-   "text": "Kraken's price for GBP/USD fell from about 1.2953 at 19:44 Dubai to 1.2930 at 20:00, recovered to about 1.2948 by 20:12 and stood near 1.2941 at 20:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0795 to 1.0779 and then recovered to about 1.0790, so this was a broadly firmer dollar rather than a weaker pound. No report read names a cause for the fall between 19:45 and 20:00 Dubai.",
-   "t": "2026-12-10T16:39:11Z",
-   "rate": 1.29449
   }
  ]
 }
