@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:39:29Z",
+ "updated": "2026-12-16T13:39:39Z",
  "headline": "Sterling is about 1.2750 dollars in the London afternoon on Wednesday, near its weakest since April 2025, after softer UK inflation and business surveys trimmed bets on a Bank of England rise, with the dollar close to a 21-month high on expected Fed rises. US retail sales at 17:30 Dubai and the Bank of England's decision on Thursday come next.",
  "drivers": [
   {
@@ -20,15 +20,27 @@
   }
  ],
  "lower": [
-  "A Bank of England hold on Thursday, or a rise with soft guidance after this morning's softer inflation, would tend to weigh on the pound.",
-  "US retail sales this afternoon stronger than the flat reading forecast, or further firm talk from Fed policymakers, would tend to strengthen the dollar and mean fewer dirhams per pound."
+  "A Bank of England hold on Thursday, or a rise with soft guidance after this morning's softer inflation and weak business surveys, would tend to weigh on the pound.",
+  "Firm talk from Fed policymakers, or strong US figures later in the week, would tend to strengthen the dollar and mean fewer dirhams per pound."
  ],
  "higher": [
   "A Bank of England rise to 4.25% on Thursday with firm guidance, despite this morning's softer inflation, would tend to lift the pound.",
-  "Weak US retail sales this afternoon would make further Fed rises less certain, which would tend to weaken the dollar and mean more dirhams per pound."
+  "Weak US figures later in the week would make further Fed rises less certain, which would tend to weaken the dollar and mean more dirhams per pound."
  ],
- "watch": "US retail sales come out today, Wednesday 16 December, at 17:30 Dubai, forecast flat, where a weak US figure would tend to help someone selling pounds for dirhams. US business surveys follow at 18:45 Dubai, and the Bank of England decides on Thursday at 16:00 Dubai, where a rise with firm guidance would help.",
+ "watch": "The Bank of England decides on Thursday 17 December at 16:00 Dubai, with a quarter point rise to 4.25% forecast on a vote of five to four, where a rise with firm guidance would tend to help someone selling pounds for dirhams. The US Philadelphia Fed factory survey follows at 17:30 Dubai, forecast at 12.3, where a weaker figure would help.",
  "sources": [
+  {
+   "title": "Advance Monthly Sales for Retail and Food Services, November 2026",
+   "site": "US Census Bureau",
+   "url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+   "date": "16 Dec"
+  },
+  {
+   "title": "US November Retail Sales Flat From Month Earlier, Matching Forecasts",
+   "site": "Bloomingbit",
+   "url": "https://en.bloomingbit.io/feed/news/126730",
+   "date": "16 Dec"
+  },
   {
    "name": "Reuters via Bermuda Broadcasting: Sterling slips as soft economic data dampens BoE rate hike bets (16 December 2026)",
    "url": "https://bbc.bm/sterling-slips-as-soft-economic-data-dampens-boe-rate-hike-bets"
@@ -82,18 +94,6 @@
    "site": "Reuters via Investing.com",
    "url": "https://za.investing.com/news/economy-news/dollarholds-groundas-traders-brace-for-more-rate-rises-4630404",
    "date": "16 Dec"
-  },
-  {
-   "title": "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets",
-   "site": "FXStreet",
-   "url": "https://fxstreet.com/news/united-states-dollar-index-gains-as-hot-core-inflation-reinforces-fed-rate-hike-bets-202612160225",
-   "date": "16 Dec"
-  },
-  {
-   "title": "Pound sets a new low on doubtful pay data ahead of the BoE",
-   "site": "FXStreet",
-   "url": "https://fxstreet.com/news/pound-sets-a-new-low-on-doubtful-pay-data-ahead-of-the-boe-202612152225",
-   "date": "15 Dec"
   }
  ],
  "calendar": [
@@ -274,8 +274,22 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-16T12:39:29Z",
+ "calendarUpdated": "2026-12-16T13:39:39Z",
  "feed": [
+  {
+   "title": "Sterling has edged up as the dollar softened before US retail sales",
+   "text": "Kraken's price for GBP/USD rose from about 1.2743 at 16:32 Dubai to about 1.2763 by 16:46, so there are slightly more dirhams per pound than at the last update. EUR/USD also rose over the same quarter hour, from about 1.0700 to 1.0709, so most of the move was a softer dollar rather than news about the pound. No scheduled US or UK figure came out at that time, and no report read names a single event behind the move.",
+   "when": "2026-12-16T12:32:00Z",
+   "t": "2026-12-16T13:39:39Z",
+   "rate": 1.27595
+  },
+  {
+   "title": "US retail sales were flat, as forecast",
+   "text": "The Census Bureau said retail sales were unchanged in November, in line with the flat reading forecast, with October revised up to a 0.3% rise; sales excluding cars were also flat against a small fall forecast. A result so close to forecast does little to change expectations of further Fed rises, so it gave the dollar no clear push either way. Kraken's price for GBP/USD dipped from about 1.2761 just before 17:30 Dubai to about 1.2756 within two minutes, rose to about 1.2768 by 17:35, then settled near 1.2759 by 17:38, about where it was before the release.",
+   "when": "2026-12-16T13:30:00Z",
+   "t": "2026-12-16T13:39:39Z",
+   "rate": 1.27595
+  },
   {
    "title": "Sterling has slipped further during the London afternoon",
    "text": "Kraken's price for GBP/USD fell from about 1.2763 at 15:45 Dubai to a low near 1.2737 at 16:20, then recovered to about 1.2748 by 16:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD barely moved while most of the fall happened, holding near 1.0700, so this was mainly the pound rather than the dollar, following a morning in which Reuters reported softer UK inflation and business surveys trimming bets on a Bank of England rise this week. No scheduled US or UK figure came out at that time, and no report read names a single event behind this move, with US retail sales due at 17:30 Dubai.",
@@ -411,19 +425,6 @@
    "text": "Kraken's price for GBP/USD held near 1.2915 to 1.2917 from 20:50 to 21:12 Dubai, then fell to about 1.2902 by 21:30 and stood near 1.2903 at 21:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0784 to 1.0770, so this was a slightly firmer dollar rather than a weaker pound. No report read names a cause for the move, which came as London trading wound down for the weekend; the next scheduled item is the Fed's Christopher Waller at 23:00 Dubai.",
    "t": "2026-12-11T17:39:08Z",
    "rate": 1.29024
-  },
-  {
-   "title": "Sterling has slipped this evening while the euro held steady",
-   "text": "Kraken's price for GBP/USD eased from about 1.2933 at 19:40 Dubai to 1.2925 by 20:00 and a low near 1.2915 at 20:30, and stood near 1.2921 at 20:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD was about 1.0783 at both ends of that stretch, so this was a softer pound rather than a firmer dollar. An FXStreet note on Friday afternoon said the pound had resumed its decline, pointing to October's flat UK growth and a dollar still firm after the Fed's rise, but no report read names a cause for this particular slip.",
-   "t": "2026-12-11T16:39:26Z",
-   "rate": 1.29207
-  },
-  {
-   "title": "Sterling has dipped as US trading opened and then recovered",
-   "text": "Kraken's price for GBP/USD eased from about 1.2946 at 17:40 Dubai to 1.2941 by 18:30, then fell to a low near 1.2919 between 19:00 and 19:15 after Wall Street opened, and recovered to about 1.2934 by 19:35, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0806 to 1.0783 before recovering to about 1.0786, so this was a slightly firmer dollar rather than a weaker pound. Reuters said US shares struggled for direction at the open as a recovery in AI stocks met falling oil and bets on further Fed rises, but no report read names a cause for the dip itself.",
-   "when": "2026-12-11T14:30:00Z",
-   "t": "2026-12-11T15:40:21Z",
-   "rate": 1.29319
   }
  ]
 }
