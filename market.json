@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T03:39:52Z",
- "headline": "Sterling is about 1.2820 dollars early on Wednesday, near its weakest since April 2025, with the dollar close to a 21-month high on expected Fed rises and the pound held back by Tuesday's rise in UK unemployment to 4.7%. UK inflation at 11:00 Dubai, forecast at 3.7%, and the Bank of England's decision on Thursday come next.",
+ "updated": "2026-12-16T07:39:08Z",
+ "headline": "Sterling is about 1.2790 dollars late on Wednesday morning, near its weakest since April 2025, after UK inflation held at 3.6% against 3.7% forecast, with the dollar close to a 21-month high on expected Fed rises. US retail sales at 17:30 Dubai and the Bank of England's decision on Thursday come next.",
  "drivers": [
   {
    "title": "The Fed",
@@ -20,15 +20,27 @@
   }
  ],
  "lower": [
-  "UK inflation at 11:00 Dubai weaker than the 3.7% forecast, or core inflation below 2.9%, would add to doubts about a Bank of England rise on Thursday after Tuesday's rise in unemployment, which would weigh on the pound.",
+  "A Bank of England hold on Thursday, or a rise with soft guidance after this morning's softer inflation, would tend to weigh on the pound.",
   "US retail sales this afternoon stronger than the flat reading forecast, or further firm talk from Fed policymakers, would tend to strengthen the dollar and mean fewer dirhams per pound."
  ],
  "higher": [
-  "UK inflation above the 3.7% forecast this morning, or a Bank of England rise with firm guidance on Thursday, would tend to lift the pound.",
+  "A Bank of England rise to 4.25% on Thursday with firm guidance, despite this morning's softer inflation, would tend to lift the pound.",
   "Weak US retail sales this afternoon would make further Fed rises less certain, which would tend to weaken the dollar and mean more dirhams per pound."
  ],
- "watch": "UK inflation comes out today, Wednesday 16 December, at 11:00 Dubai, forecast at 3.7% with core at 2.9%, where higher figures would tend to help someone selling pounds for dirhams. UK business surveys follow at 13:30 Dubai and US retail sales at 17:30 Dubai, where a weak US figure would help, and the Bank of England decides on Thursday at 16:00 Dubai.",
+ "watch": "UK business surveys come out today, Wednesday 16 December, at 13:30 Dubai, and US retail sales at 17:30 Dubai, forecast flat, where a weak US figure would tend to help someone selling pounds for dirhams. The Bank of England decides on Thursday at 16:00 Dubai, where a rise with firm guidance would help.",
  "sources": [
+  {
+   "title": "Consumer price inflation, UK: November 2026",
+   "site": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/latest",
+   "date": "16 Dec"
+  },
+  {
+   "title": "UK inflation holds at 3.6% in November, below forecasts, before BoE vote",
+   "site": "MLQ",
+   "url": "https://mlq.ai/news/uk-inflation-holds-at-36-in-november-below-forecasts-before-boe-vote/",
+   "date": "16 Dec"
+  },
   {
    "title": "Dollar holds ground as traders brace for more rate rises",
    "site": "Reuters via Investing.com",
@@ -83,18 +95,6 @@
    "title": "EUR/USD trades below 1.0750 as euro faces eighth straight weekly decline",
    "site": "FinScans",
    "url": "https://finscans.com/news/2026/12/15/eurusd-trades-below-10750-as-euro-faces-eighth-straight",
-   "date": "15 Dec"
-  },
-  {
-   "title": "Sterling in focus ahead of UK unemployment, CPI and BoE rate decision",
-   "site": "ATFX",
-   "url": "https://www.atfxcapital.com/en/analysis/market-news/20261215-daily-market-highlight",
-   "date": "15 Dec"
-  },
-  {
-   "title": "Labour market overview, UK: December 2026",
-   "site": "Office for National Statistics",
-   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
    "date": "15 Dec"
   }
  ],
@@ -276,8 +276,15 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-16T03:39:52Z",
+ "calendarUpdated": "2026-12-16T07:39:08Z",
  "feed": [
+  {
+   "title": "Sterling has fallen after softer UK inflation",
+   "text": "UK inflation held at 3.6% in November against 3.7% forecast, and core inflation stayed at 2.8% against 2.9% forecast, the ONS said, with petrol and diesel prices the largest downward pull. Softer inflation the day before Thursday's Bank of England decision makes a rate rise less certain, which weighs on the pound, while EUR/USD barely moved, so this was news about the pound rather than the dollar. Kraken's price for GBP/USD dropped from about 1.2812 just before 11:00 Dubai to about 1.2786 within the minute, recovered to about 1.2805 by 11:05, then slid back to near 1.2789 by 11:15, where it stood at 11:38, so there are fewer dirhams per pound than at this morning's update.",
+   "when": "2026-12-16T07:00:00Z",
+   "t": "2026-12-16T07:39:08Z",
+   "rate": 1.27904
+  },
   {
    "title": "Sterling has slipped as the dollar firmed in Asian trading",
    "text": "Kraken's price for GBP/USD fell from about 1.2832 at 06:00 Dubai to about 1.2820 by 06:20 and stood near 1.2820 at 07:35, so there are slightly fewer dirhams per pound than at last night's update. EUR/USD fell at the same moment from about 1.0755 to 1.0742, so this was a firmer dollar rather than news about the pound, as Reuters reported traders bracing for more Fed rises, with futures putting the chance of a quarter point rise in January at about 81.5% and the New York Fed's John Williams saying higher borrowing costs would likely be needed next year. No report read names a single event at 06:00 Dubai.",
@@ -419,12 +426,6 @@
    "when": "2026-12-11T07:00:00Z",
    "t": "2026-12-11T07:39:17Z",
    "rate": 1.29353
-  },
-  {
-   "title": "Sterling has slipped overnight as US shares closed at their lows",
-   "text": "US shares kept falling into Thursday's close, with the Dow Jones down 3.13%, the S&P 500 down 2.91% and the Nasdaq down 3.03%, as steady US inflation, the Fed's firm stance and fresh worries over the financing of AI data centres hit sentiment; the 10-year Treasury yield ended little changed near 4.93%. When shares fall this hard, investors tend to move into the dollar for safety, which means fewer dirhams per pound. Kraken's price for GBP/USD fell from about 1.2925 at 22:30 Dubai to a low near 1.2899 at 00:45, and has stayed between about 1.2900 and 1.2915 since, near 1.2902 at 07:30; EUR/USD fell from about 1.0782 to 1.0751 over the same stretch and is now near 1.0765, so this was mainly a stronger dollar.",
-   "t": "2026-12-11T03:39:34Z",
-   "rate": 1.29028
   }
  ]
 }
