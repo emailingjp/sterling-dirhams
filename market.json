@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:39:00Z",
+ "updated": "2026-12-16T15:39:05Z",
  "headline": "Sterling is about 1.2770 dollars in the late London afternoon on Wednesday, near its weakest since April 2025, after softer UK inflation and business surveys trimmed bets on a Bank of England rise, with the dollar close to a 21-month high on expected Fed rises. US retail sales came in flat as forecast, and the Bank of England's decision on Thursday at 16:00 Dubai comes next.",
  "drivers": [
   {
@@ -275,8 +275,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-16T14:39:00Z",
+ "calendarUpdated": "2026-12-16T15:39:05Z",
  "feed": [
+  {
+   "title": "Sterling has slipped as the dollar firmed in the early New York afternoon",
+   "text": "Kraken's price for GBP/USD fell from about 1.2770 at 19:00 Dubai to a low near 1.2754 by 19:20, then recovered to about 1.2763 by 19:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell in step over the same 20 minutes, from about 1.0703 to 1.0686, so this was mostly a firmer dollar rather than news about the pound. No scheduled US or UK figure came out at that time, and no report read names an event behind the move, with the Bank of England's decision due on Thursday at 16:00 Dubai.",
+   "t": "2026-12-16T15:39:05Z",
+   "rate": 1.27625
+  },
   {
    "title": "Sterling has edged up as the dollar eased slightly",
    "text": "Kraken's price for GBP/USD rose from about 1.2760 at 17:40 Dubai to about 1.2775 by 18:30, then eased to about 1.2769 by 18:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose and fell in step, from about 1.0698 at 18:15 to about 1.0708 by 18:25, so the swing came mostly from small moves in the dollar rather than news about the pound. No scheduled US or UK figure came out in that hour, and no report read names an event behind the move, with the Bank of England's decision due on Thursday at 16:00 Dubai.",
@@ -420,12 +426,6 @@
    "text": "Brent crude settled at $84.77 (about £66) a barrel on Friday, down 6.0% on the day and 7.5% on the week, its lowest settlement since 7 August, according to FinanceFeeds. The report put the fall down to a smaller risk premium on Gulf supply after the US House voted to limit US involvement in the Iran war and a change of Israeli prime minister, with rising US stocks adding pressure, though US officials say further attacks remain possible. Cheaper oil and calmer Gulf tension tend to weaken the dollar, but sterling has not gained from it so far, as expected Fed rises continue to support the dollar.",
    "t": "2026-12-14T03:40:26Z",
    "rate": 1.2906
-  },
-  {
-   "title": "The Fed's Waller has spoken on payments and sterling barely moved",
-   "text": "Governor Christopher Waller's appearance on Friday evening was billed as a talk on payments at the 2026 Transatlantic Forum on GeoEconomics, and no report read gives remarks from it on interest rates, inflation or the dollar; the Federal Reserve had not posted a text by 23:38 Dubai. Kraken's price for GBP/USD was about 1.2910 at 23:00 Dubai, rose to 1.2914 by 23:08, fell back to 1.2909 at 23:16 and stood near 1.2913 at 23:38, while EUR/USD hardly changed at about 1.0779 to 1.0780, so there are about as many dirhams per pound as at the last update.",
-   "t": "2026-12-11T19:39:24Z",
-   "rate": 1.29133
   }
  ]
 }
