@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T15:38:53Z",
- "headline": "Sterling is about 1.2733 dollars on Thursday evening, having given back its brief recovery after the Bank of England unexpectedly held rates at 4%. The dollar is still supported by expected Fed rises, while the Bank of England has left the door open to a rise in February.",
+ "updated": "2026-12-17T16:39:15Z",
+ "headline": "Sterling is about 1.2774 dollars on Thursday evening, having climbed back part of its fall after the Bank of England unexpectedly held rates at 4%. The dollar is still supported by expected Fed rises, while the Bank of England has left the door open to a rise in February.",
  "drivers": [
   {
    "title": "The Fed",
@@ -29,6 +29,14 @@
  ],
  "watch": "UK retail sales for November come out on Friday at 11:00 Dubai, forecast to fall 0.3% on the month, where a stronger figure would tend to help someone selling pounds for dirhams. The revised US consumer sentiment survey follows at 19:00 Dubai, forecast at 55.8, where a weaker figure would tend to help, and the Bank of Japan also decides on Friday.",
  "sources": [
+  {
+   "name": "FXStreet: British Pound hits lows near 1.2700 as BoE leaves rates on hold against expectations, 17 December 2026",
+   "url": "https://fxstreet.com/news/british-pound-hits-lows-near-12700-as-boe-leaves-rates-on-hold-against-expectations-202612171232"
+  },
+  {
+   "name": "Kraken public GBP/USD and EUR/USD minute prices, 17 December 2026",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1"
+  },
   {
    "title": "Kraken public GBP/USD and EUR/USD prices",
    "site": "Kraken",
@@ -88,18 +96,6 @@
    "site": "FXStreet",
    "url": "https://fxstreet.com/news/british-pound-edges-up-ahead-of-uk-burnhams-10-year-plans-boe-policy-202612170755",
    "date": "17 Dec"
-  },
-  {
-   "title": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings (Reuters)",
-   "site": "Free Malaysia Today",
-   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/17/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings",
-   "date": "17 Dec"
-  },
-  {
-   "title": "Oil Price Today: Brent $85.54 After Surprise US Stock Draw",
-   "site": "FinanceFeeds",
-   "url": "https://financefeeds.com/oil-price-today-brent-85-wednesday-rebounds-after-surprise-us-stock-draw-bull-90-bear-82/",
-   "date": "16 Dec"
   }
  ],
  "calendar": [
@@ -280,8 +276,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-17T15:38:53Z",
+ "calendarUpdated": "2026-12-17T16:39:15Z",
  "feed": [
+  {
+   "title": "Sterling has climbed back this evening",
+   "text": "Kraken's price for GBP/USD rose from about 1.2723 at 19:41 Dubai to about 1.2749 by 19:56, kept rising to about 1.2776 by 20:24, and stood about 1.2774 at 20:36, so there are more dirhams per pound than at the last update. EUR/USD hardly moved until about 20:09 and then rose from about 1.0700 to 1.0714, so the first part of the climb was the pound firming and the later part was partly a softer dollar. No scheduled US or UK figure came out at that time and no report read names a cause.",
+   "t": "2026-12-17T16:39:15Z",
+   "rate": 1.27757
+  },
   {
    "title": "Sterling has drifted in a narrow range this evening",
    "text": "Kraken's price for GBP/USD dipped from about 1.2737 at 18:39 Dubai to about 1.2722 by 18:45, touched that low again near 19:05, rose to about 1.2741 at 19:10 and stood about 1.2731 at 19:38, so dirhams per pound are a touch lower than at the last update. EUR/USD moved partly in step and partly against it over the same minutes, so the swings came from both the dollar and the pound. No scheduled US or UK figure came out at that time and no report read names a cause.",
@@ -427,12 +429,6 @@
    "when": "2026-12-15T13:30:00Z",
    "t": "2026-12-15T13:39:45Z",
    "rate": 1.28202
-  },
-  {
-   "title": "Sterling has dipped and recovered as the dollar touched a new high",
-   "text": "Kraken's price for GBP/USD eased from about 1.2837 at 14:45 Dubai to a low near 1.2810 at 16:05 Dubai, then recovered to about 1.2824 by 16:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0742 to 1.0724 before recovering, so this was a firmer dollar rather than news about the pound, and FXStreet reported the dollar index briefly above 106.00, a fresh 21-month high, as markets bet on another Fed rise in January. No scheduled US or UK figure came out this afternoon, and no report read names a single event behind the dip, with traders waiting for US producer prices at 17:30 Dubai.",
-   "t": "2026-12-15T12:39:59Z",
-   "rate": 1.28236
   }
  ]
 }
