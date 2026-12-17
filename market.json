@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:38:57Z",
+ "updated": "2026-12-17T19:38:55Z",
  "headline": "Sterling is about 1.2774 dollars on Thursday evening, having climbed back part of its fall after the Bank of England unexpectedly held rates at 4%. The dollar is still supported by expected Fed rises, while the Bank of England has left the door open to a rise in February.",
  "drivers": [
   {
@@ -274,8 +274,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-17T17:38:57Z",
+ "calendarUpdated": "2026-12-17T19:38:55Z",
  "feed": [
+  {
+   "title": "Sterling has edged higher late on Thursday",
+   "text": "Kraken's price for GBP/USD dipped from about 1.2772 at 21:38 Dubai to about 1.2768 by 22:06, then rose steadily from about 1.2774 at 23:00 to about 1.2790 at 23:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by about half as much over the same hour, from about 1.0714 to 1.0721, so the climb came partly from a softer dollar and partly from a firmer pound. No scheduled US or UK figure came out at that time, and no report read names an event behind the move.",
+   "t": "2026-12-17T19:38:55Z",
+   "rate": 1.27909
+  },
   {
    "title": "Sterling has eased back late in the evening",
    "text": "Kraken's price for GBP/USD slipped from about 1.2786 at 21:04 Dubai to about 1.2768 by 21:20, held near that level until 21:30 and stood about 1.2772 at 21:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell by less over the same minutes, from about 1.0716 to 1.0710, so most of the dip came from the pound rather than the dollar. No scheduled US or UK figure came out at that time, and no report read names an event behind the move.",
@@ -420,12 +426,6 @@
    "text": "Kraken's price for GBP/USD rose from about 1.2833 at 19:45 Dubai to a high near 1.2851 at 21:15, and stood near 1.2848 at 21:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same stretch from about 1.0745 to 1.0766, so this was a slightly softer dollar rather than news about the pound, after the dollar index's run to a 21-month high earlier in the day. No scheduled US or UK figure came out this evening, and no report read names an event behind the move.",
    "t": "2026-12-15T17:39:33Z",
    "rate": 1.28493
-  },
-  {
-   "title": "Sterling has edged up as the dollar eased, with no clear cause",
-   "text": "Kraken's price for GBP/USD rose from about 1.2817 at 18:15 Dubai to a high near 1.2837 at 18:50, slipped to about 1.2823 by 19:20, and stood near 1.2833 at 19:35, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same half hour from about 1.0735 to 1.0755 before easing back, so this was a slightly softer dollar rather than news about the pound, with the dollar index still near the 21-month high of about 106 that FXStreet reported after the producer price figures. No scheduled US or UK figure came out at that time, and no report read names an event behind the move.",
-   "t": "2026-12-15T15:39:43Z",
-   "rate": 1.28341
   }
  ]
 }
