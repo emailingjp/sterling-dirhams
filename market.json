@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:39:37Z",
+ "updated": "2026-12-17T08:39:31Z",
  "headline": "Sterling is about 1.2770 dollars on Thursday morning, slightly firmer overnight but still near its weakest against the dollar in more than 18 months, with the dollar held up by expected Fed rises. The Bank of England decides at 16:00 Dubai, where markets price a rise to 4.25% at about 74%, and the European Central Bank also decides on Thursday.",
  "drivers": [
   {
@@ -29,6 +29,12 @@
  ],
  "watch": "The Bank of England decides today at 16:00 Dubai, with a quarter point rise to 4.25% forecast on a vote of five to four, where a rise with firm guidance would tend to help someone selling pounds for dirhams. The US Philadelphia Fed factory survey follows at 17:30 Dubai, forecast at 12.3, where a weaker figure would help.",
  "sources": [
+  {
+   "title": "British Pound edges up ahead of UK Burnham's 10-year plans, BoE policy",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/news/british-pound-edges-up-ahead-of-uk-burnhams-10-year-plans-boe-policy-202612170755",
+   "date": "17 Dec"
+  },
   {
    "title": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings (Reuters)",
    "site": "Free Malaysia Today",
@@ -90,11 +96,6 @@
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/united-kingdom-flash-sp-global-services-pmi-drops-sharply-to-505-in-december-202612160932",
    "date": "16 Dec"
-  },
-  {
-   "title": "FXStreet: EUR/USD Price Forecast, downside likely to extend below 1.0700",
-   "url": "https://www.fxstreet.com/news/eur-usd-price-forecast-downside-likely-extend-below-10700-202612160312",
-   "date": "2026-12-16"
   }
  ],
  "calendar": [
@@ -275,8 +276,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-17T03:39:37Z",
+ "calendarUpdated": "2026-12-17T08:39:31Z",
  "feed": [
+  {
+   "title": "Sterling has risen as the dollar softened in the London morning",
+   "text": "Kraken's price for GBP/USD dipped to about 1.2764 at 12:25 Dubai, then rose to about 1.2784 by 12:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose in step over the same quarter hour, from about 1.0684 to 1.0697, so this was mostly a softer dollar rather than news about the pound. No scheduled US or UK figure came out at that time, and no report read names a single cause, with the Bank of England's decision due at 16:00 Dubai and the UK government's ten year plan also expected today.",
+   "t": "2026-12-17T08:39:31Z",
+   "rate": 1.27826
+  },
   {
    "title": "Sterling has edged up overnight ahead of the Bank of England",
    "text": "Kraken's price for GBP/USD rose from about 1.2743 at 21:38 Dubai to about 1.2759 by 00:30, held near there through the Asian morning, then reached about 1.2774 at 06:00 and stood about 1.2770 at 07:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose a little over the same night, from about 1.0660 to 1.0676, so part of the move was a slightly softer dollar, although Reuters still had the dollar index near a 21-month high at 106.56 in early Asian trade. No scheduled US or UK figure came out overnight, and the Bank of England's decision is due at 16:00 Dubai, with markets pricing a 74% chance of a rise, down from just over 80% late on Tuesday.",
@@ -420,12 +427,6 @@
    "text": "Kraken's price for GBP/USD rose to about 1.2886 at 18:17 Dubai, then fell to about 1.2867 by 18:38 Dubai as New York trading began, so there are fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0760 to 1.0750, so this was mostly a firmer dollar, with the pound a little weaker as well. An updated Reuters report on Monday put sterling down 0.4% on the day at $1.2869, near its weakest since April 2025, and the dollar up 0.3% at 105.78 against six major currencies, but no report read names a single event behind this afternoon's fall.",
    "t": "2026-12-14T14:39:54Z",
    "rate": 1.28641
-  },
-  {
-   "title": "Sterling has eased further as the dollar keeps climbing",
-   "text": "Kraken's price for GBP/USD drifted down from about 1.2890 at 12:40 Dubai to about 1.2878 by 15:25 Dubai, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same stretch from about 1.0766 to 1.0755, so this was a firmer dollar rather than a weaker pound. Reuters reported on Monday that the dollar rose 0.2% to 105.71 against six major currencies after seven straight weekly gains, with Brown Brothers Harriman pointing to strong US activity, a firm job market and sticky inflation keeping the Fed leaning towards higher rates; no report read names a single event behind this afternoon's dip.",
-   "t": "2026-12-14T11:39:40Z",
-   "rate": 1.28755
   }
  ]
 }
