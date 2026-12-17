@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T11:39:08Z",
- "headline": "Sterling is about 1.2770 dollars on Thursday morning, slightly firmer overnight but still near its weakest against the dollar in more than 18 months, with the dollar held up by expected Fed rises. The Bank of England decides at 16:00 Dubai, where markets price a rise to 4.25% at about 74%, and the European Central Bank also decides on Thursday.",
+ "updated": "2026-12-17T12:39:31Z",
+ "headline": "Sterling is about 1.2754 dollars on Thursday afternoon after the Bank of England unexpectedly held rates at 4%, and remains near its weakest against the dollar in more than 18 months. The dollar is still supported by expected Fed rises, while the Bank of England has left the door open to a rise in February.",
  "drivers": [
   {
    "title": "The Fed",
@@ -12,7 +12,7 @@
   },
   {
    "title": "The Bank of England",
-   "text": "A quarter point rise to 4.25% on Thursday is forecast, on a vote of five to four. Reuters reported on 17 December that LSEG data put the chance of a rise at 74%, down from just over 80% late on Tuesday, after a smaller than expected rise in UK inflation. Expected rises support the pound, so a hold would weigh on it."
+   "text": "The Bank held Bank Rate at 4% on 17 December on a vote of five to four, with four members wanting a quarter point rise, after markets had priced a rise at about 73%. It said a rise might come at its next meeting on 4 February 2027 if inflation pressures build, with November inflation at 3.6%. The surprise hold weighed on the pound, while firmer talk of a February rise would support it."
   },
   {
    "title": "Oil and the Gulf",
@@ -27,8 +27,26 @@
   "A Bank of England rise to 4.25% with firm guidance, or more votes for a rise than expected, would tend to lift the pound.",
   "A weak Philadelphia Fed survey would make a January Fed rise less certain, which would tend to weaken the dollar and mean more dirhams per pound."
  ],
- "watch": "The Bank of England decides today at 16:00 Dubai, with a quarter point rise to 4.25% forecast on a vote of five to four, where a rise with firm guidance would tend to help someone selling pounds for dirhams. The US Philadelphia Fed factory survey follows at 17:30 Dubai, forecast at 12.3, where a weaker figure would help.",
+ "watch": "The US Philadelphia Fed factory survey comes out today at 17:30 Dubai, forecast at 12.3, where a weaker figure would tend to help someone selling pounds for dirhams. The Bank of Japan decides on Friday, and the Bank of England's next decision is on 4 February 2027.",
  "sources": [
+  {
+   "title": "Instant view: Bank of England surprises with decision to leave rates",
+   "site": "Global Banking and Finance (Reuters)",
+   "url": "https://www.globalbankingandfinance.com/instant-view-bank-england-surprises-decision-leave-rates/",
+   "date": "17 Dec"
+  },
+  {
+   "title": "Bank of England narrowly votes to leave interest rates unchanged",
+   "site": "Investing.com",
+   "url": "https://uk.investing.com/news/economy-news/bank-of-england-narrowly-votes-to-leave-interest-rates-unchanged-5041672",
+   "date": "17 Dec"
+  },
+  {
+   "title": "Live: Bank of England holds interest rates at 4%",
+   "site": "MoneyWeek",
+   "url": "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates",
+   "date": "17 Dec"
+  },
   {
    "title": "Sterling nudges up versus dollar as Bank of England decision looms",
    "site": "Reuters via AOL",
@@ -79,22 +97,6 @@
    "title": "US November Retail Sales Flat From Month Earlier, Matching Forecasts",
    "site": "Bloomingbit",
    "url": "https://en.bloomingbit.io/feed/news/126730",
-   "date": "16 Dec"
-  },
-  {
-   "name": "Reuters via Bermuda Broadcasting: Sterling slips as soft economic data dampens BoE rate hike bets (16 December 2026)",
-   "url": "https://bbc.bm/sterling-slips-as-soft-economic-data-dampens-boe-rate-hike-bets"
-  },
-  {
-   "title": "British Pound remains near 20-month lows following softer UK inflation data, PMI eyed",
-   "site": "FXStreet",
-   "url": "https://fxstreet.com/news/british-pound-remains-near-20-month-lows-following-softer-uk-inflation-data-pmi-eyed-202612160721",
-   "date": "16 Dec"
-  },
-  {
-   "title": "UK private sector growth slows sharply in December, PMI shows (Reuters)",
-   "site": "Global Banking and Finance Review",
-   "url": "https://www.globalbankingandfinance.com/uk-private-sector-growth-slows-crawl-december-pmi-shows/",
    "date": "16 Dec"
   }
  ],
@@ -276,8 +278,15 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-17T11:39:08Z",
+ "calendarUpdated": "2026-12-17T12:39:31Z",
  "feed": [
+  {
+   "title": "Sterling has fallen as the Bank of England held rates",
+   "text": "The Bank of England held Bank Rate at 4% on a vote of five to four, with four members wanting a rise to 4.25%, against a rise that markets had priced at about 73% and most forecasts expected; it said a rise might come in February if inflation pressures build. A hold when a rise was expected weighs on the pound, so Kraken's price for GBP/USD fell from about 1.2782 just before 16:00 Dubai to a low near 1.2721 within a minute, recovered to about 1.2750 by 16:08, and stood about 1.2754 at 16:36, so there are fewer dirhams per pound than at the last update. EUR/USD barely moved over the same minutes, so this was news about the pound, and Reuters had sterling 0.5% weaker against the euro at 84.05 pence, with two-year gilt yields down from 4.67% to 4.64%.",
+   "when": "2026-12-17T12:00:00Z",
+   "t": "2026-12-17T12:39:31Z",
+   "rate": 1.27515
+  },
   {
    "title": "Sterling has risen briefly as the dollar eased before the Bank of England",
    "text": "Kraken's price for GBP/USD rose from about 1.2780 at 14:29 Dubai to a high near 1.2795 at 14:42, then eased back to about 1.2785 by 15:36, so there are slightly more dirhams per pound than at the last update. EUR/USD rose in step over the same quarter hour, from about 1.0698 to 1.0707, so this was mostly a softer dollar rather than news about the pound. No scheduled US or UK figure came out at that time and no report read names a cause; Reuters had sterling 0.25% higher at 1.2786 that morning, with money markets pricing about an 80% chance of a Bank of England rise at 16:00 Dubai and the European Central Bank also expected to raise rates today.",
@@ -422,12 +431,6 @@
    "text": "Kraken's price for GBP/USD fell from about 1.2858 at 19:40 Dubai to about 1.2837 by 21:25 Dubai and stood near 1.2843 at 21:35, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell with it from 20:55 to 21:00 Dubai, from about 1.0741 to 1.0734, then recovered while the pound stayed lower, so this was a firmer dollar with the pound a little weaker as well. FinScans reported on Monday that the pound had broken below 1.2900 to a 20-month low as the gap between US and UK interest rates widens, but no scheduled figure came out this evening and no report read names a single event behind this latest dip.",
    "t": "2026-12-14T17:39:28Z",
    "rate": 1.28428
-  },
-  {
-   "title": "Sterling has edged lower to a fresh eight-month low",
-   "text": "Kraken's price for GBP/USD slipped from about 1.2864 at 18:40 Dubai to about 1.2855 by 18:52 Dubai and has held between 1.2850 and 1.2865 since, standing near 1.2860 at 19:37, so there are slightly fewer dirhams per pound than at the last update. EUR/USD eased over the same stretch from about 1.0749 to 1.0744, so this was mostly the same firm dollar that has run all day, with FXStreet putting the dollar index at a fresh 21-month high of 105.78 on Monday. No scheduled US or UK figure came out this afternoon, and no report read names a single event behind this latest dip.",
-   "t": "2026-12-14T15:39:28Z",
-   "rate": 1.2859
   }
  ]
 }
