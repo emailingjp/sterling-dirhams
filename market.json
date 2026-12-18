@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T14:39:23Z",
- "headline": "Sterling is about 1.2780 dollars late on Friday afternoon, a little lower than an hour ago and close to where it began the day after better than expected UK retail sales were offset by a firmer dollar. The dollar remains near its highest since March 2025, and the revised US consumer sentiment survey at 19:00 Dubai is the next scheduled figure.",
+ "updated": "2026-12-18T15:39:16Z",
+ "headline": "Sterling is about 1.2767 dollars on Friday evening, a little lower than at the start of the day after better than expected UK retail sales were outweighed by a firmer dollar. A slightly firmer US consumer sentiment survey at 19:00 Dubai made little difference, and the dollar remains near its highest since March 2025.",
  "drivers": [
   {
    "title": "The Fed",
@@ -31,8 +31,20 @@
   "Strong UK retail sales, or Bank of England members talking up a February rise, would tend to lift the pound.",
   "Further signs of a slowing US economy, such as the weak Philadelphia Fed survey, would make a January Fed rise less certain, which would tend to weaken the dollar and mean more dirhams per pound."
  ],
- "watch": "The revised US consumer sentiment survey comes out on Friday at 19:00 Dubai, forecast at 55.8, where a weaker figure would tend to help someone selling pounds for dirhams by softening the dollar.",
+ "watch": "The revised US consumer sentiment survey was the last scheduled US or UK figure this week. Next week's calendar will appear here once it is published, and the run up to Christmas usually brings thinner trading.",
  "sources": [
+  {
+   "title": "United States Michigan Consumer Sentiment",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/consumer-confidence",
+   "date": "18 Dec"
+  },
+  {
+   "title": "United States Michigan Inflation Expectations",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/michigan-inflation-expectations",
+   "date": "18 Dec"
+  },
   {
    "name": "CNBC: Treasury yields are little changed as 10-year hovers under 5%, 18 December 2026",
    "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
@@ -78,18 +90,6 @@
   {
    "name": "Kraken public GBP/USD and EUR/USD prices, 18 December 2026",
    "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=5"
-  },
-  {
-   "title": "Bank of Japan raises rate by 25 bps to 1.50%, as expected",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/bank-of-japan-set-to-raise-interest-rates-to-a-31-year-high-as-focus-shifts-to-2027-202612172200",
-   "date": "18 Dec"
-  },
-  {
-   "title": "Japanese Yen faces pressure against US Dollar as BoJ raises rates by 25 bps to 1.5%",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/japanese-yen-faces-pressure-against-us-dollar-as-boj-raises-rates-by-25-bps-to-15-202612180300",
-   "date": "18 Dec"
   }
  ],
  "calendar": [
@@ -270,8 +270,21 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-18T14:39:23Z",
+ "calendarUpdated": "2026-12-18T15:39:16Z",
  "feed": [
+  {
+   "title": "US consumer sentiment has come in a little firmer than forecast",
+   "text": "The University of Michigan's revised December sentiment index came in at 56.4 against a forecast of 55.8 and a first estimate of 55.7, while year-ahead inflation expectations held at 3.5% as forecast, down from 3.7% in November. A firmer survey makes a further Fed rise a little more likely, which tends to support the dollar, but the steady inflation expectations softened that. Kraken's price for GBP/USD barely moved, from about 1.2772 just before the release at 19:00 Dubai to about 1.2778 a minute later, then drifted to about 1.2767 by 19:36.",
+   "when": "2026-12-18T15:00:00Z",
+   "t": "2026-12-18T15:39:16Z",
+   "rate": 1.27668
+  },
+  {
+   "title": "Sterling slipped further before the US survey",
+   "text": "Kraken's price for GBP/USD fell from about 1.2792 at 18:25 Dubai to about 1.2772 by 18:40, while EUR/USD fell by a smaller share, from about 1.0686 to about 1.0680, so the pound lost ground against both the dollar and the euro. No scheduled US or UK figure came out at that time and no report read names a cause.",
+   "t": "2026-12-18T15:39:16Z",
+   "rate": 1.27668
+  },
   {
    "title": "Sterling has slipped ahead of the US sentiment survey",
    "text": "Kraken's price for GBP/USD fell from about 1.2804 at 17:57 Dubai to about 1.2787 by 18:15, and was near 1.2779 by 18:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell by a smaller share over the same time, from about 1.0691 to about 1.0683, so the pound lost a little ground against both the dollar and the euro. No scheduled US or UK figure came out at that time and no report read names a cause; CNBC reported on Friday that US Treasury yields were little changed, with the 10-year near 4.97%, and the revised US consumer sentiment survey follows at 19:00 Dubai.",
@@ -407,20 +420,6 @@
    "text": "Kraken's price for GBP/USD rose from about 1.2760 at 17:40 Dubai to about 1.2775 by 18:30, then eased to about 1.2769 by 18:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose and fell in step, from about 1.0698 at 18:15 to about 1.0708 by 18:25, so the swing came mostly from small moves in the dollar rather than news about the pound. No scheduled US or UK figure came out in that hour, and no report read names an event behind the move, with the Bank of England's decision due on Thursday at 16:00 Dubai.",
    "t": "2026-12-16T14:39:00Z",
    "rate": 1.27691
-  },
-  {
-   "title": "Sterling has edged up as the dollar softened before US retail sales",
-   "text": "Kraken's price for GBP/USD rose from about 1.2743 at 16:32 Dubai to about 1.2763 by 16:46, so there are slightly more dirhams per pound than at the last update. EUR/USD also rose over the same quarter hour, from about 1.0700 to 1.0709, so most of the move was a softer dollar rather than news about the pound. No scheduled US or UK figure came out at that time, and no report read names a single event behind the move.",
-   "when": "2026-12-16T12:32:00Z",
-   "t": "2026-12-16T13:39:39Z",
-   "rate": 1.27595
-  },
-  {
-   "title": "US retail sales were flat, as forecast",
-   "text": "The Census Bureau said retail sales were unchanged in November, in line with the flat reading forecast, with October revised up to a 0.3% rise; sales excluding cars were also flat against a small fall forecast. A result so close to forecast does little to change expectations of further Fed rises, so it gave the dollar no clear push either way. Kraken's price for GBP/USD dipped from about 1.2761 just before 17:30 Dubai to about 1.2756 within two minutes, rose to about 1.2768 by 17:35, then settled near 1.2759 by 17:38, about where it was before the release.",
-   "when": "2026-12-16T13:30:00Z",
-   "t": "2026-12-16T13:39:39Z",
-   "rate": 1.27595
   }
  ]
 }
