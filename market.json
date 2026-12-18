@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T19:38:55Z",
- "headline": "Sterling is about 1.2774 dollars on Thursday evening, having climbed back part of its fall after the Bank of England unexpectedly held rates at 4%. The dollar is still supported by expected Fed rises, while the Bank of England has left the door open to a rise in February.",
+ "updated": "2026-12-18T03:40:00Z",
+ "headline": "Sterling is about 1.2794 dollars early on Friday, close to Thursday evening's level after recovering part of its fall on the Bank of England's surprise hold. The dollar has eased slightly from a 21 month high after the Bank of Japan's expected rate rise, and UK retail sales this morning are the next test for the pound.",
  "drivers": [
   {
    "title": "The Fed",
@@ -8,11 +8,15 @@
   },
   {
    "title": "The strong dollar",
-   "text": "Reuters reported on 17 December that the dollar index climbed to around 106.65 on Wednesday, its highest since March 2025, and stood at 106.56 in early Asian trade on Thursday, with the yen past 162 per dollar ahead of the Bank of Japan on Friday. Sterling and the euro were near their weakest against the dollar in more than 18 months. A firm dollar means fewer dirhams per pound."
+   "text": "Reuters reported on 17 December that the dollar index climbed to around 106.65 on Wednesday, its highest since March 2025. FXStreet reported on 18 December that the index had eased slightly after the Bank of Japan's decision. Sterling and the euro remain near their weakest against the dollar in more than 18 months, and a firm dollar means fewer dirhams per pound."
   },
   {
    "title": "The Bank of England",
    "text": "The Bank held Bank Rate at 4% on 17 December on a vote of five to four, with four members wanting a quarter point rise, after markets had priced a rise at about 73%. It said a rise might come at its next meeting on 4 February 2027 if inflation pressures build, with November inflation at 3.6%. The surprise hold weighed on the pound, while firmer talk of a February rise would support it."
+  },
+  {
+   "title": "The Bank of Japan",
+   "text": "The Bank of Japan raised its key rate from 1.25% to 1.5% on 18 December, its highest in 31 years, with two of nine members dissenting, after Japanese core inflation for November came in at 2.6%. A firmer yen trims the dollar's broad strength a little, which tends to help the pound against the dollar, while any fresh fall in the yen towards 164 per dollar would work the other way."
   },
   {
    "title": "Oil and the Gulf",
@@ -29,6 +33,24 @@
  ],
  "watch": "UK retail sales for November come out on Friday at 11:00 Dubai, forecast to fall 0.3% on the month, where a stronger figure would tend to help someone selling pounds for dirhams. The revised US consumer sentiment survey follows at 19:00 Dubai, forecast at 55.8, where a weaker figure would tend to help, and the Bank of Japan also decides on Friday.",
  "sources": [
+  {
+   "title": "Bank of Japan raises rate by 25 bps to 1.50%, as expected",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/bank-of-japan-set-to-raise-interest-rates-to-a-31-year-high-as-focus-shifts-to-2027-202612172200",
+   "date": "18 Dec"
+  },
+  {
+   "title": "Japanese Yen faces pressure against US Dollar as BoJ raises rates by 25 bps to 1.5%",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/japanese-yen-faces-pressure-against-us-dollar-as-boj-raises-rates-by-25-bps-to-15-202612180300",
+   "date": "18 Dec"
+  },
+  {
+   "title": "Japanese Yen strengthens as intervention fears persist ahead of BoJ rate decision",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/japanese-yen-strengthens-as-intervention-fears-persist-ahead-of-boj-rate-decision-202612170249",
+   "date": "17 Dec"
+  },
   {
    "name": "Kraken public GBP/USD and EUR/USD minute prices, 17 December 2026",
    "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1"
@@ -75,24 +97,6 @@
    "title": "Instant view: Bank of England surprises with decision to leave rates",
    "site": "Global Banking and Finance (Reuters)",
    "url": "https://www.globalbankingandfinance.com/instant-view-bank-england-surprises-decision-leave-rates/",
-   "date": "17 Dec"
-  },
-  {
-   "title": "Bank of England narrowly votes to leave interest rates unchanged",
-   "site": "Investing.com",
-   "url": "https://uk.investing.com/news/economy-news/bank-of-england-narrowly-votes-to-leave-interest-rates-unchanged-5041672",
-   "date": "17 Dec"
-  },
-  {
-   "title": "Live: Bank of England holds interest rates at 4%",
-   "site": "MoneyWeek",
-   "url": "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates",
-   "date": "17 Dec"
-  },
-  {
-   "title": "Sterling nudges up versus dollar as Bank of England decision looms",
-   "site": "Reuters via AOL",
-   "url": "https://www.aol.com/articles/sterling-nudges-versus-dollar-bank-100439000.html",
    "date": "17 Dec"
   }
  ],
@@ -274,8 +278,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-17T19:38:55Z",
+ "calendarUpdated": "2026-12-18T03:40:00Z",
  "feed": [
+  {
+   "title": "Sterling is steady after the Bank of Japan's expected rise",
+   "text": "The Bank of Japan raised its key rate by a quarter point to 1.5% on Friday on a vote of seven to two, as markets had expected, and the yen firmed slightly with the dollar near 161.30 yen. Because the rise was fully expected it did little to the pound against the dollar: Kraken's price for GBP/USD stood about 1.2795 at 06:55 Dubai, dipped to about 1.2792 at 06:58 and was back near 1.2798 by 07:08. Overnight the pound held between about 1.2777 and 1.2802, so dirhams per pound are close to where they were at the last update.",
+   "t": "2026-12-18T03:40:00Z",
+   "rate": 1.27936
+  },
   {
    "title": "Sterling has edged higher late on Thursday",
    "text": "Kraken's price for GBP/USD dipped from about 1.2772 at 21:38 Dubai to about 1.2768 by 22:06, then rose steadily from about 1.2774 at 23:00 to about 1.2790 at 23:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by about half as much over the same hour, from about 1.0714 to 1.0721, so the climb came partly from a softer dollar and partly from a firmer pound. No scheduled US or UK figure came out at that time, and no report read names an event behind the move.",
@@ -420,12 +430,6 @@
    "text": "Kraken's price for GBP/USD fell from about 1.2832 at 06:00 Dubai to about 1.2820 by 06:20 and stood near 1.2820 at 07:35, so there are slightly fewer dirhams per pound than at last night's update. EUR/USD fell at the same moment from about 1.0755 to 1.0742, so this was a firmer dollar rather than news about the pound, as Reuters reported traders bracing for more Fed rises, with futures putting the chance of a quarter point rise in January at about 81.5% and the New York Fed's John Williams saying higher borrowing costs would likely be needed next year. No report read names a single event at 06:00 Dubai.",
    "t": "2026-12-16T03:39:52Z",
    "rate": 1.28198
-  },
-  {
-   "title": "Sterling has edged higher as the dollar softened, with no clear cause",
-   "text": "Kraken's price for GBP/USD rose from about 1.2833 at 19:45 Dubai to a high near 1.2851 at 21:15, and stood near 1.2848 at 21:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same stretch from about 1.0745 to 1.0766, so this was a slightly softer dollar rather than news about the pound, after the dollar index's run to a 21-month high earlier in the day. No scheduled US or UK figure came out this evening, and no report read names an event behind the move.",
-   "t": "2026-12-15T17:39:33Z",
-   "rate": 1.28493
   }
  ]
 }
