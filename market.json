@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:39:16Z",
+ "updated": "2026-12-18T16:38:55Z",
  "headline": "Sterling is about 1.2767 dollars on Friday evening, a little lower than at the start of the day after better than expected UK retail sales were outweighed by a firmer dollar. A slightly firmer US consumer sentiment survey at 19:00 Dubai made little difference, and the dollar remains near its highest since March 2025.",
  "drivers": [
   {
@@ -34,6 +34,10 @@
  "watch": "The revised US consumer sentiment survey was the last scheduled US or UK figure this week. Next week's calendar will appear here once it is published, and the run up to Christmas usually brings thinner trading.",
  "sources": [
   {
+   "name": "Kraken public GBP/USD and EUR/USD minute prices, 18 December 2026",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1"
+  },
+  {
    "title": "United States Michigan Consumer Sentiment",
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/united-states/consumer-confidence",
@@ -48,10 +52,6 @@
   {
    "name": "CNBC: Treasury yields are little changed as 10-year hovers under 5%, 18 December 2026",
    "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
-  },
-  {
-   "name": "Kraken public GBP/USD and EUR/USD minute prices, 18 December 2026",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1"
   },
   {
    "name": "Global Banking and Finance (Reuters): Pound set for third weekly fall after BoE holds rates steady, 18 December 2026",
@@ -270,8 +270,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-18T15:39:16Z",
+ "calendarUpdated": "2026-12-18T16:38:55Z",
  "feed": [
+  {
+   "title": "The dollar has eased after the London close",
+   "text": "Kraken's price for GBP/USD rose from about 1.2768 at 19:39 Dubai to about 1.2784 by 20:36, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by a similar share over the same hour, from about 1.0669 to about 1.0682, so the gain came from a broadly softer dollar rather than from the pound. No scheduled US or UK figure came out at that time and no report read names a cause; trading usually thins once London has closed on a Friday.",
+   "t": "2026-12-18T16:38:55Z",
+   "rate": 1.27852
+  },
   {
    "title": "US consumer sentiment has come in a little firmer than forecast",
    "text": "The University of Michigan's revised December sentiment index came in at 56.4 against a forecast of 55.8 and a first estimate of 55.7, while year-ahead inflation expectations held at 3.5% as forecast, down from 3.7% in November. A firmer survey makes a further Fed rise a little more likely, which tends to support the dollar, but the steady inflation expectations softened that. Kraken's price for GBP/USD barely moved, from about 1.2772 just before the release at 19:00 Dubai to about 1.2778 a minute later, then drifted to about 1.2767 by 19:36.",
@@ -414,12 +420,6 @@
    "text": "Kraken's price for GBP/USD fell from about 1.2770 at 19:00 Dubai to a low near 1.2754 by 19:20, then recovered to about 1.2763 by 19:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell in step over the same 20 minutes, from about 1.0703 to 1.0686, so this was mostly a firmer dollar rather than news about the pound. No scheduled US or UK figure came out at that time, and no report read names an event behind the move, with the Bank of England's decision due on Thursday at 16:00 Dubai.",
    "t": "2026-12-16T15:39:05Z",
    "rate": 1.27625
-  },
-  {
-   "title": "Sterling has edged up as the dollar eased slightly",
-   "text": "Kraken's price for GBP/USD rose from about 1.2760 at 17:40 Dubai to about 1.2775 by 18:30, then eased to about 1.2769 by 18:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose and fell in step, from about 1.0698 at 18:15 to about 1.0708 by 18:25, so the swing came mostly from small moves in the dollar rather than news about the pound. No scheduled US or UK figure came out in that hour, and no report read names an event behind the move, with the Bank of England's decision due on Thursday at 16:00 Dubai.",
-   "t": "2026-12-16T14:39:00Z",
-   "rate": 1.27691
   }
  ]
 }
