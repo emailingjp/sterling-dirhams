@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T13:39:17Z",
- "headline": "Sterling is about 1.2797 dollars on Friday afternoon, a touch higher than at midday and still close to where it began the day after better than expected UK retail sales were offset by a firmer dollar. The dollar remains near its highest since March 2025, and the revised US consumer sentiment survey at 19:00 Dubai is the next scheduled figure.",
+ "updated": "2026-12-18T14:39:23Z",
+ "headline": "Sterling is about 1.2780 dollars late on Friday afternoon, a little lower than an hour ago and close to where it began the day after better than expected UK retail sales were offset by a firmer dollar. The dollar remains near its highest since March 2025, and the revised US consumer sentiment survey at 19:00 Dubai is the next scheduled figure.",
  "drivers": [
   {
    "title": "The Fed",
@@ -34,16 +34,20 @@
  "watch": "The revised US consumer sentiment survey comes out on Friday at 19:00 Dubai, forecast at 55.8, where a weaker figure would tend to help someone selling pounds for dirhams by softening the dollar.",
  "sources": [
   {
+   "name": "CNBC: Treasury yields are little changed as 10-year hovers under 5%, 18 December 2026",
+   "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+  },
+  {
+   "name": "Kraken public GBP/USD and EUR/USD minute prices, 18 December 2026",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1"
+  },
+  {
    "name": "Global Banking and Finance (Reuters): Pound set for third weekly fall after BoE holds rates steady, 18 December 2026",
    "url": "https://www.globalbankingandfinance.com/pound-track-third-weekly-fall-boe-holds-rates/"
   },
   {
    "name": "FXStreet: British pound remains sideways against the US dollar while entering the weekend, 18 December 2026",
    "url": "https://www.fxstreet.com/news/british-pound-remains-sideways-against-us-dollar-while-entering-into-weekend-202612181149"
-  },
-  {
-   "name": "Kraken public prices, GBP/USD and EUR/USD",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1"
   },
   {
    "name": "Reuters via Investing.com: Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
@@ -86,12 +90,6 @@
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/japanese-yen-faces-pressure-against-us-dollar-as-boj-raises-rates-by-25-bps-to-15-202612180300",
    "date": "18 Dec"
-  },
-  {
-   "title": "Japanese Yen strengthens as intervention fears persist ahead of BoJ rate decision",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/japanese-yen-strengthens-as-intervention-fears-persist-ahead-of-boj-rate-decision-202612170249",
-   "date": "17 Dec"
   }
  ],
  "calendar": [
@@ -272,8 +270,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-18T13:39:17Z",
+ "calendarUpdated": "2026-12-18T14:39:23Z",
  "feed": [
+  {
+   "title": "Sterling has slipped ahead of the US sentiment survey",
+   "text": "Kraken's price for GBP/USD fell from about 1.2804 at 17:57 Dubai to about 1.2787 by 18:15, and was near 1.2779 by 18:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell by a smaller share over the same time, from about 1.0691 to about 1.0683, so the pound lost a little ground against both the dollar and the euro. No scheduled US or UK figure came out at that time and no report read names a cause; CNBC reported on Friday that US Treasury yields were little changed, with the 10-year near 4.97%, and the revised US consumer sentiment survey follows at 19:00 Dubai.",
+   "t": "2026-12-18T14:39:23Z",
+   "rate": 1.27748
+  },
   {
    "title": "Sterling has edged up as the euro slips",
    "text": "Kraken's price for GBP/USD fell to about 1.2790 at 16:57 Dubai, then rose to about 1.2805 by 17:21 before settling near 1.2797 by 17:36, so there are slightly more dirhams per pound than at the last update. Over the same hours EUR/USD slipped from about 1.0716 to about 1.0700, so the pound gained a little against both the dollar and the euro rather than riding a weaker dollar. No scheduled US or UK figure came out at that time and no report read names a cause; Reuters on Friday described the pound as little changed on the day and heading for a third weekly fall.",
@@ -417,12 +421,6 @@
    "when": "2026-12-16T13:30:00Z",
    "t": "2026-12-16T13:39:39Z",
    "rate": 1.27595
-  },
-  {
-   "title": "Sterling has slipped further during the London afternoon",
-   "text": "Kraken's price for GBP/USD fell from about 1.2763 at 15:45 Dubai to a low near 1.2737 at 16:20, then recovered to about 1.2748 by 16:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD barely moved while most of the fall happened, holding near 1.0700, so this was mainly the pound rather than the dollar, following a morning in which Reuters reported softer UK inflation and business surveys trimming bets on a Bank of England rise this week. No scheduled US or UK figure came out at that time, and no report read names a single event behind this move, with US retail sales due at 17:30 Dubai.",
-   "t": "2026-12-16T12:39:29Z",
-   "rate": 1.27503
   }
  ]
 }
