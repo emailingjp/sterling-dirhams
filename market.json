@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:39:24Z",
+ "updated": "2026-12-21T10:39:18Z",
  "headline": "Sterling is about 1.2780 dollars on Monday morning in Dubai, almost exactly where it ended last week, with the dollar index a touch softer at around 106.30. The week before Christmas is short and thin, and the main scheduled test is the US November inflation measure the Fed watches most closely, due on Wednesday.",
  "drivers": [
   {
@@ -33,6 +33,12 @@
  ],
  "watch": "US consumer confidence from the Conference Board comes on Tuesday 22 December at 19:00 Dubai, forecast at 101.6 against 103.3 last month. The bigger figure is US core PCE inflation for November on Wednesday 23 December at 17:30 Dubai, forecast at 0.2% for the month against 0.3% before, alongside the final estimate of US growth for the third quarter, forecast at 4.3%. For someone selling pounds for dirhams, figures below forecast would help, because they tend to weaken the dollar.",
  "sources": [
+  {
+   "title": "Forex Today: US Dollar retreats from 21-month high, markets eye on US PCE data",
+   "site": "FXStreet via TMGM",
+   "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/forex-today-us-dollar-retreats-from-21-month-high-markets-eye-on-us-pce-data-202612210654",
+   "date": "21 Dec"
+  },
   {
    "title": "GBP/USD and EUR/USD 15 minute prices",
    "site": "Kraken",
@@ -90,10 +96,6 @@
   {
    "name": "FXStreet: British pound remains sideways against the US dollar while entering the weekend, 18 December 2026",
    "url": "https://www.fxstreet.com/news/british-pound-remains-sideways-against-us-dollar-while-entering-into-weekend-202612181149"
-  },
-  {
-   "name": "Reuters via Investing.com: Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
-   "url": "https://investing.com/news/economy-news/dollar-holds-near-21month-high-as-focus-turns-to-ecb-boe-meetings-5091456"
   }
  ],
  "calendar": [
@@ -142,8 +144,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-21T08:39:24Z",
+ "calendarUpdated": "2026-12-21T10:39:18Z",
  "feed": [
+  {
+   "title": "The dollar has eased again through the European morning",
+   "text": "Kraken's price for GBP/USD recovered from about 1.2759 at 12:45 Dubai to about 1.2781 by 14:30, so there are slightly more dirhams per pound than at the last update and about as many as at the morning update. EUR/USD rose by a similar share over the same time, from about 1.0675 to about 1.0702, so the gain came from a broadly softer dollar rather than from the pound. No scheduled US or UK figure came out at that time and no report read names a cause for the move; earlier reports put the dollar's easing on Monday down to improving risk appetite ahead of Wednesday's US inflation figures.",
+   "t": "2026-12-21T10:39:18Z",
+   "rate": 1.27818
+  },
   {
    "title": "Sterling has slipped as European trading begins",
    "text": "Kraken's price for GBP/USD fell from about 1.2782 at 10:45 Dubai to about 1.2767 by 11:15 and about 1.2760 by 12:00, and was near 1.2764 at 12:30, so there are slightly fewer dirhams per pound than at the morning update. EUR/USD fell by a similar share at first, from about 1.0683 to about 1.0668, but has since recovered to about 1.0677, so the dollar firmed broadly as Europe opened and the pound has been slower to recover. No scheduled US or UK figure came out at that time and no report read names a cause; trading is expected to be thin in the week before Christmas, with US inflation figures due on Wednesday.",
@@ -286,12 +294,6 @@
    "text": "Kraken's price for GBP/USD rose from about 1.2743 at 21:38 Dubai to about 1.2759 by 00:30, held near there through the Asian morning, then reached about 1.2774 at 06:00 and stood about 1.2770 at 07:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose a little over the same night, from about 1.0660 to 1.0676, so part of the move was a slightly softer dollar, although Reuters still had the dollar index near a 21-month high at 106.56 in early Asian trade. No scheduled US or UK figure came out overnight, and the Bank of England's decision is due at 16:00 Dubai, with markets pricing a 74% chance of a rise, down from just over 80% late on Tuesday.",
    "t": "2026-12-17T03:39:37Z",
    "rate": 1.27679
-  },
-  {
-   "title": "Sterling has recovered a little in the New York afternoon",
-   "text": "Kraken's price for GBP/USD rose from about 1.2731 at 20:38 Dubai to a high near 1.2751 at 21:14, then eased to about 1.2743 by 21:38, so there are slightly more dirhams per pound than at the last update. EUR/USD stayed near 1.0670 over the same hour, so this was mostly the pound rather than the dollar. No scheduled US or UK figure came out at that time, and no report read names a cause, with the Bank of England's decision due on Thursday at 16:00 Dubai.",
-   "t": "2026-12-16T17:38:49Z",
-   "rate": 1.27428
   }
  ]
 }
