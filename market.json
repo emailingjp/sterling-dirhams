@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:39:15Z",
+ "updated": "2026-12-21T19:39:05Z",
  "headline": "Sterling is about 1.2780 dollars on Monday morning in Dubai, almost exactly where it ended last week, with the dollar index a touch softer at around 106.30. The week before Christmas is short and thin, and the main scheduled test is the US November inflation measure the Fed watches most closely, due on Wednesday.",
  "drivers": [
   {
@@ -146,8 +146,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-21T15:39:15Z",
+ "calendarUpdated": "2026-12-21T19:39:05Z",
  "feed": [
+  {
+   "title": "Sterling has held steady through the New York afternoon",
+   "text": "Kraken's price for GBP/USD rose from about 1.2776 at 19:39 Dubai to about 1.2782 by 20:20, dipped to about 1.2767 by 21:20 and was near 1.2774 at 23:35, so there are about as many dirhams per pound as at the last update. EUR/USD fell a little further over the same time, from about 1.0705 to about 1.0690 before settling near 1.0696, so the dollar firmed slightly and the pound held up better than the euro. No scheduled US or UK figure came out at that time and no report read names a cause; trading is thin in the week before Christmas, with US consumer confidence due on Tuesday and US inflation figures on Wednesday.",
+   "t": "2026-12-21T19:39:05Z",
+   "rate": 1.2774
+  },
   {
    "title": "The dollar has firmed a little after the New York open",
    "text": "Kraken's price for GBP/USD fell from about 1.2803 at 18:57 Dubai to about 1.2787 by 19:12 and about 1.2780 by 19:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell by a similar share over the same time, from about 1.0715 to about 1.0703, so the dip came from a slightly firmer dollar rather than from the pound, and it reversed most of the rise earlier this afternoon. No scheduled US or UK figure came out at that time and no report read names a cause; trading is thin in the week before Christmas, with US inflation figures due on Wednesday.",
@@ -289,13 +295,6 @@
    "when": "2026-12-17T12:00:00Z",
    "t": "2026-12-17T12:39:31Z",
    "rate": 1.27515
-  },
-  {
-   "title": "Sterling has risen briefly as the dollar eased before the Bank of England",
-   "text": "Kraken's price for GBP/USD rose from about 1.2780 at 14:29 Dubai to a high near 1.2795 at 14:42, then eased back to about 1.2785 by 15:36, so there are slightly more dirhams per pound than at the last update. EUR/USD rose in step over the same quarter hour, from about 1.0698 to 1.0707, so this was mostly a softer dollar rather than news about the pound. No scheduled US or UK figure came out at that time and no report read names a cause; Reuters had sterling 0.25% higher at 1.2786 that morning, with money markets pricing about an 80% chance of a Bank of England rise at 16:00 Dubai and the European Central Bank also expected to raise rates today.",
-   "when": "2026-12-17T10:30:00Z",
-   "t": "2026-12-17T11:39:08Z",
-   "rate": 1.27869
   }
  ]
 }
