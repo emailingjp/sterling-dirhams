@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T08:45:22Z",
- "headline": "Sterling is about 1.2769 dollars at midday on Tuesday in Dubai, a little above its level this morning because the dollar has softened, though still close to its weakest since April 2025. UK growth for the third quarter was revised down to 0.6% with little effect on the rate, and attention turns to US consumer confidence this evening and the US inflation measure the Fed watches most closely on Wednesday.",
+ "updated": "2026-12-22T23:02:51Z",
+ "headline": "Sterling is about 1.2793 dollars early on Wednesday in Dubai, slightly higher than at midday on Tuesday, after lower UK government borrowing helped the pound, though it remains close to its weakest since April 2025. US consumer confidence fell well short of forecast with little lasting effect on the rate, and attention turns to the US inflation measure the Fed watches most closely, due this afternoon.",
  "drivers": [
   {
    "title": "The Fed",
@@ -20,21 +20,45 @@
   },
   {
    "title": "Oil and the Gulf",
-   "text": "FX Leaders reported on 21 December that Brent crude finished above $90 (about £70) a barrel on Friday after renewed attacks on commercial vessels in the Gulf, then opened about $2 (about £1.56) lower on Monday at about $88 (about £69). FXStreet said on 22 December that Middle East tension is still lending the dollar some safe haven support. Dearer oil and Gulf tension tend to support the dollar, while easing prices and calmer shipping would work the other way."
+   "text": "Brent crude for March delivery settled $2.75 (about £2.15) higher on 22 December at $91.34 (about £71.40) a barrel, according to Newsquawk, after the Houthis claimed attacks on Saudi energy sites and reports of attacks on tankers in the Strait of Hormuz continued. Dearer oil and Gulf tension tend to support the dollar, and FXStreet notes that the Bank of England majority that voted to hold rates cited cheaper energy. Easing prices and calmer shipping would tend to weaken the dollar."
   }
  ],
  "lower": [
-  "A hotter than expected US core inflation figure (PCE) on Wednesday at 17:30 Dubai would make a January Fed rise more certain, which would tend to strengthen the dollar and mean fewer dirhams per pound.",
-  "US consumer confidence above the 101.6 forecast this evening would point to a stronger US economy, which would tend to lift the dollar.",
+  "A hotter than expected US core inflation figure (PCE) today, Wednesday 23 December, at 17:30 Dubai would make a January Fed rise more certain, which would tend to strengthen the dollar and mean fewer dirhams per pound.",
+  "The final estimate of US third quarter growth comes out at the same time, and a figure above the 4.3% forecast would point to a stronger US economy, which would tend to lift the dollar.",
   "Fresh attacks on Gulf shipping that push oil higher would tend to support the dollar and weigh on GBP/USD."
  ],
  "higher": [
-  "A softer US core inflation figure on Wednesday would make a January Fed rise less certain, which would tend to weaken the dollar and mean more dirhams per pound.",
-  "US consumer confidence below the 101.6 forecast this evening would tend to weaken the dollar.",
+  "A softer US core inflation figure this afternoon would make a January Fed rise less certain, which would tend to weaken the dollar and mean more dirhams per pound.",
+  "Calmer shipping in the Gulf and lower oil prices would tend to reduce demand for the dollar as a safe haven, which would mean more dirhams per pound.",
   "Bank of England members talking up a February rise would tend to lift the pound."
  ],
- "watch": "US consumer confidence from the Conference Board comes on Tuesday 22 December at 19:00 Dubai, forecast at 101.6 against 103.3 last month. US core PCE inflation for November follows on Wednesday 23 December at 17:30 Dubai, forecast at 0.2% for the month against 0.3% in October. Figures below forecast would help someone selling pounds for dirhams, because they tend to weaken the dollar.",
+ "watch": "US core PCE inflation for November comes out on Wednesday 23 December at 17:30 Dubai, forecast at 0.2% for the month against 0.3% in October. The final estimate of US third quarter growth is released at the same time, forecast at 4.3%. Figures below forecast would help someone selling pounds for dirhams, because they tend to weaken the dollar.",
  "sources": [
+  {
+   "title": "US Consumer Confidence Retreated in December",
+   "site": "The Conference Board via PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+   "date": "22 Dec"
+  },
+  {
+   "title": "British Pound firms despite weaker UK GDP, hawkish Fed outlook",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-firms-despite-weaker-uk-gdp-hawkish-fed-outlook-202612221444",
+   "date": "22 Dec"
+  },
+  {
+   "title": "British Pound stalls again near 1.28",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-stalls-again-near-128-202612222245",
+   "date": "22 Dec"
+  },
+  {
+   "title": "Crude wrap: WTI and Brent settle higher",
+   "site": "Newsquawk via StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/bv83b7vqg45lc6j7e3b9qwmi/crude-wrap-wti-g7-settles-usd-2-67-higher-at-84-34-bbl-brent-h7-settles-usd-2-75",
+   "date": "22 Dec"
+  },
   {
    "title": "GDP quarterly national accounts, UK: July to September 2026",
    "site": "Office for National Statistics",
@@ -81,30 +105,6 @@
    "title": "Forex Today: US Dollar retreats from 21-month high, markets eye on US PCE data",
    "site": "FXStreet via TMGM",
    "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/forex-today-us-dollar-retreats-from-21-month-high-markets-eye-on-us-pce-data-202612210654",
-   "date": "21 Dec"
-  },
-  {
-   "title": "US Dollar Index softens below 106.50 as traders await US PCE inflation release",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/us-dollar-index-softens-below-10650-as-traders-await-us-pce-inflation-release-202612210258",
-   "date": "21 Dec"
-  },
-  {
-   "title": "Brent and WTI crude oil prices reverse gains Monday as global supply and US PCE weigh",
-   "site": "FX Leaders",
-   "url": "https://fxleaders.com/news/2026/12/20/brent-and-wti-crude-oil-prices-reverse-gains-monday-as-global-supply-and-us-pce-weigh",
-   "date": "21 Dec"
-  },
-  {
-   "title": "Economic calendar for the week",
-   "site": "Forex Factory",
-   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-   "date": "21 Dec"
-  },
-  {
-   "title": "Kraken public GBP/USD hourly prices, 18 to 21 December 2026",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=60",
    "date": "21 Dec"
   }
  ],
@@ -154,8 +154,27 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-22T08:45:22Z",
+ "calendarUpdated": "2026-12-22T23:02:51Z",
  "feed": [
+  {
+   "title": "US consumer confidence has fallen sharply",
+   "text": "The Conference Board's index fell to 92.2 in December, against 101.6 expected and a revised 102.4 in November, with households gloomier about jobs and business conditions. Weaker confidence makes further Fed rises a little less likely, which tends to weaken the dollar, but the reaction was small and brief. GBP/USD rose from about 1.2797 just before the release to about 1.2804 eleven minutes later, and was back near 1.2796 within half an hour.",
+   "when": "2026-12-22T15:00:00Z",
+   "t": "2026-12-22T23:02:51Z",
+   "rate": 1.27933
+  },
+  {
+   "title": "The pound has edged up on lower UK borrowing",
+   "text": "GBP/USD rose from about 1.2768 at 12:45 Dubai on Tuesday to about 1.2813 at 17:27, then settled near 1.2793 by 03:00 on Wednesday, so there are slightly more dirhams per pound than at the last update. EUR/USD ended the same period almost unchanged near 1.0700, so the gain belongs to the pound rather than to a weaker dollar. FXStreet put it down to UK government borrowing of £8.7 billion in November against £10.5 billion expected, which eased some concern about the public finances, although it also reported that an accounting change to student loans took about two fifths off the total.",
+   "t": "2026-12-22T23:02:51Z",
+   "rate": 1.27933
+  },
+  {
+   "title": "Oil has risen after attacks in the Gulf",
+   "text": "Brent crude for March delivery settled $2.75 (about £2.15) higher on Tuesday at $91.34 (about £71.40) a barrel. Newsquawk said the Houthis claimed attacks on Saudi energy sites and reports of attacks on tankers in the Strait of Hormuz continued. Dearer oil and Gulf tension tend to lift the dollar, which means fewer dirhams per pound, but GBP/USD stayed between about 1.2776 and 1.2800 from the New York afternoon onwards.",
+   "t": "2026-12-22T23:02:51Z",
+   "rate": 1.27933
+  },
   {
    "title": "The dollar has weakened as European trading gets going",
    "text": "Kraken's price for GBP/USD rose from about 1.2745 at 11:45 Dubai to about 1.2781 by 12:24, then settled near 1.2769 by 12:42, so there are slightly more dirhams per pound than at the morning update. EUR/USD rose over the same time from about 1.0678 to about 1.0702, so most of the move came from a softer dollar, with the pound gaining a little more than the euro. No scheduled US or UK figure came out at that time and no report read names a cause; trading is thin in the week before Christmas.",
@@ -284,24 +303,6 @@
    "text": "Kraken's price for GBP/USD slipped from about 1.2786 at 21:04 Dubai to about 1.2768 by 21:20, held near that level until 21:30 and stood about 1.2772 at 21:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell by less over the same minutes, from about 1.0716 to 1.0710, so most of the dip came from the pound rather than the dollar. No scheduled US or UK figure came out at that time, and no report read names an event behind the move.",
    "t": "2026-12-17T17:38:57Z",
    "rate": 1.27719
-  },
-  {
-   "title": "Sterling has climbed back this evening",
-   "text": "Kraken's price for GBP/USD rose from about 1.2723 at 19:41 Dubai to about 1.2749 by 19:56, kept rising to about 1.2776 by 20:24, and stood about 1.2774 at 20:36, so there are more dirhams per pound than at the last update. EUR/USD hardly moved until about 20:09 and then rose from about 1.0700 to 1.0714, so the first part of the climb was the pound firming and the later part was partly a softer dollar. No scheduled US or UK figure came out at that time and no report read names a cause.",
-   "t": "2026-12-17T16:39:15Z",
-   "rate": 1.27757
-  },
-  {
-   "title": "Sterling has drifted in a narrow range this evening",
-   "text": "Kraken's price for GBP/USD dipped from about 1.2737 at 18:39 Dubai to about 1.2722 by 18:45, touched that low again near 19:05, rose to about 1.2741 at 19:10 and stood about 1.2731 at 19:38, so dirhams per pound are a touch lower than at the last update. EUR/USD moved partly in step and partly against it over the same minutes, so the swings came from both the dollar and the pound. No scheduled US or UK figure came out at that time and no report read names a cause.",
-   "t": "2026-12-17T15:38:53Z",
-   "rate": 1.27306
-  },
-  {
-   "title": "Sterling has slipped back in the London afternoon",
-   "text": "Kraken's price for GBP/USD fell from about 1.2766 at 17:49 Dubai to about 1.2743 by 18:03, steadied briefly, and stood about 1.2733 at 18:36, so there are fewer dirhams per pound than at the last update and the pound has given back the recovery it made after the Bank of England's hold. EUR/USD fell by less over the same minutes, from about 1.0707 to 1.0688 by 18:12, and has since partly recovered, so this was mostly the pound weakening rather than the dollar strengthening. No scheduled US or UK figure came out at that time and no report read names a cause.",
-   "t": "2026-12-17T14:39:07Z",
-   "rate": 1.2738
   }
  ]
 }
