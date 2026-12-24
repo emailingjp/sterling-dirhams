@@ -1,40 +1,100 @@
 {
- "updated": "2026-12-23T11:59:25Z",
- "headline": "Sterling is about 1.2761 dollars on Wednesday morning in Dubai, lower than overnight, because the dollar has firmed ahead of today's US inflation figures. The pound remains close to its weakest since April 2025, and the inflation measure the Fed watches most closely comes out at 17:30 Dubai.",
+ "updated": "2026-12-24T11:46:04Z",
+ "headline": "Sterling is about 1.2780 dollars on Thursday afternoon in Dubai, slightly higher than yesterday afternoon, because the dollar has eased in thin Christmas Eve trading after the US and China extended their trade truce. The pound remains close to its weakest in 20 months, as yesterday's US inflation and growth figures kept a January Fed rise likely.",
  "drivers": [
   {
    "title": "The Fed",
-   "text": "The Fed raised rates by a quarter point on 9 December and signalled further rises in 2027. FXStreet reported on 23 December that CME's FedWatch tool put the chance of another quarter point rise in January at about 82.7%, against 85% reported on 22 December, with 59.2% odds of a further rise in March. Expected Fed rises support the dollar, which means fewer dirhams per pound."
+   "text": "The Fed raised rates by a quarter point on 9 December to a range of 4% to 4.25%. FXStreet reported on 24 December that CME's FedWatch tool put the chance of another quarter point rise in January at about 86.1%, up from 83.0% before the US inflation figures of 23 December. Expected Fed rises support the dollar, which means fewer dirhams per pound."
   },
   {
    "title": "The strong dollar",
-   "text": "The dollar index reached around 106.65 on 16 December, its highest since March 2025, according to Reuters. FXStreet said on 22 December that GBP/USD is close to the 20 month low it reached last week, its weakest since April 2025, and a firm dollar means fewer dirhams per pound."
+   "text": "The dollar index was around 106.2 on 24 December according to Trading Economics, a little lower on the day but not far below the high of about 106.65 reached on 16 December. FXStreet said on 24 December that the pound is near its lowest in more than 20 months, and a firm dollar means fewer dirhams per pound."
   },
   {
    "title": "The Bank of England",
-   "text": "The Bank held Bank Rate at 4% on 17 December on a vote of five to four, with four members wanting a quarter point rise, after markets had priced a rise at about 73%. It said a rise might come at its next meeting on 4 February 2027 if inflation pressures build, with November inflation at 3.6%. The surprise hold weighed on the pound, while firmer talk of a February rise would support it."
+   "text": "The Bank held Bank Rate at 4% on 17 December on a vote of five to four, and said a rise might come at its next meeting on 4 February 2027 if inflation pressures build. FXStreet reported on 24 December that traders expect at least two quarter point rises by September. Firmer talk of a February rise would support the pound, while doubts about it would weigh on it."
   },
   {
-   "title": "The Bank of Japan",
-   "text": "The Bank of Japan raised its key rate from 1.25% to 1.5% on 18 December, its highest in 31 years, but the yen has stayed weak, with the dollar around 161.7 yen on 21 December according to FXStreet. A firmer yen would trim the dollar's broad strength a little and tend to help the pound against the dollar, while a further fall in the yen works the other way."
+   "title": "US and China trade",
+   "text": "The United States and China agreed on 23 December to extend their trade truce by six months, to 10 July 2027. Calmer trade relations tend to reduce demand for the dollar as a safe haven, which helps the pound, although Trading Economics said tension over US limits on artificial intelligence technology has not gone away."
   },
   {
    "title": "Oil and the Gulf",
-   "text": "Oil rose by more than 3% on 22 December after attacks on Saudi energy sites and on tankers in the Strait of Hormuz. It has given much of that back on 23 December, with Trading Economics showing Brent crude about 3.4% lower at around $90.70 (about £71.00) a barrel, after President Trump said the United States had no immediate plans for further strikes on Iran. Dearer oil and Gulf tension tend to support the dollar, while easing prices and calmer shipping would tend to weaken it."
+   "text": "Trading Economics showed Brent crude at about $90.60 (about £70.90) a barrel on 24 December, after it dipped below $90 (about £70.40) earlier in the day. The United States has held off further military action against Iran and US crude stocks rose unexpectedly, but three tankers were reported hit by drones near Basra on 23 December. Dearer oil and Gulf tension tend to support the dollar, while easing prices tend to weaken it."
   }
  ],
  "lower": [
-  "A hotter than expected US core inflation figure (PCE) today, Wednesday 23 December, at 17:30 Dubai would make a January Fed rise more certain, which would tend to strengthen the dollar and mean fewer dirhams per pound.",
-  "The final estimate of US third quarter growth comes out at the same time, and a figure above the 4.3% forecast would point to a stronger US economy, which would tend to lift the dollar.",
-  "Fresh attacks on Gulf shipping that push oil higher would tend to support the dollar and weigh on GBP/USD."
+  "Fed minutes on Wednesday 30 December that show wide support for further rises would tend to strengthen the dollar and mean fewer dirhams per pound.",
+  "Fresh attacks on Gulf shipping that push oil higher would tend to support the dollar and weigh on GBP/USD.",
+  "A strong US jobs report on 8 January would make further Fed rises more likely, which would tend to lift the dollar."
  ],
  "higher": [
-  "A softer US core inflation figure this afternoon would make a January Fed rise less certain, which would tend to weaken the dollar and mean more dirhams per pound.",
+  "Fed minutes that show doubt about further rises would tend to weaken the dollar and mean more dirhams per pound.",
   "Calmer shipping in the Gulf and lower oil prices would tend to reduce demand for the dollar as a safe haven, which would mean more dirhams per pound.",
   "Bank of England members talking up a February rise would tend to lift the pound."
  ],
- "watch": "US core PCE inflation for November comes out on Wednesday 23 December at 17:30 Dubai, forecast at 0.2% for the month against 0.3% in October. The final estimate of US third quarter growth is released at the same time, forecast at 4.3%. Figures below forecast would help someone selling pounds for dirhams, because they tend to weaken the dollar.",
+ "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. Until then trading is thin: London shares close early today at 16:30 Dubai and New York shares at 22:00, and both are shut on Christmas Day.",
  "sources": [
+  {
+   "title": "Personal Income and Outlays, November 2026",
+   "site": "US Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "date": "23 Dec"
+  },
+  {
+   "title": "Gross Domestic Product, third quarter 2026, third estimate",
+   "site": "US Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
+   "date": "23 Dec"
+  },
+  {
+   "title": "United States GDP Deflator and price index calendar",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/gdp-deflator",
+   "date": "23 Dec"
+  },
+  {
+   "title": "British Pound flatlines at 1.2770 in a calm pre-Christmas session",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-flatlines-at-12770-in-a-calm-pre-christmas-session-202612240845",
+   "date": "24 Dec"
+  },
+  {
+   "title": "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-holds-steady-near-12750-elevated-us-inflation-sustains-fed-hike-bets-202612240115",
+   "date": "24 Dec"
+  },
+  {
+   "title": "Core PCE at 3.4%, as Forecast: Why the Dollar Barely Moved",
+   "site": "Prime Terminal",
+   "url": "https://prime-terminal.com/news/2026/12/core-pce-november-2026-preview",
+   "date": "23 Dec"
+  },
+  {
+   "title": "United States Dollar index and summary",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/currency",
+   "date": "24 Dec"
+  },
+  {
+   "title": "Brent crude oil price and summary",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "date": "24 Dec"
+  },
+  {
+   "title": "December 2026 calendar: minutes of the December meeting",
+   "site": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "date": "24 Dec"
+  },
+  {
+   "title": "GBP/USD and EUR/USD minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
+   "date": "24 Dec"
+  },
   {
    "title": "Sterling today: Pound slips as dollar firms before U.S. inflation data",
    "site": "Investing.com via Yahoo Finance",
@@ -46,66 +106,6 @@
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/united-states-dollar-index-regains-ground-ahead-of-us-pce-inflation-data-202612231141",
    "date": "23 Dec"
-  },
-  {
-   "title": "GBP/USD and EUR/USD minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
-   "date": "23 Dec"
-  },
-  {
-   "title": "Dollar holds near 21-month high ahead of final US inflation reading of the year",
-   "site": "Reuters via Euronext",
-   "url": "https://live.euronext.com/en/financial-news/dollar-holds-near-21-month-high-ahead-final-us-inflation-reading-year",
-   "date": "23 Dec"
-  },
-  {
-   "title": "Brent crude oil price and summary",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
-   "date": "23 Dec"
-  },
-  {
-   "title": "US crude oil futures, five minute prices",
-   "site": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/CL=F",
-   "date": "23 Dec"
-  },
-  {
-   "title": "US Dollar Index Price Forecast: Rises toward 106.50 near 21-month highs",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/us-dollar-index-price-forecast-rises-toward-10650-near-21-month-highs-202612230826",
-   "date": "23 Dec"
-  },
-  {
-   "title": "Forex Today: US Dollar gathers strength as PCE inflation data takes centre stage",
-   "site": "FXStreet via TMGM",
-   "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/forex-today-us-dollar-gathers-strength-as-pce-inflation-data-takes-centre-stage-202612230649",
-   "date": "23 Dec"
-  },
-  {
-   "title": "British Pound declines as US Dollar advances ahead of PCE inflation data",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/british-pound-declines-as-us-dollar-advances-ahead-of-pce-inflation-data-202612230540",
-   "date": "23 Dec"
-  },
-  {
-   "title": "United States Dollar Index receives support from inflation fears, Fed hike bets",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/united-states-dollar-index-receives-support-from-inflation-fears-fed-hike-bets-202612230240",
-   "date": "23 Dec"
-  },
-  {
-   "title": "Brent falls 0.6% to $93.3 after Trump rules out immediate Iran attack",
-   "site": "HDFC Sky",
-   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-23-2026-brent-falls-0-6percent-to-93-3-after-trump-rules-out-immediate-iran-attack-supply-risks-persist",
-   "date": "23 Dec"
-  },
-  {
-   "title": "US Consumer Confidence Retreated in December",
-   "site": "The Conference Board via PR Newswire",
-   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
-   "date": "22 Dec"
   }
  ],
  "calendar": [
@@ -154,8 +154,21 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-23T11:59:25Z",
+ "calendarUpdated": "2026-12-24T11:46:04Z",
  "feed": [
+  {
+   "title": "The dollar has eased after the US and China extended their trade truce",
+   "text": "GBP/USD rose from about 1.2753 at 05:30 Dubai to about 1.2778 an hour later, dipped to about 1.2754 around 12:45 and was near 1.2780 at 15:45, so there are slightly more dirhams per pound than at yesterday afternoon's update. EUR/USD also rose, from about 1.0672 to about 1.0686, so most of the move came from a softer dollar, with the pound gaining a little more than the euro. FXStreet said the pound was helped by a better market mood after the United States and China agreed to extend their trade truce by six months, which eases demand for the dollar as a safe haven, and trading is very thin on Christmas Eve.",
+   "t": "2026-12-24T11:46:04Z",
+   "rate": 1.27781
+  },
+  {
+   "title": "US inflation and growth came out almost exactly as forecast",
+   "text": "Core inflation (PCE) was 0.2% for the month, as expected and down from 0.3%, though the yearly rate rose to 3.4% from 3.3%, and third quarter growth was confirmed at 4.3%, also as expected. The GDP price measure was 2.0% against 1.9% forecast; inflation still well above the Fed's 2% target and solid growth keep a January Fed rise likely, which supports the dollar and means fewer dirhams per pound. GBP/USD slipped from about 1.2757 just before the release to about 1.2750 within ten minutes, then fell to about 1.2732 by 19:20 Dubai before recovering to about 1.2750 later in the evening.",
+   "when": "2026-12-23T13:30:00Z",
+   "t": "2026-12-24T11:46:04Z",
+   "rate": 1.27781
+  },
   {
    "title": "Sterling has slipped ahead of the US inflation figures",
    "text": "GBP/USD fell from about 1.2777 at 13:39 Dubai to about 1.2752 at 15:49, and was near 1.2755 at 15:58, so there are fewer dirhams per pound than at the last update. EUR/USD fell by much less, from about 1.0687 to about 1.0681, so most of the move was weakness in the pound, with a slightly firmer dollar adding to it. No scheduled UK or US figure came out in that time and no report read gives a UK cause; Investing.com and FXStreet describe a dollar supported by expectations of further Fed rises, with traders waiting for the US inflation figures at 17:30 Dubai.",
@@ -290,19 +303,6 @@
    "text": "From about 14:00 Dubai Kraken's price for GBP/USD fell from about 1.2793 to about 1.2776 by 14:21, then recovered to about 1.2784 by 14:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell by a similar share over the same minutes, from about 1.0725 to about 1.0714, so the dip came from a broadly firmer dollar rather than from the pound. No scheduled US or UK figure came out at that time and no report read names a cause; Reuters on Friday described the dollar as holding near its highest since March 2025.",
    "t": "2026-12-18T10:38:58Z",
    "rate": 1.27861
-  },
-  {
-   "title": "UK retail sales have beaten forecasts",
-   "text": "Retail sales volumes rose 0.3% in November against forecasts of a fall of between 0.2% and 0.3%, and the annual rate climbed to 2.7% from 1.9%, although October was revised down to 0.6%. Stronger spending makes the Bank of England a little less likely to cut rates soon, which tends to support the pound. Kraken's price for GBP/USD rose from about 1.2808 just before the release at 11:00 Dubai to about 1.2815 by 11:06, a small gain.",
-   "when": "2026-12-18T07:00:00Z",
-   "t": "2026-12-18T07:39:42Z",
-   "rate": 1.27875
-  },
-  {
-   "title": "The dollar has firmed and undone the pound's gain",
-   "text": "From about 11:10 Dubai Kraken's price for GBP/USD fell from about 1.2814 to about 1.2787 by 11:38, so there are fewer dirhams per pound than at the last update. EUR/USD fell by a similar share over the same minutes, from about 1.0739 to about 1.0718, so the move came from a broadly firmer dollar rather than from the pound. No scheduled US figure came out at that time and no report read names a cause; earlier reports on Friday had described the dollar as easing.",
-   "t": "2026-12-18T07:39:42Z",
-   "rate": 1.27875
   }
  ]
 }
