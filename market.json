@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:40:49Z",
+ "updated": "2026-12-24T16:40:04Z",
  "headline": "Sterling is about 1.2790 dollars on Thursday evening in Dubai, a little higher on the day, because the dollar has eased in thin Christmas Eve trading as oil slips and the US and China extend their trade truce. The pound remains close to its weakest in 20 months, as yesterday's US inflation and growth figures kept a January Fed rise likely.",
  "drivers": [
   {
@@ -35,6 +35,12 @@
  ],
  "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. Until then trading is thin: New York shares close early today at 22:00 Dubai, and London and New York shares are both shut on Christmas Day.",
  "sources": [
+  {
+   "title": "British Pound climbs above 1.2800 but Fed rate hike bets limit upside",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-climbs-above-12800-but-fed-rate-hike-bets-limit-upside-202612241530",
+   "date": "24 Dec"
+  },
   {
    "title": "What moved markets on December 24, 2026",
    "site": "Squawk News",
@@ -100,12 +106,6 @@
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/united-states/currency",
    "date": "24 Dec"
-  },
-  {
-   "title": "Brent crude oil price and summary",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
-   "date": "24 Dec"
   }
  ],
  "calendar": [
@@ -154,8 +154,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-24T15:40:49Z",
+ "calendarUpdated": "2026-12-24T16:40:04Z",
  "feed": [
+  {
+   "title": "Sterling has given back the rest of its jump",
+   "text": "GBP/USD fell from about 1.2806 at 19:40 Dubai to about 1.2790 at 20:01, touched 1.2801 at 20:24 and was near 1.2794 at 20:39, so there are slightly fewer dirhams per pound than at the last update. EUR/USD slipped by less, from about 1.0706 to about 1.0701 by 19:59, so more of the fall was weakness in the pound than strength in the dollar; no scheduled US or UK figure came out and no report read names a cause for the fall. FXStreet has since put the earlier rise above 1.2800 down to traders trimming their dollar holdings before the year end and to the longer US and China trade truce, and said expected Fed rises limit how far the pound can climb.",
+   "t": "2026-12-24T16:40:04Z",
+   "rate": 1.27943
+  },
   {
    "title": "Sterling has jumped and given back half, with no clear cause",
    "text": "GBP/USD rose from about 1.2793 at 18:49 Dubai to about 1.2823 at 19:19, then slipped back to about 1.2808 by 19:38, so there are still slightly more dirhams per pound than at the last update. EUR/USD also rose, from about 1.0700 to about 1.0715, so more than half of the move was a softer dollar and the rest was extra strength in the pound. No scheduled US or UK figure came out and no report read names a cause; oil was little changed and US bond yields were slightly higher on the day, so neither explains it, but trading is very thin on Christmas Eve, when small orders can move the rate more than usual.",
@@ -297,12 +303,6 @@
    "text": "Kraken's price for GBP/USD fell from about 1.2792 at 18:25 Dubai to about 1.2772 by 18:40, while EUR/USD fell by a smaller share, from about 1.0686 to about 1.0680, so the pound lost ground against both the dollar and the euro. No scheduled US or UK figure came out at that time and no report read names a cause.",
    "t": "2026-12-18T15:39:16Z",
    "rate": 1.27668
-  },
-  {
-   "title": "Sterling has slipped ahead of the US sentiment survey",
-   "text": "Kraken's price for GBP/USD fell from about 1.2804 at 17:57 Dubai to about 1.2787 by 18:15, and was near 1.2779 by 18:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell by a smaller share over the same time, from about 1.0691 to about 1.0683, so the pound lost a little ground against both the dollar and the euro. No scheduled US or UK figure came out at that time and no report read names a cause; CNBC reported on Friday that US Treasury yields were little changed, with the 10-year near 4.97%, and the revised US consumer sentiment survey follows at 19:00 Dubai.",
-   "t": "2026-12-18T14:39:23Z",
-   "rate": 1.27748
   }
  ]
 }
