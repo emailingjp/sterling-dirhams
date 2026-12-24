@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T11:46:04Z",
- "headline": "Sterling is about 1.2780 dollars on Thursday afternoon in Dubai, slightly higher than yesterday afternoon, because the dollar has eased in thin Christmas Eve trading after the US and China extended their trade truce. The pound remains close to its weakest in 20 months, as yesterday's US inflation and growth figures kept a January Fed rise likely.",
+ "updated": "2026-12-24T14:39:43Z",
+ "headline": "Sterling is about 1.2790 dollars on Thursday evening in Dubai, a little higher on the day, because the dollar has eased in thin Christmas Eve trading as oil slips and the US and China extend their trade truce. The pound remains close to its weakest in 20 months, as yesterday's US inflation and growth figures kept a January Fed rise likely.",
  "drivers": [
   {
    "title": "The Fed",
@@ -33,8 +33,20 @@
   "Calmer shipping in the Gulf and lower oil prices would tend to reduce demand for the dollar as a safe haven, which would mean more dirhams per pound.",
   "Bank of England members talking up a February rise would tend to lift the pound."
  ],
- "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. Until then trading is thin: London shares close early today at 16:30 Dubai and New York shares at 22:00, and both are shut on Christmas Day.",
+ "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. Until then trading is thin: New York shares close early today at 22:00 Dubai, and London and New York shares are both shut on Christmas Day.",
  "sources": [
+  {
+   "title": "NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas",
+   "site": "investingLive",
+   "url": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/",
+   "date": "24 Dec"
+  },
+  {
+   "title": "US-China trade truce gives stocks Christmas lift",
+   "site": "Reuters via WTVB",
+   "url": "https://wtvbam.com/2026/12/24/us-china-trade-truce-gives-stocks-christmas-lift/",
+   "date": "24 Dec"
+  },
   {
    "title": "Personal Income and Outlays, November 2026",
    "site": "US Bureau of Economic Analysis",
@@ -94,18 +106,6 @@
    "site": "Kraken",
    "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
    "date": "24 Dec"
-  },
-  {
-   "title": "Sterling today: Pound slips as dollar firms before U.S. inflation data",
-   "site": "Investing.com via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-slips-dollar-103116379.html",
-   "date": "23 Dec"
-  },
-  {
-   "title": "United States Dollar Index regains ground ahead of US PCE inflation data",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/united-states-dollar-index-regains-ground-ahead-of-us-pce-inflation-data-202612231141",
-   "date": "23 Dec"
   }
  ],
  "calendar": [
@@ -154,8 +154,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-24T11:46:04Z",
+ "calendarUpdated": "2026-12-24T14:39:43Z",
  "feed": [
+  {
+   "title": "The dollar has slipped further as oil eases",
+   "text": "GBP/USD dipped from about 1.2778 at 15:45 Dubai to about 1.2771 at 16:54, then climbed to about 1.2794 by 18:39, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by more, from about 1.0686 to about 1.0706, so the move came from a softer dollar rather than from the pound. No scheduled US or UK figure came out, but investingLive linked the dollar's weaker start in New York to a second day of falling oil, with Brent at about $90.10 (about £70.40) a barrel after President Trump played down immediate military action against Iran, and to the longer US and China trade truce; both reduce demand for the dollar as a safe haven, and thin Christmas Eve trading can exaggerate small moves.",
+   "t": "2026-12-24T14:39:43Z",
+   "rate": 1.27951
+  },
   {
    "title": "The dollar has eased after the US and China extended their trade truce",
    "text": "GBP/USD rose from about 1.2753 at 05:30 Dubai to about 1.2778 an hour later, dipped to about 1.2754 around 12:45 and was near 1.2780 at 15:45, so there are slightly more dirhams per pound than at yesterday afternoon's update. EUR/USD also rose, from about 1.0672 to about 1.0686, so most of the move came from a softer dollar, with the pound gaining a little more than the euro. FXStreet said the pound was helped by a better market mood after the United States and China agreed to extend their trade truce by six months, which eases demand for the dollar as a safe haven, and trading is very thin on Christmas Eve.",
@@ -297,12 +303,6 @@
    "text": "Kraken's price for GBP/USD fell to about 1.2790 at 16:57 Dubai, then rose to about 1.2805 by 17:21 before settling near 1.2797 by 17:36, so there are slightly more dirhams per pound than at the last update. Over the same hours EUR/USD slipped from about 1.0716 to about 1.0700, so the pound gained a little against both the dollar and the euro rather than riding a weaker dollar. No scheduled US or UK figure came out at that time and no report read names a cause; Reuters on Friday described the pound as little changed on the day and heading for a third weekly fall.",
    "t": "2026-12-18T13:39:17Z",
    "rate": 1.28002
-  },
-  {
-   "title": "The dollar has firmed again around midday",
-   "text": "From about 14:00 Dubai Kraken's price for GBP/USD fell from about 1.2793 to about 1.2776 by 14:21, then recovered to about 1.2784 by 14:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell by a similar share over the same minutes, from about 1.0725 to about 1.0714, so the dip came from a broadly firmer dollar rather than from the pound. No scheduled US or UK figure came out at that time and no report read names a cause; Reuters on Friday described the dollar as holding near its highest since March 2025.",
-   "t": "2026-12-18T10:38:58Z",
-   "rate": 1.27861
   }
  ]
 }
