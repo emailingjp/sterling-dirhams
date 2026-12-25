@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T08:41:12Z",
- "headline": "Sterling is about 1.2791 dollars on Christmas Day, very slightly higher than late on Christmas Eve, with most markets closed and little news to move it. The pound remains close to its weakest in 20 months, as US inflation is still high enough to keep a January Fed rise likely.",
+ "updated": "2026-12-25T12:40:17Z",
+ "headline": "Sterling is about 1.2786 dollars on Christmas Day, almost unchanged from late on Christmas Eve, with most markets closed and little news to move it. The pound remains close to its weakest in 20 months, as US inflation is still high enough to keep a January Fed rise likely.",
  "drivers": [
   {
    "title": "The Fed",
@@ -20,7 +20,7 @@
   },
   {
    "title": "Oil and the Gulf",
-   "text": "Brent crude was last at about $88 (about £69) a barrel according to the Associated Press, down from nearly $94 (about £73.50) two days earlier, and oil trading is closed today. Attacks on Gulf shipping have continued: The National reported on 24 December that at least four vessels were hit on 22 December, with more struck on the two days after, and that crossings of the Strait of Hormuz fell 41.4% last week to 126. Dearer oil and Gulf tension tend to support the dollar, while easing prices tend to weaken it."
+   "text": "Brent crude settled at $90.80 (about £71) a barrel on 24 December according to The National, almost flat for the week after President Trump ruled out immediate military action against Iran, and oil trading is closed today. The Associated Press quoted a lower price of about $88 (about £69). Attacks on Gulf shipping have continued: on 25 December Iran said two more tankers had hit mines near the Strait of Hormuz, a claim the US Treasury Secretary rejected as false, and Iran's foreign minister said reopening the strait depends on the United States ending the war. Dearer oil and Gulf tension tend to support the dollar, while easing prices tend to weaken it."
   }
  ],
  "lower": [
@@ -35,6 +35,24 @@
  ],
  "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. Until then trading is likely to stay thin over the holidays.",
  "sources": [
+  {
+   "title": "Oil settles flat for the week even as Iran escalates ship attacks",
+   "site": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+   "date": "25 Dec"
+  },
+  {
+   "title": "Iran war live: Araghchi says reopening of Hormuz depends on US ending war",
+   "site": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+   "date": "25 Dec"
+  },
+  {
+   "title": "US rejects Iran's claim that 14 tankers hit mines near Strait of Hormuz",
+   "site": "The Express Gazette",
+   "url": "https://www.express-gazette.com/world/us-rejects-iran-s-claim-that-14-tankers-hit-mines-near-strait-of-hormuz-323940",
+   "date": "25 Dec"
+  },
   {
    "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
    "site": "Associated Press via WTOP",
@@ -88,24 +106,6 @@
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/british-pound-climbs-above-12800-but-fed-rate-hike-bets-limit-upside-202612241530",
    "date": "24 Dec"
-  },
-  {
-   "title": "What moved markets on December 24, 2026",
-   "site": "Squawk News",
-   "url": "https://squawknews.com/brief/livecast/2026-12-24",
-   "date": "24 Dec"
-  },
-  {
-   "title": "Europe Roundup: Euro edges higher against dollar in shortened Christmas trading",
-   "site": "EconoTimes",
-   "url": "https://econotimes.com/Europe-Roundup-Euro-edges-higher-against-dollar-in-shortened-Christmas-trading-European-shares-gains-Gold-advances-Oil-falls-Dec-24th-2026-1789592",
-   "date": "24 Dec"
-  },
-  {
-   "title": "NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas",
-   "site": "investingLive",
-   "url": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/",
-   "date": "24 Dec"
   }
  ],
  "calendar": [
@@ -154,8 +154,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-25T08:41:12Z",
+ "calendarUpdated": "2026-12-25T12:40:17Z",
  "feed": [
+  {
+   "title": "The dollar is slightly firmer on a very quiet Christmas Day",
+   "text": "GBP/USD eased from about 1.2791 at 12:41 Dubai to about 1.2786 at 16:39, with brief touches of 1.2781 at 14:04 and 16:38 and of 1.2796 at 14:30, so there are very slightly fewer dirhams per pound than at the last update. EUR/USD fell by more, from about 1.0701 to about 1.0692, so the move came from a slightly firmer dollar, and the pound held up better than the euro. No US or UK figures are due today and no report read names a cause; Iran says two more oil tankers hit mines near the Strait of Hormuz, which the US Treasury Secretary has called a lie, and Gulf tension of that kind tends to support the dollar, but oil trading is closed until after the holiday, so there is no oil price reaction to measure.",
+   "t": "2026-12-25T12:40:17Z",
+   "rate": 1.27865
+  },
   {
    "title": "Sterling is little changed on a quiet Christmas Day",
    "text": "GBP/USD slipped from about 1.2785 at 04:50 Dubai to about 1.2774 at 04:56, was back near 1.2786 by 05:30, and touched about 1.2794 at 11:54 before settling near 1.2791 at 12:40, so there are very slightly more dirhams per pound than at the last update. EUR/USD ended almost where it began, near 1.0701, so the small gain came from the pound rather than from the dollar, and no report read names a cause for it or for the early dip. No US or UK figures are due today, oil trading and the US and European share markets are closed, and trading this thin means small orders can move the rate.",
@@ -296,12 +302,6 @@
    "text": "Kraken's price for GBP/USD ended Friday near 1.2773 and held between about 1.2762 and 1.2778 over the weekend, then rose to about 1.2789 in the first hours of Monday in Asia before settling near 1.2780 by 07:30 Dubai, so there are about as many dirhams per pound as at Friday's last update. FXStreet reported that the dollar index eased to around 106.30 in early Asian trading as traders wait for Wednesday's US inflation figures, which helped the pound a little. Brent crude opened about $2 (about £1.56) lower at about $88 (about £69) a barrel, according to FX Leaders, which takes a little support away from the dollar.",
    "t": "2026-12-21T03:39:36Z",
    "rate": 1.27806
-  },
-  {
-   "title": "The dollar has eased after the London close",
-   "text": "Kraken's price for GBP/USD rose from about 1.2768 at 19:39 Dubai to about 1.2784 by 20:36, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by a similar share over the same hour, from about 1.0669 to about 1.0682, so the gain came from a broadly softer dollar rather than from the pound. No scheduled US or UK figure came out at that time and no report read names a cause; trading usually thins once London has closed on a Friday.",
-   "t": "2026-12-18T16:38:55Z",
-   "rate": 1.27852
   }
  ]
 }
