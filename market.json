@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:39:48Z",
+ "updated": "2026-12-25T16:39:42Z",
  "headline": "Sterling is about 1.2770 dollars on Christmas Day, slightly lower than late on Christmas Eve, with most markets closed and little news to move it. The pound remains close to its weakest in 20 months, as US inflation is still high enough to keep a January Fed rise likely.",
  "drivers": [
   {
@@ -35,6 +35,12 @@
  ],
  "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. Until then trading is likely to stay thin over the holidays.",
  "sources": [
+  {
+   "title": "London Fix: No Christmas Day Fix as Dollar Streak Slips",
+   "site": "Global View",
+   "url": "https://global-view.com/market-desk/christmas-day-fix-dollar-weekly-streak/",
+   "date": "25 Dec"
+  },
   {
    "title": "Oil settles flat for the week even as Iran escalates ship attacks",
    "site": "The National",
@@ -100,12 +106,6 @@
    "site": "CNBC",
    "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
    "date": "24 Dec"
-  },
-  {
-   "title": "British Pound climbs above 1.2800 but Fed rate hike bets limit upside",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/british-pound-climbs-above-12800-but-fed-rate-hike-bets-limit-upside-202612241530",
-   "date": "24 Dec"
   }
  ],
  "calendar": [
@@ -154,8 +154,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-25T13:39:48Z",
+ "calendarUpdated": "2026-12-25T16:39:42Z",
  "feed": [
+  {
+   "title": "Sterling has regained part of its Christmas Day slip",
+   "text": "GBP/USD dipped from about 1.2770 at 17:39 Dubai to about 1.2760 at 17:59, was back near 1.2780 by 18:08, touched 1.2801 for a moment at 19:45 and was near 1.2782 at 20:39, so there are slightly more dirhams per pound than at the last update. EUR/USD slipped over the same three hours, from about 1.0691 to about 1.0687, so the gain was strength in the pound rather than weakness in the dollar. No US or UK figures are due today and no report read names a cause; Global View describes Christmas Day prices as thin, with no reports of special flows, and in such trading small orders can move the rate more than usual.",
+   "t": "2026-12-25T16:39:42Z",
+   "rate": 1.27816
+  },
   {
    "title": "Sterling has slipped in thin Christmas Day trading",
    "text": "GBP/USD fell from about 1.2785 at 16:58 Dubai to about 1.2765 at 17:00, and has since settled near 1.2770, so there are slightly fewer dirhams per pound than at the last update. EUR/USD barely moved, staying near 1.0691, so the fall was weakness in the pound rather than strength in the dollar. No US or UK figures are due today and no report read names a cause; most markets are closed, and trading this thin means small orders can move the rate more than usual.",
@@ -296,12 +302,6 @@
    "text": "Kraken's price for GBP/USD recovered from about 1.2759 at 12:45 Dubai to about 1.2781 by 14:30, so there are slightly more dirhams per pound than at the last update and about as many as at the morning update. EUR/USD rose by a similar share over the same time, from about 1.0675 to about 1.0702, so the gain came from a broadly softer dollar rather than from the pound. No scheduled US or UK figure came out at that time and no report read names a cause for the move; earlier reports put the dollar's easing on Monday down to improving risk appetite ahead of Wednesday's US inflation figures.",
    "t": "2026-12-21T10:39:18Z",
    "rate": 1.27818
-  },
-  {
-   "title": "Sterling has slipped as European trading begins",
-   "text": "Kraken's price for GBP/USD fell from about 1.2782 at 10:45 Dubai to about 1.2767 by 11:15 and about 1.2760 by 12:00, and was near 1.2764 at 12:30, so there are slightly fewer dirhams per pound than at the morning update. EUR/USD fell by a similar share at first, from about 1.0683 to about 1.0668, but has since recovered to about 1.0677, so the dollar firmed broadly as Europe opened and the pound has been slower to recover. No scheduled US or UK figure came out at that time and no report read names a cause; trading is expected to be thin in the week before Christmas, with US inflation figures due on Wednesday.",
-   "t": "2026-12-21T08:39:24Z",
-   "rate": 1.27642
   }
  ]
 }
