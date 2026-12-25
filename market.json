@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T12:40:17Z",
- "headline": "Sterling is about 1.2786 dollars on Christmas Day, almost unchanged from late on Christmas Eve, with most markets closed and little news to move it. The pound remains close to its weakest in 20 months, as US inflation is still high enough to keep a January Fed rise likely.",
+ "updated": "2026-12-25T13:39:48Z",
+ "headline": "Sterling is about 1.2770 dollars on Christmas Day, slightly lower than late on Christmas Eve, with most markets closed and little news to move it. The pound remains close to its weakest in 20 months, as US inflation is still high enough to keep a January Fed rise likely.",
  "drivers": [
   {
    "title": "The Fed",
@@ -154,8 +154,14 @@
    "why": "Softer US figures make Fed rises less likely, which weakens the dollar and lifts GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-25T12:40:17Z",
+ "calendarUpdated": "2026-12-25T13:39:48Z",
  "feed": [
+  {
+   "title": "Sterling has slipped in thin Christmas Day trading",
+   "text": "GBP/USD fell from about 1.2785 at 16:58 Dubai to about 1.2765 at 17:00, and has since settled near 1.2770, so there are slightly fewer dirhams per pound than at the last update. EUR/USD barely moved, staying near 1.0691, so the fall was weakness in the pound rather than strength in the dollar. No US or UK figures are due today and no report read names a cause; most markets are closed, and trading this thin means small orders can move the rate more than usual.",
+   "t": "2026-12-25T13:39:48Z",
+   "rate": 1.27703
+  },
   {
    "title": "The dollar is slightly firmer on a very quiet Christmas Day",
    "text": "GBP/USD eased from about 1.2791 at 12:41 Dubai to about 1.2786 at 16:39, with brief touches of 1.2781 at 14:04 and 16:38 and of 1.2796 at 14:30, so there are very slightly fewer dirhams per pound than at the last update. EUR/USD fell by more, from about 1.0701 to about 1.0692, so the move came from a slightly firmer dollar, and the pound held up better than the euro. No US or UK figures are due today and no report read names a cause; Iran says two more oil tankers hit mines near the Strait of Hormuz, which the US Treasury Secretary has called a lie, and Gulf tension of that kind tends to support the dollar, but oil trading is closed until after the holiday, so there is no oil price reaction to measure.",
@@ -296,12 +302,6 @@
    "text": "Kraken's price for GBP/USD fell from about 1.2782 at 10:45 Dubai to about 1.2767 by 11:15 and about 1.2760 by 12:00, and was near 1.2764 at 12:30, so there are slightly fewer dirhams per pound than at the morning update. EUR/USD fell by a similar share at first, from about 1.0683 to about 1.0668, but has since recovered to about 1.0677, so the dollar firmed broadly as Europe opened and the pound has been slower to recover. No scheduled US or UK figure came out at that time and no report read names a cause; trading is expected to be thin in the week before Christmas, with US inflation figures due on Wednesday.",
    "t": "2026-12-21T08:39:24Z",
    "rate": 1.27642
-  },
-  {
-   "title": "The market has reopened little changed after the weekend",
-   "text": "Kraken's price for GBP/USD ended Friday near 1.2773 and held between about 1.2762 and 1.2778 over the weekend, then rose to about 1.2789 in the first hours of Monday in Asia before settling near 1.2780 by 07:30 Dubai, so there are about as many dirhams per pound as at Friday's last update. FXStreet reported that the dollar index eased to around 106.30 in early Asian trading as traders wait for Wednesday's US inflation figures, which helped the pound a little. Brent crude opened about $2 (about £1.56) lower at about $88 (about £69) a barrel, according to FX Leaders, which takes a little support away from the dollar.",
-   "t": "2026-12-21T03:39:36Z",
-   "rate": 1.27806
   }
  ]
 }
