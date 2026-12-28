@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T03:39:29Z",
- "headline": "Sterling is about 1.2766 dollars on Monday morning, slightly lower than late on Christmas Day, as the dollar firms ahead of Wednesday's Fed minutes. The pound remains close to its weakest in 20 months, and London is closed today for a bank holiday.",
+ "updated": "2026-12-28T08:40:00Z",
+ "headline": "Sterling is about 1.2755 dollars at midday on Monday, slightly lower than this morning, after a US strike on Cuba lifted the dollar. The pound remains close to its weakest in 20 months, and trading is thin because London is closed for a bank holiday.",
  "drivers": [
   {
    "title": "The Fed",
@@ -15,8 +15,8 @@
    "text": "The Bank held Bank Rate at 4% on 17 December on a vote of five to four, with the four preferring a quarter point rise, and left the door open to a rise at its next meeting on 4 February 2027. Trading Economics says traders expect at least two quarter point rises by September 2027. Firmer talk of a February rise would support the pound, while doubts about it would weigh on it."
   },
   {
-   "title": "US and China trade",
-   "text": "President Trump said on 27 December that he will let a law tightening US chip exports to China take effect without signing it, and FXStreet says Beijing is reported to be considering limits on its exports of rare earths. This comes soon after the two countries extended their trade truce to 10 July 2027. Renewed trade tension tends to raise demand for the dollar as a safe haven, which weighs on the pound."
+   "title": "Cuba, China and demand for safety",
+   "text": "The United States struck a military site in Havana's port on 28 December, and President Trump warned of a much more severe attack if Cuba retaliates. A day earlier he said he will let a law tightening US chip exports to China take effect without signing it, soon after the two countries extended their trade truce to 10 July 2027. Military and trade tension tends to raise demand for the dollar as a safe haven, which weighs on the pound."
   },
   {
    "title": "Oil and the Gulf",
@@ -24,17 +24,49 @@
   }
  ],
  "lower": [
+  "Retaliation by Cuba, or further US strikes, would tend to increase demand for the dollar as a safe haven and mean fewer dirhams per pound.",
   "Fed minutes on Wednesday 30 December that show wide support for further rises would tend to strengthen the dollar and mean fewer dirhams per pound.",
   "Chinese retaliation against the new US chip limits would tend to increase demand for the dollar as a safe haven, which would weigh on GBP/USD.",
   "Further attacks on Gulf shipping that push oil higher would tend to support the dollar and mean fewer dirhams per pound."
  ],
  "higher": [
+  "Signs that the US action in Cuba is over would tend to reduce demand for the dollar as a safe haven, which would mean more dirhams per pound.",
   "Fed minutes that show doubt about further rises would tend to weaken the dollar and mean more dirhams per pound.",
   "A start to direct talks between the United States and Iran, or lower oil prices, would tend to reduce demand for the dollar as a safe haven, which would mean more dirhams per pound.",
   "Bank of England members talking up a February rise would tend to lift the pound."
  ],
  "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. London is closed today, and trading is likely to stay thin until the new year.",
  "sources": [
+  {
+   "title": "Trump announces precision strike on Cuba",
+   "site": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/articles/trump-announces-precision-strike-cuba-073523050.html",
+   "date": "28 Dec"
+  },
+  {
+   "title": "Live: US launches precision strike against Cuba, Trump says",
+   "site": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+   "date": "28 Dec"
+  },
+  {
+   "title": "Dollar Gains as US Announces Cuba Strike: Markets Wrap",
+   "site": "Bloomberg via Swissinfo",
+   "url": "https://www.swissinfo.ch/eng/dollar-gains-as-us-announces-cuba-strike:-markets-wrap/92602665",
+   "date": "28 Dec"
+  },
+  {
+   "title": "Trump says U.S. launched 'precision strike' against Cuba",
+   "site": "NPR via KPBS",
+   "url": "https://www.kpbs.org/news/international/2026/12/28/trump-says-u-s-launched-precision-strike-against-cuba",
+   "date": "28 Dec"
+  },
+  {
+   "title": "Forex Today: US launches attack on Cuba, Dollar preserves its strength",
+   "site": "FXStreet via Mitrade",
+   "url": "https://www.mitrade.com/insights/forex-analysis/more/fxstreet-USDOLLARFUSDJPYXAUUSD-202612281614",
+   "date": "28 Dec"
+  },
   {
    "title": "GBP/USD Forecast, News and Analysis",
    "site": "FXStreet",
@@ -76,36 +108,6 @@
    "site": "Global Eye 24",
    "url": "https://globaleye24.com/news/oil-slips-as-hormuz-tanker-attacks-continue-7319",
    "date": "28 Dec"
-  },
-  {
-   "title": "Brent Hovers Near $90 as Iran War Enters 11th Month",
-   "site": "Unbiased Headlines",
-   "url": "https://unbiasedheadlines.com/article/brent-hovers-near-90-as-iran-war-enters-11th-month-tanker-attacks-continue",
-   "date": "28 Dec"
-  },
-  {
-   "title": "Wall Street Week in Review: Sticky Inflation and Rising January Hike Odds",
-   "site": "Market Intel Labs",
-   "url": "https://marketintellabs.com/research/wall-street-week-in-review-sticky-inflation-and-rising-january-hike-odds-set-up-a",
-   "date": "26 Dec"
-  },
-  {
-   "title": "London Fix: No Christmas Day Fix as Dollar Streak Slips",
-   "site": "Global View",
-   "url": "https://global-view.com/market-desk/christmas-day-fix-dollar-weekly-streak/",
-   "date": "25 Dec"
-  },
-  {
-   "title": "Iran war live: 2 ships ablaze in Hormuz, Iraqi group claims Bahrain attack",
-   "site": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
-   "date": "25 Dec"
-  },
-  {
-   "title": "Oil settles flat for the week even as Iran escalates ship attacks",
-   "site": "The National",
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
-   "date": "25 Dec"
   }
  ],
  "calendar": [
@@ -121,8 +123,15 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-28T03:39:29Z",
+ "calendarUpdated": "2026-12-28T08:40:00Z",
  "feed": [
+  {
+   "title": "The dollar has risen after a US strike on Cuba",
+   "text": "President Trump announced at 11:08 Dubai that the United States had struck a military facility and naval shipyard in Havana's port, and he warned of a much more severe attack if Cuba retaliates, although CBS reports that no further strikes are planned. News of this kind sends investors to the dollar for safety, and Bloomberg reports that its dollar gauge jumped 0.3% while US share futures fell, with worry over chip exports to China also weighing on shares. GBP/USD fell from about 1.2771 at 11:10 to about 1.2754 at 11:12, recovered to about 1.2770 by 11:34, then slipped again and was near 1.2755 at 12:39, so there are slightly fewer dirhams per pound; EUR/USD fell at the same moment, from about 1.0690 to about 1.0676, which shows that the dollar moved rather than the pound.",
+   "when": "2026-12-28T07:08:00Z",
+   "t": "2026-12-28T08:40:00Z",
+   "rate": 1.27565
+  },
   {
    "title": "The dollar is slightly firmer as the new week opens",
    "text": "GBP/USD slipped to about 1.2764 on Sunday afternoon in thin weekend trading, was back near 1.2788 at 05:00 Dubai today, then fell to about 1.2766 by 05:50 and has stayed close to that, so there are slightly fewer dirhams per pound than at the last update late on Christmas Day. EUR/USD fell by a similar proportion in that early morning move, from about 1.0703 to about 1.0684, so it was the dollar that strengthened; FXStreet puts this down to caution ahead of Wednesday's Fed minutes, with traders expecting another US rise in January. The weekend dip came without a cause in any report read, and London is closed for a bank holiday today, so trading is likely to stay thin.",
@@ -263,12 +272,6 @@
    "text": "Kraken's price for GBP/USD fell from about 1.2775 at 04:45 Dubai to about 1.2752 by 07:30, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell by a similar share over the same time, from about 1.0702 to about 1.0685, so the move came from a broadly firmer dollar rather than from the pound. FXStreet said on Tuesday morning that the dollar is supported by expectations of further Fed rises, with CME's FedWatch tool putting a January rise at 85%, and by Middle East tension; no scheduled US or UK figure came out overnight.",
    "t": "2026-12-22T03:39:44Z",
    "rate": 1.27526
-  },
-  {
-   "title": "Sterling has held steady through the New York afternoon",
-   "text": "Kraken's price for GBP/USD rose from about 1.2776 at 19:39 Dubai to about 1.2782 by 20:20, dipped to about 1.2767 by 21:20 and was near 1.2774 at 23:35, so there are about as many dirhams per pound as at the last update. EUR/USD fell a little further over the same time, from about 1.0705 to about 1.0690 before settling near 1.0696, so the dollar firmed slightly and the pound held up better than the euro. No scheduled US or UK figure came out at that time and no report read names a cause; trading is thin in the week before Christmas, with US consumer confidence due on Tuesday and US inflation figures on Wednesday.",
-   "t": "2026-12-21T19:39:05Z",
-   "rate": 1.2774
   }
  ]
 }
