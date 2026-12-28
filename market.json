@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:40:00Z",
+ "updated": "2026-12-28T10:39:26Z",
  "headline": "Sterling is about 1.2755 dollars at midday on Monday, slightly lower than this morning, after a US strike on Cuba lifted the dollar. The pound remains close to its weakest in 20 months, and trading is thin because London is closed for a bank holiday.",
  "drivers": [
   {
@@ -38,6 +38,24 @@
  "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. London is closed today, and trading is likely to stay thin until the new year.",
  "sources": [
   {
+   "title": "United States Dollar",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/currency",
+   "date": "28 Dec"
+  },
+  {
+   "title": "World shares are mixed and US futures slip after US launches strikes on Cuba",
+   "site": "WDSU",
+   "url": "https://www.wdsu.com/article/stocks-us-cuba-strike/74801357",
+   "date": "28 Dec"
+  },
+  {
+   "title": "GBP/USD Forecast, News and Analysis",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/currencies/gbpusd",
+   "date": "28 Dec"
+  },
+  {
    "title": "Trump announces precision strike on Cuba",
    "site": "Yahoo News",
    "url": "https://www.yahoo.com/news/us/articles/trump-announces-precision-strike-cuba-073523050.html",
@@ -68,21 +86,9 @@
    "date": "28 Dec"
   },
   {
-   "title": "GBP/USD Forecast, News and Analysis",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/currencies/gbpusd",
-   "date": "28 Dec"
-  },
-  {
    "title": "Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap",
    "site": "Bloomberg via Swissinfo",
    "url": "https://www.swissinfo.ch/eng/stocks-decline-on-chip-concerns,-treasuries-gain:-markets-wrap/92602665",
-   "date": "28 Dec"
-  },
-  {
-   "title": "United States Dollar",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/united-states/currency",
    "date": "28 Dec"
   },
   {
@@ -102,12 +108,6 @@
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
    "date": "28 Dec"
-  },
-  {
-   "title": "Oil slips as Hormuz tanker attacks continue",
-   "site": "Global Eye 24",
-   "url": "https://globaleye24.com/news/oil-slips-as-hormuz-tanker-attacks-continue-7319",
-   "date": "28 Dec"
   }
  ],
  "calendar": [
@@ -123,8 +123,14 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-28T08:40:00Z",
+ "calendarUpdated": "2026-12-28T10:39:26Z",
  "feed": [
+  {
+   "title": "The dollar has given back part of its rise after the Cuba strike",
+   "text": "GBP/USD slipped from about 1.2756 at 12:40 Dubai to about 1.2747 at 13:09, climbed to about 1.2772 by 14:26 and was near 1.2765 at 14:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same climb, from about 1.0671 to about 1.0689, so it was mainly the dollar that weakened rather than the pound that strengthened. No report read names a cause for the swing: Trading Economics says the strike revived demand for the dollar as a safe haven only briefly, but its dollar index was still up about 0.3% on the day, and with London closed for a bank holiday small orders can move the rate more than usual.",
+   "t": "2026-12-28T10:39:26Z",
+   "rate": 1.27663
+  },
   {
    "title": "The dollar has risen after a US strike on Cuba",
    "text": "President Trump announced at 11:08 Dubai that the United States had struck a military facility and naval shipyard in Havana's port, and he warned of a much more severe attack if Cuba retaliates, although CBS reports that no further strikes are planned. News of this kind sends investors to the dollar for safety, and Bloomberg reports that its dollar gauge jumped 0.3% while US share futures fell, with worry over chip exports to China also weighing on shares. GBP/USD fell from about 1.2771 at 11:10 to about 1.2754 at 11:12, recovered to about 1.2770 by 11:34, then slipped again and was near 1.2755 at 12:39, so there are slightly fewer dirhams per pound; EUR/USD fell at the same moment, from about 1.0690 to about 1.0676, which shows that the dollar moved rather than the pound.",
@@ -266,12 +272,6 @@
    "when": "2026-12-22T07:00:00Z",
    "t": "2026-12-22T08:45:22Z",
    "rate": 1.2768
-  },
-  {
-   "title": "The dollar has firmed in Asian trading",
-   "text": "Kraken's price for GBP/USD fell from about 1.2775 at 04:45 Dubai to about 1.2752 by 07:30, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell by a similar share over the same time, from about 1.0702 to about 1.0685, so the move came from a broadly firmer dollar rather than from the pound. FXStreet said on Tuesday morning that the dollar is supported by expectations of further Fed rises, with CME's FedWatch tool putting a January rise at 85%, and by Middle East tension; no scheduled US or UK figure came out overnight.",
-   "t": "2026-12-22T03:39:44Z",
-   "rate": 1.27526
   }
  ]
 }
