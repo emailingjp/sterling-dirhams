@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-29T16:41:40Z",
- "headline": "Sterling is about 1.275 dollars on Tuesday evening in Dubai, after a jump in the dollar this evening undid the pound's earlier rise. The dollar index is at a 21 month high, and trading is thin ahead of the Fed minutes on Wednesday and the new year.",
+ "updated": "2026-12-29T18:39:10Z",
+ "headline": "Sterling is about 1.273 dollars late on Tuesday evening in Dubai, after the dollar strengthened through the evening and more than undid the pound's earlier rise. The dollar index is at a 22 month high, and trading is thin ahead of the Fed minutes on Wednesday and the new year.",
  "drivers": [
   {
    "title": "The Fed",
-   "text": "The Fed raised rates by a quarter point on 9 December to a range of 4% to 4.25%. Trading Economics says markets put the chance of another quarter point rise in January at over 80%, and it shows the US 10 year bond yield at about 5.06% on 29 December. Expected Fed rises and high US yields support the dollar, which means fewer dirhams per pound."
+   "text": "The Fed raised rates by a quarter point on 9 December to a range of 4% to 4.25%. Trading Economics says markets put the chance of another quarter point rise in January at over 80%, and it shows the US 10 year bond yield at about 5.07% on 29 December, the highest since 3 December. Expected Fed rises and high US yields support the dollar, which means fewer dirhams per pound."
   },
   {
    "title": "The strong dollar",
-   "text": "The dollar index rose to about 106.66 on 29 December according to Trading Economics, which reports it at a 21 month high. FXStreet says the index is set to finish 2026 with a gain of over 8%. A firm dollar means fewer dirhams per pound."
+   "text": "The dollar index rose past 106.7 on 29 December according to Trading Economics, which reports it at a 22 month high. FXStreet says the index is set to finish 2026 with a gain of over 8%. A firm dollar means fewer dirhams per pound."
   },
   {
    "title": "The Bank of England",
@@ -38,15 +38,21 @@
  "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. London is open again today, but trading is likely to stay thin until the new year.",
  "sources": [
   {
-   "title": "Breaking: Euro dives to fresh 2026 low below 1.0650",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/breaking-euro-dives-to-a-fresh-2026-ytd-low-below-10650-202612291637",
-   "date": "29 Dec"
-  },
-  {
    "title": "United States Dollar",
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/united-states/currency",
+   "date": "29 Dec"
+  },
+  {
+   "title": "US 10 Year Treasury Note Yield",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+   "date": "29 Dec"
+  },
+  {
+   "title": "Breaking: Euro dives to fresh 2026 low below 1.0650",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/breaking-euro-dives-to-a-fresh-2026-ytd-low-below-10650-202612291637",
    "date": "29 Dec"
   },
   {
@@ -102,12 +108,6 @@
    "site": "investingLive",
    "url": "https://investinglive.com/commodities/economic-and-event-calendar-in-asia-tuesday-december-29-2026-all-eyes-on-the-warmonger/",
    "date": "28 Dec"
-  },
-  {
-   "title": "UK 10 Year Bond Yield",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield",
-   "date": "29 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,14 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-29T16:41:40Z",
+ "calendarUpdated": "2026-12-29T18:39:10Z",
  "feed": [
+  {
+   "title": "The dollar has climbed further to a 22 month high",
+   "text": "GBP/USD slipped steadily from about 1.2748 at 20:40 Dubai to about 1.2726 at 22:36, so there are fewer dirhams per pound than at the last update. EUR/USD fell by a similar proportion, from about 1.0640 to about 1.0625, which shows that the dollar strengthened rather than the pound weakening. Trading Economics puts the dollar's rise today down to demand for safety after the US strike on Cuba and to higher US bond yields, with the 10 year yield near 5.07%, its highest since 3 December, but no report read names a fresh event in the past two hours.",
+   "t": "2026-12-29T18:39:10Z",
+   "rate": 1.27281
+  },
   {
    "title": "The dollar has jumped and the euro is at a new low for the year",
    "text": "GBP/USD fell from about 1.2798 at 19:47 Dubai to about 1.2741 at 20:34 and was near 1.2748 at 20:40, so there are fewer dirhams per pound than at the last update. EUR/USD fell at the same time, from about 1.0670 to about 1.0640, which shows that it was mainly a stronger dollar, although the pound fell by a little more than the euro. No report read names a fresh event behind the timing; FXStreet puts the dollar's strength down to demand for safety over the Middle East and the US strike on Cuba, the US bill limiting chip sales to China, and thin trading at the year end, which can exaggerate moves.",
@@ -275,12 +281,6 @@
    "text": "GBP/USD rose from about 1.2766 at 12:39 Dubai to about 1.2785 at 13:13, slipped to about 1.2771 by 13:31 and was near 1.2776 at 13:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by a similar share, from about 1.0675 to about 1.0692, so the rise came from a softer dollar rather than from the pound. No scheduled US or UK figure came out at that time and no report read names a cause, but US crude oil fell over the same period from about $82.90 (about £64.90) to about $82.10 (about £64.30) a barrel, and cheaper oil tends to take some support away from the dollar.",
    "t": "2026-12-23T09:39:37Z",
    "rate": 1.27787
-  },
-  {
-   "title": "Sterling has dipped and mostly recovered",
-   "text": "GBP/USD fell from about 1.2772 at 11:54 Dubai to about 1.2752 at 12:17, then recovered to about 1.2766 by 12:39, so most of the lost dirhams per pound have come back. EUR/USD fell from about 1.0682 to about 1.0670 over the same fall, so most of the move came from a firmer dollar, with the pound losing a little more than the euro. No scheduled US or UK figure came out at that time and no report read names a cause; FXStreet had the dollar index near 106.40, close to its 21 month high, and trading is thin ahead of the US inflation figures at 17:30 Dubai.",
-   "t": "2026-12-23T08:39:56Z",
-   "rate": 1.27657
   }
  ]
 }
