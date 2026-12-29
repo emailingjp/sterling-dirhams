@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:39:38Z",
+ "updated": "2026-12-29T12:40:26Z",
  "headline": "Sterling is about 1.28 dollars early on Tuesday afternoon in Dubai, slightly higher than yesterday, as London returns from its bank holiday and Cuba has not retaliated for Monday's US strike. The pound is still down about 5% against the dollar this year, and trading is thin ahead of the new year.",
  "drivers": [
   {
@@ -37,6 +37,12 @@
  ],
  "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. London is open again today, but trading is likely to stay thin until the new year.",
  "sources": [
+  {
+   "title": "Euro struggles against British Pound amid thin trading conditions",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/euro-struggles-against-british-pound-amid-thin-trading-conditions-202612291212",
+   "date": "29 Dec"
+  },
   {
    "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
    "site": "Bloomberg via Swissinfo",
@@ -102,12 +108,6 @@
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/united-states/government-bond-yield",
    "date": "29 Dec"
-  },
-  {
-   "title": "Brent crude oil",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
-   "date": "29 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,14 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-29T11:39:38Z",
+ "calendarUpdated": "2026-12-29T12:40:26Z",
  "feed": [
+  {
+   "title": "The dollar has firmed and sterling has slipped back",
+   "text": "GBP/USD rose to about 1.2804 at 15:44 Dubai, fell to about 1.2783 by 16:19 and was near 1.2786 at 16:40, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell further over the same period, from about 1.0688 to about 1.0666, which shows that the dollar strengthened rather than the pound weakening. No report read names a cause for this move; FXStreet describes trading as thin, and in thin trading small orders can move the rate more than usual.",
+   "t": "2026-12-29T12:40:26Z",
+   "rate": 1.27853
+  },
   {
    "title": "The dollar has softened and sterling is back near 1.28 dollars",
    "text": "GBP/USD rose from about 1.2781 at 14:45 Dubai to about 1.2799 at 15:39, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by a similar proportion, from about 1.0671 to about 1.0686, which shows that it was mainly the dollar that weakened rather than the pound that strengthened. No report read explains this particular move, but Bloomberg said earlier today that a slightly lower dollar suggested the demand for safety that followed the strike on Cuba was fading, and less demand of that kind tends to weaken the dollar.",
@@ -275,13 +281,6 @@
    "text": "GBP/USD fell from about 1.2795 at 04:00 Dubai to a low near 1.2756 at 10:07, and was about 1.2761 at 10:38, so there are fewer dirhams per pound than at the last update. EUR/USD fell by a similar share over the same time, from about 1.0701 to about 1.0675, so the move came from a stronger dollar rather than from the pound. FXStreet put it down to worries that dearer energy will keep US inflation high, which have lifted US bond yields and expectations of further Fed rises, with the November inflation figures due at 17:30 Dubai today.",
    "t": "2026-12-23T06:39:07Z",
    "rate": 1.27624
-  },
-  {
-   "title": "US consumer confidence has fallen sharply",
-   "text": "The Conference Board's index fell to 92.2 in December, against 101.6 expected and a revised 102.4 in November, with households gloomier about jobs and business conditions. Weaker confidence makes further Fed rises a little less likely, which tends to weaken the dollar, but the reaction was small and brief. GBP/USD rose from about 1.2797 just before the release to about 1.2804 eleven minutes later, and was back near 1.2796 within half an hour.",
-   "when": "2026-12-22T15:00:00Z",
-   "t": "2026-12-22T23:02:51Z",
-   "rate": 1.27933
   }
  ]
 }
