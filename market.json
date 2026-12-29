@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:40:00Z",
+ "updated": "2026-12-29T11:39:38Z",
  "headline": "Sterling is about 1.28 dollars early on Tuesday afternoon in Dubai, slightly higher than yesterday, as London returns from its bank holiday and Cuba has not retaliated for Monday's US strike. The pound is still down about 5% against the dollar this year, and trading is thin ahead of the new year.",
  "drivers": [
   {
@@ -37,6 +37,18 @@
  ],
  "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. London is open again today, but trading is likely to stay thin until the new year.",
  "sources": [
+  {
+   "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
+   "site": "Bloomberg via Swissinfo",
+   "url": "https://www.swissinfo.ch/eng/treasuries-fall,-stocks-waver-as-crude-oil-rises:-markets-wrap/92608019",
+   "date": "29 Dec"
+  },
+  {
+   "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
+   "site": "Investing.com via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-inches-fed-110410844.html",
+   "date": "29 Dec"
+  },
   {
    "title": "FTSE 100 today: Stocks rise after Christmas break as oil firms",
    "site": "Investing.com via Yahoo Finance",
@@ -96,18 +108,6 @@
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
    "date": "29 Dec"
-  },
-  {
-   "title": "World shares are mixed and US futures slip after US launches strikes on Cuba",
-   "site": "WDSU",
-   "url": "https://www.wdsu.com/article/stocks-us-cuba-strike/74801357",
-   "date": "28 Dec"
-  },
-  {
-   "title": "GBP/USD Forecast, News and Analysis",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/currencies/gbpusd",
-   "date": "28 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,14 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-29T10:40:00Z",
+ "calendarUpdated": "2026-12-29T11:39:38Z",
  "feed": [
+  {
+   "title": "The dollar has softened and sterling is back near 1.28 dollars",
+   "text": "GBP/USD rose from about 1.2781 at 14:45 Dubai to about 1.2799 at 15:39, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by a similar proportion, from about 1.0671 to about 1.0686, which shows that it was mainly the dollar that weakened rather than the pound that strengthened. No report read explains this particular move, but Bloomberg said earlier today that a slightly lower dollar suggested the demand for safety that followed the strike on Cuba was fading, and less demand of that kind tends to weaken the dollar.",
+   "t": "2026-12-29T11:39:38Z",
+   "rate": 1.27999
+  },
   {
    "title": "Sterling has given back most of its late morning climb",
    "text": "GBP/USD fell from about 1.2802 at 13:35 Dubai to about 1.2783 at 14:01, recovered to about 1.2794 by 14:19, then slipped again and was near 1.2780 at 14:39, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell alongside it at first, from about 1.0673 to about 1.0663, which points to a firmer dollar, but the euro then recovered while the pound did not, so the later part of the fall was weakness in the pound. No report read names a cause; FXStreet says trading volumes are thin ahead of the year end, and in thin trading small orders can move the rate more than usual.",
@@ -274,12 +280,6 @@
    "title": "US consumer confidence has fallen sharply",
    "text": "The Conference Board's index fell to 92.2 in December, against 101.6 expected and a revised 102.4 in November, with households gloomier about jobs and business conditions. Weaker confidence makes further Fed rises a little less likely, which tends to weaken the dollar, but the reaction was small and brief. GBP/USD rose from about 1.2797 just before the release to about 1.2804 eleven minutes later, and was back near 1.2796 within half an hour.",
    "when": "2026-12-22T15:00:00Z",
-   "t": "2026-12-22T23:02:51Z",
-   "rate": 1.27933
-  },
-  {
-   "title": "The pound has edged up on lower UK borrowing",
-   "text": "GBP/USD rose from about 1.2768 at 12:45 Dubai on Tuesday to about 1.2813 at 17:27, then settled near 1.2793 by 03:00 on Wednesday, so there are slightly more dirhams per pound than at the last update. EUR/USD ended the same period almost unchanged near 1.0700, so the gain belongs to the pound rather than to a weaker dollar. FXStreet put it down to UK government borrowing of £8.7 billion in November against £10.5 billion expected, which eased some concern about the public finances, although it also reported that an accounting change to student loans took about two fifths off the total.",
    "t": "2026-12-22T23:02:51Z",
    "rate": 1.27933
   }
