@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T08:40:24Z",
- "headline": "Sterling is about 1.272 dollars on Wednesday morning in Dubai, little changed overnight after Tuesday's fall from about 1.280. The dollar is near a 22 month high, and trading is thin ahead of the Fed minutes tonight and the new year.",
+ "updated": "2026-12-30T12:39:05Z",
+ "headline": "Sterling is about 1.271 dollars on Wednesday afternoon in Dubai, after touching about 1.270, and Reuters says it is at its lowest since March 2025. The dollar is near a 22 month high, and traders are waiting for the Fed minutes tonight.",
  "drivers": [
   {
    "title": "The Fed",
@@ -12,7 +12,7 @@
   },
   {
    "title": "The Bank of England",
-   "text": "The Bank held Bank Rate at 4% on 17 December on a vote of five to four, with the four preferring a quarter point rise, and its next decision is on 4 February 2027. FXStreet reported on 29 December that investors put the chance of a February rise at about 70%. Firmer talk of a February rise would support the pound, while doubts about it would weigh on it."
+   "text": "The Bank held Bank Rate at 4% on 17 December on a vote of five to four, with the four preferring a quarter point rise, and its next decision is on 4 February 2027. Reuters reported on 30 December that traders put the chance of a February rise at 78%. Firmer talk of a February rise would support the pound, while doubts about it would weigh on it."
   },
   {
    "title": "Cuba, China and demand for safety",
@@ -20,7 +20,7 @@
   },
   {
    "title": "Oil and the Gulf",
-   "text": "Reuters had Brent crude at $88.57 (about £70) a barrel on the morning of 30 December, down 0.9%. Axios reports that President Trump is considering a return to major combat against Iran, and that Iran has not replied to a written US proposal for direct talks. Dearer oil and Gulf tension tend to support the dollar, while easing prices tend to weaken it."
+   "text": "Engine had Brent crude at $88.17 (about £69) a barrel at 13:00 Dubai on 30 December, after industry figures showed a large rise in US crude stocks. Axios reports that President Trump is considering a return to major combat against Iran, and the Houthis have claimed attacks on Saudi energy sites. Dearer oil and Gulf tension tend to support the dollar, while easing prices tend to weaken it."
   }
  ],
  "lower": [
@@ -37,6 +37,18 @@
  ],
  "watch": "The minutes of the Fed's December meeting come out tonight, Wednesday 30 December, at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. US weekly jobless claims follow on Thursday at 17:30 Dubai with 188,000 expected, and a higher figure would help in the same way.",
  "sources": [
+  {
+   "title": "Sterling slips as dollar firms ahead of Fed minutes",
+   "site": "Reuters via AOL",
+   "url": "https://www.aol.com/articles/sterling-slips-dollar-firms-ahead-112740000.html",
+   "date": "30 Dec"
+  },
+  {
+   "title": "Brent declines as US crude stocks rise",
+   "site": "Engine",
+   "url": "https://www.engine.online/news/brent-declines-as-us-crude-stocks-rise-861f",
+   "date": "30 Dec"
+  },
   {
    "title": "US Dollar Index (DXY) sits near 21 month peak, around 106.80 ahead of FOMC Minutes",
    "site": "FXStreet",
@@ -96,18 +108,6 @@
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/breaking-euro-dives-to-a-fresh-2026-ytd-low-below-10650-202612291637",
    "date": "29 Dec"
-  },
-  {
-   "title": "Brent Crude Oil",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
-   "date": "29 Dec"
-  },
-  {
-   "title": "Euro struggles against British Pound amid thin trading conditions",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/euro-struggles-against-british-pound-amid-thin-trading-conditions-202612291212",
-   "date": "29 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,20 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-30T08:40:24Z",
+ "calendarUpdated": "2026-12-30T12:39:05Z",
  "feed": [
+  {
+   "title": "Sterling has touched its lowest since March 2025 and steadied",
+   "text": "GBP/USD fell from about 1.2721 at 12:50 Dubai to about 1.2702 at 14:07, then recovered to about 1.2714 by 16:38, so dirhams per pound are almost unchanged from the last update. Reuters says the pound is at its lowest since March 2025 because the dollar is firmer ahead of the Fed minutes at 23:00 Dubai, and expected US rate rises draw money into the dollar. EUR/USD slipped only slightly over the same four hours, from about 1.0611 to about 1.0604, and no report read names a separate cause for the pound's dip.",
+   "t": "2026-12-30T12:39:05Z",
+   "rate": 1.27151
+  },
+  {
+   "title": "Oil has eased after a large rise in US crude stocks",
+   "text": "Industry figures showed US crude stocks rose by 8.5 million barrels last week, when a fall of 2.1 million was expected, and Engine had Brent at $88.17 (about £69) a barrel at 13:00 Dubai. Cheaper oil tends to weaken the dollar, although attacks claimed by the Houthis on Saudi energy sites are giving the price some support. GBP/USD has shown no clear reaction to the lower oil price.",
+   "t": "2026-12-30T12:39:05Z",
+   "rate": 1.27151
+  },
   {
    "title": "Sterling has slipped as the dollar firms ahead of the Fed minutes",
    "text": "GBP/USD fell from about 1.2730 at 10:40 Dubai to about 1.2713 at 11:45, recovered to about 1.2726 by noon, then fell again to about 1.2711 at 12:25, so there are slightly fewer dirhams per pound than at the last update. EUR/USD barely moved during the first fall, which points to weakness in the pound, but it dropped from about 1.0624 to about 1.0607 during the second, which points to a stronger dollar. No report read names a cause for either fall; FXStreet says the dollar is holding near its highest in 21 months ahead of the Fed minutes at 23:00 Dubai, with markets putting the chance of a January rise above 80%, and expected US rises tend to strengthen the dollar.",
@@ -269,18 +281,6 @@
    "text": "GBP/USD fell from about 1.2806 at 19:40 Dubai to about 1.2790 at 20:01, touched 1.2801 at 20:24 and was near 1.2794 at 20:39, so there are slightly fewer dirhams per pound than at the last update. EUR/USD slipped by less, from about 1.0706 to about 1.0701 by 19:59, so more of the fall was weakness in the pound than strength in the dollar; no scheduled US or UK figure came out and no report read names a cause for the fall. FXStreet has since put the earlier rise above 1.2800 down to traders trimming their dollar holdings before the year end and to the longer US and China trade truce, and said expected Fed rises limit how far the pound can climb.",
    "t": "2026-12-24T16:40:04Z",
    "rate": 1.27943
-  },
-  {
-   "title": "Sterling has jumped and given back half, with no clear cause",
-   "text": "GBP/USD rose from about 1.2793 at 18:49 Dubai to about 1.2823 at 19:19, then slipped back to about 1.2808 by 19:38, so there are still slightly more dirhams per pound than at the last update. EUR/USD also rose, from about 1.0700 to about 1.0715, so more than half of the move was a softer dollar and the rest was extra strength in the pound. No scheduled US or UK figure came out and no report read names a cause; oil was little changed and US bond yields were slightly higher on the day, so neither explains it, but trading is very thin on Christmas Eve, when small orders can move the rate more than usual.",
-   "t": "2026-12-24T15:40:49Z",
-   "rate": 1.28056
-  },
-  {
-   "title": "The dollar has slipped further as oil eases",
-   "text": "GBP/USD dipped from about 1.2778 at 15:45 Dubai to about 1.2771 at 16:54, then climbed to about 1.2794 by 18:39, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by more, from about 1.0686 to about 1.0706, so the move came from a softer dollar rather than from the pound. No scheduled US or UK figure came out, but investingLive linked the dollar's weaker start in New York to a second day of falling oil, with Brent at about $90.10 (about £70.40) a barrel after President Trump played down immediate military action against Iran, and to the longer US and China trade truce; both reduce demand for the dollar as a safe haven, and thin Christmas Eve trading can exaggerate small moves.",
-   "t": "2026-12-24T14:39:43Z",
-   "rate": 1.27951
   }
  ]
 }
