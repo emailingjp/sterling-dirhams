@@ -1,53 +1,77 @@
 {
- "updated": "2026-12-29T18:39:10Z",
- "headline": "Sterling is about 1.273 dollars late on Tuesday evening in Dubai, after the dollar strengthened through the evening and more than undid the pound's earlier rise. The dollar index is at a 22 month high, and trading is thin ahead of the Fed minutes on Wednesday and the new year.",
+ "updated": "2026-12-30T03:45:53Z",
+ "headline": "Sterling is about 1.272 dollars on Wednesday morning in Dubai, little changed overnight after Tuesday's fall from about 1.280. The dollar is near a 22 month high, and trading is thin ahead of the Fed minutes tonight and the new year.",
  "drivers": [
   {
    "title": "The Fed",
-   "text": "The Fed raised rates by a quarter point on 9 December to a range of 4% to 4.25%. Trading Economics says markets put the chance of another quarter point rise in January at over 80%, and it shows the US 10 year bond yield at about 5.07% on 29 December, the highest since 3 December. Expected Fed rises and high US yields support the dollar, which means fewer dirhams per pound."
+   "text": "The Fed raised rates by a quarter point on 9 December to a range of 4% to 4.25%. FXStreet reported on 30 December that futures show a chance of about 84% of another quarter point rise in January, and Trading Economics shows the US 10 year bond yield at about 5.08%. Expected Fed rises and high US yields support the dollar, which means fewer dirhams per pound."
   },
   {
    "title": "The strong dollar",
-   "text": "The dollar index rose past 106.7 on 29 December according to Trading Economics, which reports it at a 22 month high. FXStreet says the index is set to finish 2026 with a gain of over 8%. A firm dollar means fewer dirhams per pound."
+   "text": "The dollar index was about 106.8 on the morning of 30 December according to Trading Economics, close to a 22 month high. Reuters says the dollar has gained more than 8% in 2026 and is on course for its largest annual rise since 2015. A firm dollar means fewer dirhams per pound."
   },
   {
    "title": "The Bank of England",
-   "text": "The Bank held Bank Rate at 4% on 17 December on a vote of five to four, with the four preferring a quarter point rise, and its next decision is on 4 February 2027. Trading Economics says traders expect at least two quarter point rises by September 2027, and it shows the UK 10 year bond yield at about 5.12% on 29 December. Firmer talk of a February rise would support the pound, while doubts about it would weigh on it."
+   "text": "The Bank held Bank Rate at 4% on 17 December on a vote of five to four, with the four preferring a quarter point rise, and its next decision is on 4 February 2027. FXStreet reported on 29 December that investors put the chance of a February rise at about 70%. Firmer talk of a February rise would support the pound, while doubts about it would weigh on it."
   },
   {
    "title": "Cuba, China and demand for safety",
-   "text": "The United States struck a military site in Havana's port on 28 December, and Cuba has cut diplomatic ties but had not retaliated by the morning of 29 December. FXStreet reports that China has promised resolute measures in response to the new US limits on chip exports, which President Trump says he will let become law. Military and trade tension tends to raise demand for the dollar as a safe haven, which weighs on the pound."
+   "text": "The United States struck a military site in Havana's port on 28 December and defended the strike at the United Nations on 29 December, while President Trump said that Washington's patience with Cuba was not unlimited. He also says he will let new limits on chip exports to China become law. Military and trade tension tends to raise demand for the dollar as a safe haven, which weighs on the pound."
   },
   {
    "title": "Oil and the Gulf",
-   "text": "Brent crude was about $90 (about £71) a barrel on 29 December, slightly lower on the day according to Trading Economics. Reuters reports that two more tankers were struck in the Strait of Hormuz, and Bloomberg describes talks between the United States and Iran as at an impasse. Dearer oil and Gulf tension tend to support the dollar, while easing prices tend to weaken it."
+   "text": "Reuters had Brent crude at $88.57 (about £70) a barrel on the morning of 30 December, down 0.9%. Axios reports that President Trump is considering a return to major combat against Iran, and that Iran has not replied to a written US proposal for direct talks. Dearer oil and Gulf tension tend to support the dollar, while easing prices tend to weaken it."
   }
  ],
  "lower": [
+  "Fed minutes tonight that show wide support for further rises would tend to strengthen the dollar and mean fewer dirhams per pound.",
+  "A US decision to resume major combat against Iran would tend to lift oil and demand for the dollar as a safe haven, which would mean fewer dirhams per pound.",
   "Retaliation by Cuba, or further US strikes, would tend to increase demand for the dollar as a safe haven and mean fewer dirhams per pound.",
-  "Fed minutes on Wednesday 30 December that show wide support for further rises would tend to strengthen the dollar and mean fewer dirhams per pound.",
-  "Chinese retaliation against the new US chip limits would tend to increase demand for the dollar as a safe haven, which would weigh on GBP/USD.",
-  "Further attacks on Gulf shipping that push oil higher would tend to support the dollar and mean fewer dirhams per pound."
+  "Chinese retaliation against the new US chip limits would tend to increase demand for the dollar as a safe haven, which would weigh on GBP/USD."
  ],
  "higher": [
-  "Continued calm between the United States and Cuba would tend to reduce demand for the dollar as a safe haven, which would mean more dirhams per pound.",
   "Fed minutes that show doubt about further rises would tend to weaken the dollar and mean more dirhams per pound.",
-  "A start to direct talks between the United States and Iran, or lower oil prices, would tend to reduce demand for the dollar as a safe haven, which would mean more dirhams per pound.",
+  "A reply from Iran that opens direct talks with the United States, or a further fall in oil prices, would tend to weaken the dollar and mean more dirhams per pound.",
+  "Continued calm between the United States and Cuba would tend to reduce demand for the dollar as a safe haven, which would mean more dirhams per pound.",
   "Bank of England members talking up a February rise would tend to lift the pound."
  ],
- "watch": "The minutes of the Fed's December meeting come out on Wednesday 30 December at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. London is open again today, but trading is likely to stay thin until the new year.",
+ "watch": "The minutes of the Fed's December meeting come out tonight, Wednesday 30 December, at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. US weekly jobless claims follow on Thursday at 17:30 Dubai with 188,000 expected, and a higher figure would help in the same way.",
  "sources": [
+  {
+   "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+   "site": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html",
+   "date": "30 Dec"
+  },
+  {
+   "title": "United States Dollar Index softens below 107.00, Fed Minutes in focus",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/news/united-states-dollar-index-softens-below-10700-fed-minutes-in-focus-202612300233",
+   "date": "30 Dec"
+  },
+  {
+   "title": "Trump weighs return to major Iran combat, but oil slips below $90",
+   "site": "investingLive",
+   "url": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
+   "date": "29 Dec"
+  },
+  {
+   "title": "British Pound rises as US Consumer Confidence slips ahead of Fed minutes",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/news/british-pound-rises-as-us-consumer-confidence-slips-ahead-of-fed-minutes-202612291522",
+   "date": "29 Dec"
+  },
   {
    "title": "United States Dollar",
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/united-states/currency",
-   "date": "29 Dec"
+   "date": "30 Dec"
   },
   {
    "title": "US 10 Year Treasury Note Yield",
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/united-states/government-bond-yield",
-   "date": "29 Dec"
+   "date": "30 Dec"
   },
   {
    "title": "Breaking: Euro dives to fresh 2026 low below 1.0650",
@@ -84,30 +108,6 @@
    "site": "Investing.com via Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-rise-085209401.html",
    "date": "29 Dec"
-  },
-  {
-   "title": "British Pound edges up within range with geopolitical tensions limiting risk appetite",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/british-pound-edges-up-within-range-with-geopolitical-tensions-limiting-risk-appetite-202612290918",
-   "date": "29 Dec"
-  },
-  {
-   "title": "Asia shares rise as Cuba refrains from retaliation",
-   "site": "Reuters via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/articles/asia-shares-gain-hopes-cuba-004821572.html",
-   "date": "29 Dec"
-  },
-  {
-   "title": "Treasuries Decline, Stocks Steady as Tech Leads: Markets Wrap",
-   "site": "Bloomberg via Swissinfo",
-   "url": "https://www.swissinfo.ch/eng/treasuries-decline,-stocks-steady-as-tech-leads:-markets-wrap/92608019",
-   "date": "29 Dec"
-  },
-  {
-   "title": "Economic and event calendar in Asia Tuesday, December 29, 2026",
-   "site": "investingLive",
-   "url": "https://investinglive.com/commodities/economic-and-event-calendar-in-asia-tuesday-december-29-2026-all-eyes-on-the-warmonger/",
-   "date": "28 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,20 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-29T18:39:10Z",
+ "calendarUpdated": "2026-12-30T03:45:53Z",
  "feed": [
+  {
+   "title": "Sterling is steady near its low as the Fed minutes approach",
+   "text": "GBP/USD has stayed between about 1.2721 and 1.2739 since yesterday evening and was near 1.2725 at 07:45 Dubai, so dirhams per pound are almost unchanged from the last update. Reuters reports that the dollar is holding near a 22 month high because markets expect at least two more Fed rises in 2027, and higher US rates draw money into the dollar, which means fewer dirhams per pound. The next scheduled test is the Fed minutes at 23:00 Dubai tonight.",
+   "t": "2026-12-30T03:45:53Z",
+   "rate": 1.27249
+  },
+  {
+   "title": "Oil has slipped below $90 despite talk of renewed Iran fighting",
+   "text": "Brent crude closed near $89 (about £70) a barrel on Tuesday and Reuters had it at $88.57 (about £70) this morning, as Middle Eastern oil kept flowing in spite of attacks on ships. Axios reports that President Trump is still considering a return to major combat against Iran in the coming weeks, although no decision has been announced. Cheaper oil tends to weaken the dollar and the threat of fighting tends to strengthen it, and GBP/USD has shown no clear reaction to either overnight.",
+   "t": "2026-12-30T03:45:53Z",
+   "rate": 1.27249
+  },
   {
    "title": "The dollar has climbed further to a 22 month high",
    "text": "GBP/USD slipped steadily from about 1.2748 at 20:40 Dubai to about 1.2726 at 22:36, so there are fewer dirhams per pound than at the last update. EUR/USD fell by a similar proportion, from about 1.0640 to about 1.0625, which shows that the dollar strengthened rather than the pound weakening. Trading Economics puts the dollar's rise today down to demand for safety after the US strike on Cuba and to higher US bond yields, with the 10 year yield near 5.07%, its highest since 3 December, but no report read names a fresh event in the past two hours.",
@@ -269,18 +281,6 @@
    "when": "2026-12-23T13:30:00Z",
    "t": "2026-12-24T11:46:04Z",
    "rate": 1.27781
-  },
-  {
-   "title": "Sterling has slipped ahead of the US inflation figures",
-   "text": "GBP/USD fell from about 1.2777 at 13:39 Dubai to about 1.2752 at 15:49, and was near 1.2755 at 15:58, so there are fewer dirhams per pound than at the last update. EUR/USD fell by much less, from about 1.0687 to about 1.0681, so most of the move was weakness in the pound, with a slightly firmer dollar adding to it. No scheduled UK or US figure came out in that time and no report read gives a UK cause; Investing.com and FXStreet describe a dollar supported by expectations of further Fed rises, with traders waiting for the US inflation figures at 17:30 Dubai.",
-   "t": "2026-12-23T11:59:25Z",
-   "rate": 1.2756
-  },
-  {
-   "title": "The dollar has eased a little as oil falls further",
-   "text": "GBP/USD rose from about 1.2766 at 12:39 Dubai to about 1.2785 at 13:13, slipped to about 1.2771 by 13:31 and was near 1.2776 at 13:38, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by a similar share, from about 1.0675 to about 1.0692, so the rise came from a softer dollar rather than from the pound. No scheduled US or UK figure came out at that time and no report read names a cause, but US crude oil fell over the same period from about $82.90 (about £64.90) to about $82.10 (about £64.30) a barrel, and cheaper oil tends to take some support away from the dollar.",
-   "t": "2026-12-23T09:39:37Z",
-   "rate": 1.27787
   }
  ]
 }
