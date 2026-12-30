@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:39:45Z",
+ "updated": "2026-12-30T16:39:01Z",
  "headline": "Sterling is about 1.271 dollars on Wednesday afternoon in Dubai, after touching about 1.270, and Reuters says it is at its lowest since March 2025. The dollar is near a 22 month high, and traders are waiting for the Fed minutes tonight.",
  "drivers": [
   {
@@ -38,6 +38,18 @@
  "watch": "The minutes of the Fed's December meeting come out tonight, Wednesday 30 December, at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. US weekly jobless claims follow on Thursday at 17:30 Dubai with 188,000 expected, and a higher figure would help in the same way.",
  "sources": [
   {
+   "title": "Dollar gains before Fed meeting minutes",
+   "site": "Reuters via KFGO",
+   "url": "https://kfgo.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/",
+   "date": "30 Dec"
+  },
+  {
+   "title": "British Pound tests 2026 lows as US Dollar hits fresh highs",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-tests-2026-lows-as-dollar-hits-fresh-highs-202612301512",
+   "date": "30 Dec"
+  },
+  {
    "title": "United States crude oil stocks change",
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/united-states/crude-oil-stocks-change",
@@ -47,12 +59,6 @@
    "title": "Brent crude extends losses for 5th session",
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
-   "date": "30 Dec"
-  },
-  {
-   "title": "British Pound tests 2026 lows as US Dollar hits fresh highs",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/british-pound-tests-2026-lows-as-dollar-hits-fresh-highs-202612301512",
    "date": "30 Dec"
   },
   {
@@ -102,12 +108,6 @@
    "site": "FXStreet",
    "url": "https://fxstreet.com/news/united-states-dollar-index-softens-below-10700-fed-minutes-in-focus-202612300233",
    "date": "30 Dec"
-  },
-  {
-   "title": "Trump weighs return to major Iran combat, but oil slips below $90",
-   "site": "investingLive",
-   "url": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
-   "date": "29 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,14 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-30T15:39:45Z",
+ "calendarUpdated": "2026-12-30T16:39:01Z",
  "feed": [
+  {
+   "title": "The dollar has strengthened again, with no clear cause",
+   "text": "GBP/USD rose to about 1.2737 at 19:49 Dubai, then fell from about 1.2731 at 20:00 to about 1.2707 by 20:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same period, from about 1.0614 to about 1.0599, which points to a stronger dollar and not to news about the pound. No report read names a cause for the fall; Reuters describes thin holiday trade, in which prices can move further than usual, and says expected Fed rises are supporting the dollar ahead of the Fed minutes at 23:00 Dubai.",
+   "t": "2026-12-30T16:39:01Z",
+   "rate": 1.27077
+  },
   {
    "title": "Sterling has risen quickly, with no clear cause",
    "text": "GBP/USD rose from about 1.2712 at 19:21 Dubai to about 1.2727 at 19:36, so there are slightly more dirhams per pound than at the last update. It had reached the same level at 18:38 before slipping back. EUR/USD rose by only about half as much in the latest move, from about 1.0606 to about 1.0612, and no report read names a cause ahead of the Fed minutes at 23:00 Dubai.",
@@ -276,12 +282,6 @@
    "text": "GBP/USD fell from about 1.2785 at 16:58 Dubai to about 1.2765 at 17:00, and has since settled near 1.2770, so there are slightly fewer dirhams per pound than at the last update. EUR/USD barely moved, staying near 1.0691, so the fall was weakness in the pound rather than strength in the dollar. No US or UK figures are due today and no report read names a cause; most markets are closed, and trading this thin means small orders can move the rate more than usual.",
    "t": "2026-12-25T13:39:48Z",
    "rate": 1.27703
-  },
-  {
-   "title": "The dollar is slightly firmer on a very quiet Christmas Day",
-   "text": "GBP/USD eased from about 1.2791 at 12:41 Dubai to about 1.2786 at 16:39, with brief touches of 1.2781 at 14:04 and 16:38 and of 1.2796 at 14:30, so there are very slightly fewer dirhams per pound than at the last update. EUR/USD fell by more, from about 1.0701 to about 1.0692, so the move came from a slightly firmer dollar, and the pound held up better than the euro. No US or UK figures are due today and no report read names a cause; Iran says two more oil tankers hit mines near the Strait of Hormuz, which the US Treasury Secretary has called a lie, and Gulf tension of that kind tends to support the dollar, but oil trading is closed until after the holiday, so there is no oil price reaction to measure.",
-   "t": "2026-12-25T12:40:17Z",
-   "rate": 1.27865
   }
  ]
 }
