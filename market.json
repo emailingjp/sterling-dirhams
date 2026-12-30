@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:39:05Z",
+ "updated": "2026-12-30T13:40:05Z",
  "headline": "Sterling is about 1.271 dollars on Wednesday afternoon in Dubai, after touching about 1.270, and Reuters says it is at its lowest since March 2025. The dollar is near a 22 month high, and traders are waiting for the Fed minutes tonight.",
  "drivers": [
   {
@@ -37,6 +37,12 @@
  ],
  "watch": "The minutes of the Fed's December meeting come out tonight, Wednesday 30 December, at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. US weekly jobless claims follow on Thursday at 17:30 Dubai with 188,000 expected, and a higher figure would help in the same way.",
  "sources": [
+  {
+   "title": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+   "site": "investingLive",
+   "url": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
+   "date": "30 Dec"
+  },
   {
    "title": "Sterling slips as dollar firms ahead of Fed minutes",
    "site": "Reuters via AOL",
@@ -102,12 +108,6 @@
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/united-states/government-bond-yield",
    "date": "30 Dec"
-  },
-  {
-   "title": "Breaking: Euro dives to fresh 2026 low below 1.0650",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/breaking-euro-dives-to-a-fresh-2026-ytd-low-below-10650-202612291637",
-   "date": "29 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,14 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-30T12:39:05Z",
+ "calendarUpdated": "2026-12-30T13:40:05Z",
  "feed": [
+  {
+   "title": "The dollar rose briefly and then gave it back",
+   "text": "GBP/USD fell from about 1.2714 at 17:00 Dubai to about 1.2699 at 17:08, then recovered to about 1.2721 by 17:39, so there are slightly more dirhams per pound than at the last update. EUR/USD made the same dip and recovery, from about 1.0604 to about 1.0593 and back to about 1.0605, which points to the dollar and not the pound. No report read names a cause, and the next scheduled test for the dollar is the Fed minutes at 23:00 Dubai.",
+   "t": "2026-12-30T13:40:05Z",
+   "rate": 1.27194
+  },
   {
    "title": "Sterling has touched its lowest since March 2025 and steadied",
    "text": "GBP/USD fell from about 1.2721 at 12:50 Dubai to about 1.2702 at 14:07, then recovered to about 1.2714 by 16:38, so dirhams per pound are almost unchanged from the last update. Reuters says the pound is at its lowest since March 2025 because the dollar is firmer ahead of the Fed minutes at 23:00 Dubai, and expected US rate rises draw money into the dollar. EUR/USD slipped only slightly over the same four hours, from about 1.0611 to about 1.0604, and no report read names a separate cause for the pound's dip.",
@@ -275,12 +281,6 @@
    "text": "GBP/USD edged up from about 1.2794 at 20:40 Dubai to about 1.2802 at 22:06, then drifted down to about 1.2786 by 00:39, so there are slightly fewer dirhams per pound than at the last update. EUR/USD also slipped from its evening high, from about 1.0711 to about 1.0702, so most of the late fall was a slightly firmer dollar, with a little weakness in the pound as well. No scheduled US or UK figure came out and no report read names a cause; US bond yields were little changed, Brent crude ended 0.7% lower at $87.87 (about £68.70) a barrel, and New York shares closed early and higher.",
    "t": "2026-12-24T20:39:37Z",
    "rate": 1.27866
-  },
-  {
-   "title": "Sterling has given back the rest of its jump",
-   "text": "GBP/USD fell from about 1.2806 at 19:40 Dubai to about 1.2790 at 20:01, touched 1.2801 at 20:24 and was near 1.2794 at 20:39, so there are slightly fewer dirhams per pound than at the last update. EUR/USD slipped by less, from about 1.0706 to about 1.0701 by 19:59, so more of the fall was weakness in the pound than strength in the dollar; no scheduled US or UK figure came out and no report read names a cause for the fall. FXStreet has since put the earlier rise above 1.2800 down to traders trimming their dollar holdings before the year end and to the longer US and China trade truce, and said expected Fed rises limit how far the pound can climb.",
-   "t": "2026-12-24T16:40:04Z",
-   "rate": 1.27943
   }
  ]
 }
