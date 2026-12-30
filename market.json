@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T16:39:01Z",
- "headline": "Sterling is about 1.271 dollars on Wednesday afternoon in Dubai, after touching about 1.270, and Reuters says it is at its lowest since March 2025. The dollar is near a 22 month high, and traders are waiting for the Fed minutes tonight.",
+ "updated": "2026-12-30T19:38:52Z",
+ "headline": "Sterling is about 1.270 dollars late on Wednesday evening in Dubai, close to its lowest since March 2025. The Fed minutes pointed to further US rate rises, but the pound and the dollar have barely moved since they came out.",
  "drivers": [
   {
    "title": "The Fed",
-   "text": "The Fed raised rates by a quarter point on 9 December to a range of 4% to 4.25%. FXStreet reported on 30 December that futures show a chance of about 84% of another quarter point rise in January, and Trading Economics shows the US 10 year bond yield at about 5.08%. Expected Fed rises and high US yields support the dollar, which means fewer dirhams per pound."
+   "text": "The Fed raised rates by a quarter point on 9 December to a range of 4% to 4.25%, and the minutes published on 30 December show that almost all of its officials judged further rises likely to be appropriate. FXStreet reported before the minutes that futures showed a chance of about 84% of another quarter point rise in January. Expected Fed rises and high US yields support the dollar, which means fewer dirhams per pound."
   },
   {
    "title": "The strong dollar",
@@ -24,19 +24,31 @@
   }
  ],
  "lower": [
-  "Fed minutes tonight that show wide support for further rises would tend to strengthen the dollar and mean fewer dirhams per pound.",
+  "US figures that show inflation staying high or the job market firming would tend to strengthen the case for further Fed rises and the dollar, and mean fewer dirhams per pound.",
   "A US decision to resume major combat against Iran would tend to lift oil and demand for the dollar as a safe haven, which would mean fewer dirhams per pound.",
   "Retaliation by Cuba, or further US strikes, would tend to increase demand for the dollar as a safe haven and mean fewer dirhams per pound.",
   "Chinese retaliation against the new US chip limits would tend to increase demand for the dollar as a safe haven, which would weigh on GBP/USD."
  ],
  "higher": [
-  "Fed minutes that show doubt about further rises would tend to weaken the dollar and mean more dirhams per pound.",
+  "US figures that show inflation easing or the job market weakening would tend to reduce expectations of further Fed rises, weaken the dollar and mean more dirhams per pound.",
   "A reply from Iran that opens direct talks with the United States, or a further fall in oil prices, would tend to weaken the dollar and mean more dirhams per pound.",
   "Continued calm between the United States and Cuba would tend to reduce demand for the dollar as a safe haven, which would mean more dirhams per pound.",
   "Bank of England members talking up a February rise would tend to lift the pound."
  ],
- "watch": "The minutes of the Fed's December meeting come out tonight, Wednesday 30 December, at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. US weekly jobless claims follow on Thursday at 17:30 Dubai with 188,000 expected, and a higher figure would help in the same way.",
+ "watch": "US weekly jobless claims come out on Thursday 31 December at 17:30 Dubai, with 188,000 expected. A higher figure would help someone selling pounds for dirhams, because signs of a weaker job market make further Fed rises less likely and tend to weaken the dollar.",
  "sources": [
+  {
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "site": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+   "date": "30 Dec"
+  },
+  {
+   "title": "Fed minutes: Almost all participants see further rate hikes as appropriate",
+   "site": "investingLive",
+   "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/",
+   "date": "30 Dec"
+  },
   {
    "title": "Dollar gains before Fed meeting minutes",
    "site": "Reuters via KFGO",
@@ -96,18 +108,6 @@
    "site": "investingLive",
    "url": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
    "date": "30 Dec"
-  },
-  {
-   "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
-   "site": "Reuters via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html",
-   "date": "30 Dec"
-  },
-  {
-   "title": "United States Dollar Index softens below 107.00, Fed Minutes in focus",
-   "site": "FXStreet",
-   "url": "https://fxstreet.com/news/united-states-dollar-index-softens-below-10700-fed-minutes-in-focus-202612300233",
-   "date": "30 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,15 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-30T16:39:01Z",
+ "calendarUpdated": "2026-12-30T19:38:52Z",
  "feed": [
+  {
+   "title": "Fed minutes point to more rate rises, with little reaction",
+   "text": "The minutes of the Fed's December meeting show that almost all officials judged further rate rises likely to be appropriate, and a couple said rises larger than a quarter point could become appropriate if inflation does not improve. There was no forecast to compare them with; expected US rises normally strengthen the dollar and mean fewer dirhams per pound, but investingLive says much of this may already have been in the price. GBP/USD was about 1.2706 just before the release at 23:00 Dubai, rose to about 1.2714 by 23:17 and was back at about 1.2704 by 23:38, so the rate is almost unchanged.",
+   "when": "2026-12-30T19:00:00Z",
+   "t": "2026-12-30T19:38:52Z",
+   "rate": 1.27039
+  },
   {
    "title": "The dollar has strengthened again, with no clear cause",
    "text": "GBP/USD rose to about 1.2737 at 19:49 Dubai, then fell from about 1.2731 at 20:00 to about 1.2707 by 20:36, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same period, from about 1.0614 to about 1.0599, which points to a stronger dollar and not to news about the pound. No report read names a cause for the fall; Reuters describes thin holiday trade, in which prices can move further than usual, and says expected Fed rises are supporting the dollar ahead of the Fed minutes at 23:00 Dubai.",
@@ -276,12 +283,6 @@
    "text": "GBP/USD dipped from about 1.2770 at 17:39 Dubai to about 1.2760 at 17:59, was back near 1.2780 by 18:08, touched 1.2801 for a moment at 19:45 and was near 1.2782 at 20:39, so there are slightly more dirhams per pound than at the last update. EUR/USD slipped over the same three hours, from about 1.0691 to about 1.0687, so the gain was strength in the pound rather than weakness in the dollar. No US or UK figures are due today and no report read names a cause; Global View describes Christmas Day prices as thin, with no reports of special flows, and in such trading small orders can move the rate more than usual.",
    "t": "2026-12-25T16:39:42Z",
    "rate": 1.27816
-  },
-  {
-   "title": "Sterling has slipped in thin Christmas Day trading",
-   "text": "GBP/USD fell from about 1.2785 at 16:58 Dubai to about 1.2765 at 17:00, and has since settled near 1.2770, so there are slightly fewer dirhams per pound than at the last update. EUR/USD barely moved, staying near 1.0691, so the fall was weakness in the pound rather than strength in the dollar. No US or UK figures are due today and no report read names a cause; most markets are closed, and trading this thin means small orders can move the rate more than usual.",
-   "t": "2026-12-25T13:39:48Z",
-   "rate": 1.27703
   }
  ]
 }
