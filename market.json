@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:45:53Z",
+ "updated": "2026-12-30T08:40:24Z",
  "headline": "Sterling is about 1.272 dollars on Wednesday morning in Dubai, little changed overnight after Tuesday's fall from about 1.280. The dollar is near a 22 month high, and trading is thin ahead of the Fed minutes tonight and the new year.",
  "drivers": [
   {
@@ -37,6 +37,24 @@
  ],
  "watch": "The minutes of the Fed's December meeting come out tonight, Wednesday 30 December, at 23:00 Dubai, and there is no forecast figure for them. Signs of doubt about further rises would help someone selling pounds for dirhams, because they tend to weaken the dollar. US weekly jobless claims follow on Thursday at 17:30 Dubai with 188,000 expected, and a higher figure would help in the same way.",
  "sources": [
+  {
+   "title": "US Dollar Index (DXY) sits near 21 month peak, around 106.80 ahead of FOMC Minutes",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/us-dollar-index-dxy-sits-near-21-month-peak-around-10680-ahead-of-fomc-minutes-202612300744",
+   "date": "30 Dec"
+  },
+  {
+   "title": "Annual house price growth grinds to a halt in 2026",
+   "site": "Nationwide",
+   "url": "https://www.nationwide.co.uk/media/hpi/reports/annual-house-price-growth-grinds-to-a-halt-in-2026",
+   "date": "30 Dec"
+  },
+  {
+   "title": "UK house prices slip into annual decline as housing market ends 2026 on a soft note",
+   "site": "investingLive",
+   "url": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
+   "date": "30 Dec"
+  },
   {
    "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
    "site": "Reuters via Yahoo Finance",
@@ -90,24 +108,6 @@
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/euro-struggles-against-british-pound-amid-thin-trading-conditions-202612291212",
    "date": "29 Dec"
-  },
-  {
-   "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
-   "site": "Bloomberg via Swissinfo",
-   "url": "https://www.swissinfo.ch/eng/treasuries-fall,-stocks-waver-as-crude-oil-rises:-markets-wrap/92608019",
-   "date": "29 Dec"
-  },
-  {
-   "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
-   "site": "Investing.com via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-inches-fed-110410844.html",
-   "date": "29 Dec"
-  },
-  {
-   "title": "FTSE 100 today: Stocks rise after Christmas break as oil firms",
-   "site": "Investing.com via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-rise-085209401.html",
-   "date": "29 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,21 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-30T03:45:53Z",
+ "calendarUpdated": "2026-12-30T08:40:24Z",
  "feed": [
+  {
+   "title": "Sterling has slipped as the dollar firms ahead of the Fed minutes",
+   "text": "GBP/USD fell from about 1.2730 at 10:40 Dubai to about 1.2713 at 11:45, recovered to about 1.2726 by noon, then fell again to about 1.2711 at 12:25, so there are slightly fewer dirhams per pound than at the last update. EUR/USD barely moved during the first fall, which points to weakness in the pound, but it dropped from about 1.0624 to about 1.0607 during the second, which points to a stronger dollar. No report read names a cause for either fall; FXStreet says the dollar is holding near its highest in 21 months ahead of the Fed minutes at 23:00 Dubai, with markets putting the chance of a January rise above 80%, and expected US rises tend to strengthen the dollar.",
+   "t": "2026-12-30T08:40:24Z",
+   "rate": 1.27169
+  },
+  {
+   "title": "UK house prices have fallen by more than expected",
+   "text": "Nationwide said this morning that UK house prices fell 0.4% in December against a fall of 0.2% expected, and were 0.1% lower than a year earlier, the weakest annual figure since January 2024. Weaker UK figures tend to weigh on the pound because they make a Bank of England rise less likely. GBP/USD was already slipping before the release at 11:00 Dubai and went from about 1.2724 to about 1.2713 in the 45 minutes after it, but no report read links that fall to the figures.",
+   "when": "2026-12-30T07:00:00Z",
+   "t": "2026-12-30T08:40:24Z",
+   "rate": 1.27169
+  },
   {
    "title": "Sterling is steady near its low as the Fed minutes approach",
    "text": "GBP/USD has stayed between about 1.2721 and 1.2739 since yesterday evening and was near 1.2725 at 07:45 Dubai, so dirhams per pound are almost unchanged from the last update. Reuters reports that the dollar is holding near a 22 month high because markets expect at least two more Fed rises in 2027, and higher US rates draw money into the dollar, which means fewer dirhams per pound. The next scheduled test is the Fed minutes at 23:00 Dubai tonight.",
@@ -268,19 +281,6 @@
    "text": "GBP/USD dipped from about 1.2778 at 15:45 Dubai to about 1.2771 at 16:54, then climbed to about 1.2794 by 18:39, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by more, from about 1.0686 to about 1.0706, so the move came from a softer dollar rather than from the pound. No scheduled US or UK figure came out, but investingLive linked the dollar's weaker start in New York to a second day of falling oil, with Brent at about $90.10 (about £70.40) a barrel after President Trump played down immediate military action against Iran, and to the longer US and China trade truce; both reduce demand for the dollar as a safe haven, and thin Christmas Eve trading can exaggerate small moves.",
    "t": "2026-12-24T14:39:43Z",
    "rate": 1.27951
-  },
-  {
-   "title": "The dollar has eased after the US and China extended their trade truce",
-   "text": "GBP/USD rose from about 1.2753 at 05:30 Dubai to about 1.2778 an hour later, dipped to about 1.2754 around 12:45 and was near 1.2780 at 15:45, so there are slightly more dirhams per pound than at yesterday afternoon's update. EUR/USD also rose, from about 1.0672 to about 1.0686, so most of the move came from a softer dollar, with the pound gaining a little more than the euro. FXStreet said the pound was helped by a better market mood after the United States and China agreed to extend their trade truce by six months, which eases demand for the dollar as a safe haven, and trading is very thin on Christmas Eve.",
-   "t": "2026-12-24T11:46:04Z",
-   "rate": 1.27781
-  },
-  {
-   "title": "US inflation and growth came out almost exactly as forecast",
-   "text": "Core inflation (PCE) was 0.2% for the month, as expected and down from 0.3%, though the yearly rate rose to 3.4% from 3.3%, and third quarter growth was confirmed at 4.3%, also as expected. The GDP price measure was 2.0% against 1.9% forecast; inflation still well above the Fed's 2% target and solid growth keep a January Fed rise likely, which supports the dollar and means fewer dirhams per pound. GBP/USD slipped from about 1.2757 just before the release to about 1.2750 within ten minutes, then fell to about 1.2732 by 19:20 Dubai before recovering to about 1.2750 later in the evening.",
-   "when": "2026-12-23T13:30:00Z",
-   "t": "2026-12-24T11:46:04Z",
-   "rate": 1.27781
   }
  ]
 }
