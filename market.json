@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T15:39:03Z",
- "headline": "Sterling is just under 1.27 dollars on Thursday evening in Dubai, slightly lower than an hour ago because the dollar has firmed, and US jobless claims close to forecast did little to change that. The pound is above its low of about 1.266 at midday, its lowest since March 2025, while expected US rate rises and the risk of new US strikes on Iran keep the dollar close to a 22 month high.",
+ "updated": "2026-12-31T17:39:09Z",
+ "headline": "Sterling is near 1.267 dollars on Thursday night in Dubai, slightly lower than two hours ago because the dollar has firmed while US bond yields stay high and US shares fall. The pound is only just above its low of about 1.266 at midday, its lowest since March 2025, as expected US rate rises and the risk of new US strikes on Iran support the dollar.",
  "drivers": [
   {
    "title": "The Fed",
@@ -37,6 +37,18 @@
  ],
  "watch": "The next major US figure is the ISM survey of manufacturers on Tuesday 5 January at 19:00 Dubai, with about 55 expected after 55.4 the month before, followed by the US jobs report on Friday 8 January at 17:30 Dubai. Weaker figures than expected would help someone selling pounds for dirhams, because they make further Fed rises less likely and tend to weaken the dollar.",
  "sources": [
+  {
+   "title": "US Treasury Yields Up Sharply at Year's End",
+   "site": "Global View",
+   "url": "https://global-view.com/market-desk/us-treasury-yields-up-sharply-at-years-ewnd/",
+   "date": "31 Dec"
+  },
+  {
+   "title": "British Pound set for 2026 loss as Fed hike odds increase",
+   "site": "FXStreet",
+   "url": "https://fxstreet.com/news/british-pound-set-for-2026-loss-as-fed-hike-odds-jump-to-88-202612311530",
+   "date": "31 Dec"
+  },
   {
    "title": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026",
    "site": "Associated Press via CP24",
@@ -96,18 +108,6 @@
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/united-states/business-confidence",
    "date": "31 Dec"
-  },
-  {
-   "title": "Employment Situation release schedule",
-   "site": "BLS",
-   "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-   "date": "31 Dec"
-  },
-  {
-   "title": "GBP/USD live rate and one minute prices",
-   "site": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/GBPUSD=X/",
-   "date": "31 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,14 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-31T15:39:03Z",
+ "calendarUpdated": "2026-12-31T17:39:09Z",
  "feed": [
+  {
+   "title": "The dollar has firmed as US yields stay high and shares fall",
+   "text": "GBP/USD fell from about 1.2697 at 19:39 Dubai to about 1.2675 at 20:42, recovered to about 1.2688 by 21:04 and was about 1.2674 at 21:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same period, from about 1.0570 to about 1.0541, and the dollar index rose from about 107.2 to 107.4, which points to the dollar and not to news about the pound. Global View reports that today's sharp rise in US bond yields is weighing on shares and lifting the dollar; the ten year yield was about 5.19% at 21:23, only slightly higher than two hours earlier, and higher yields make dollar deposits and bonds more attractive to hold.",
+   "t": "2026-12-31T17:39:09Z",
+   "rate": 1.26746
+  },
   {
    "title": "Sterling has slipped as the dollar firmed again",
    "text": "GBP/USD fell from about 1.2709 at 19:06 Dubai to about 1.2692 at 19:18, and was about 1.2695 at 19:38, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell over the same minutes, from about 1.0581 to about 1.0568, and the dollar index rose from about 107.1 to 107.2, which points to the dollar and not to news about the pound. No report read names a trigger for the move, but the US ten year yield edged up from about 5.16% to 5.17%, and the Associated Press reports oil sharply higher on talk of US military options in Iran, both of which tend to support the dollar.",
@@ -277,12 +283,6 @@
    "text": "Brent crude closed near $89 (about £70) a barrel on Tuesday and Reuters had it at $88.57 (about £70) this morning, as Middle Eastern oil kept flowing in spite of attacks on ships. Axios reports that President Trump is still considering a return to major combat against Iran in the coming weeks, although no decision has been announced. Cheaper oil tends to weaken the dollar and the threat of fighting tends to strengthen it, and GBP/USD has shown no clear reaction to either overnight.",
    "t": "2026-12-30T03:45:53Z",
    "rate": 1.27249
-  },
-  {
-   "title": "The dollar has climbed further to a 22 month high",
-   "text": "GBP/USD slipped steadily from about 1.2748 at 20:40 Dubai to about 1.2726 at 22:36, so there are fewer dirhams per pound than at the last update. EUR/USD fell by a similar proportion, from about 1.0640 to about 1.0625, which shows that the dollar strengthened rather than the pound weakening. Trading Economics puts the dollar's rise today down to demand for safety after the US strike on Cuba and to higher US bond yields, with the 10 year yield near 5.07%, its highest since 3 December, but no report read names a fresh event in the past two hours.",
-   "t": "2026-12-29T18:39:10Z",
-   "rate": 1.27281
   }
  ]
 }
