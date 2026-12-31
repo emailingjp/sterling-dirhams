@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T12:39:28Z",
- "headline": "Sterling is about 1.271 dollars on Thursday afternoon in Dubai, and the Kraken price used on this page is back in line with the wider market after running about 0.4% above it for much of the afternoon. The pound has recovered from about 1.266 at midday, its lowest since March 2025, while expected US rate rises keep the dollar close to a 22 month high and oil has risen on the risk of new US strikes on Iran.",
+ "updated": "2026-12-31T13:40:26Z",
+ "headline": "Sterling is just under 1.27 dollars on Thursday evening in Dubai, slightly lower than an hour ago because the dollar has firmed, and US jobless claims close to forecast did little to change that. The pound is above its low of about 1.266 at midday, its lowest since March 2025, while expected US rate rises and the risk of new US strikes on Iran keep the dollar close to a 22 month high.",
  "drivers": [
   {
    "title": "The Fed",
@@ -35,8 +35,44 @@
   "Continued calm between the United States and Cuba would tend to reduce demand for the dollar as a safe haven, which would mean more dirhams per pound.",
   "Bank of England members talking up a February rise would tend to lift the pound."
  ],
- "watch": "US weekly jobless claims come out today, Thursday 31 December, at 17:30 Dubai, with 188,000 expected after 181,000 the week before. A higher figure would help someone selling pounds for dirhams, because signs of a weaker job market make further Fed rises less likely and tend to weaken the dollar.",
+ "watch": "The next major US figure is the ISM survey of manufacturers on Tuesday 5 January at 19:00 Dubai, with about 55 expected after 55.4 the month before, followed by the US jobs report on Friday 8 January at 17:30 Dubai. Weaker figures than expected would help someone selling pounds for dirhams, because they make further Fed rises less likely and tend to weaken the dollar.",
  "sources": [
+  {
+   "title": "US initial jobless claims 188K vs 190K estimate",
+   "site": "investingLive",
+   "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
+   "date": "31 Dec"
+  },
+  {
+   "title": "United States Initial Jobless Claims",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/jobless-claims",
+   "date": "31 Dec"
+  },
+  {
+   "title": "Morning Kickstart: Stocks under pressure as 2026 winds down",
+   "site": "investingLive",
+   "url": "https://investinglive.com/technical-analysis/morning-kickstart-stocks-under-pressure-as-2026-winds-down-copper-and-bitcoin-surge/",
+   "date": "31 Dec"
+  },
+  {
+   "title": "British Pound fails to take off from lows amid geopolitical fears, Fed hawkishness",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-fails-to-take-off-from-lows-amid-geopolitical-fears-fed-hawkishness-202612311237",
+   "date": "31 Dec"
+  },
+  {
+   "title": "US ISM Manufacturing PMI",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/business-confidence",
+   "date": "31 Dec"
+  },
+  {
+   "title": "Employment Situation release schedule",
+   "site": "BLS",
+   "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "date": "31 Dec"
+  },
   {
    "title": "GBP/USD live rate and one minute prices",
    "site": "Yahoo Finance",
@@ -72,42 +108,6 @@
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
    "date": "31 Dec"
-  },
-  {
-   "title": "British Pound sees further decline as US Dollar extends rally",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/british-pound-sees-further-decline-as-us-dollar-extends-rally-202612310843",
-   "date": "31 Dec"
-  },
-  {
-   "title": "United States Dollar",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/united-states/currency",
-   "date": "31 Dec"
-  },
-  {
-   "title": "Chart of the day: EUR/USD just can't catch a break as 1.0500 looms",
-   "site": "investingLive",
-   "url": "https://investinglive.com/technical-analysis/chart-of-the-day-eur-usd-just-can-t-catch-a-break-as-1-0500-looms/",
-   "date": "31 Dec"
-  },
-  {
-   "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz-202612310707",
-   "date": "31 Dec"
-  },
-  {
-   "title": "Iran claims that seven oil tankers hit naval mines in the Strait of Hormuz",
-   "site": "investingLive",
-   "url": "https://investinglive.com/commodities/iran-claims-that-seven-oil-tankers-hit-naval-mines-in-the-strait-of-hormuz/",
-   "date": "31 Dec"
-  },
-  {
-   "title": "British Pound languishes near March 2025 lows as bears look to extend fall below 1.2700",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/british-pound-languishes-near-march-2025-lows-as-bears-look-to-extend-fall-below-12700-202612310119",
-   "date": "31 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,21 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-31T12:39:28Z",
+ "calendarUpdated": "2026-12-31T13:40:26Z",
  "feed": [
+  {
+   "title": "US jobless claims were close to forecast",
+   "text": "New claims for unemployment benefit were 188,000 last week, against forecasts of 185,000 to 190,000 and a revised 182,000 the week before. Claims this low still point to a firm job market, so they give the Fed little reason to hold back from further rises and offer the pound no help against the dollar. GBP/USD was about 1.2702 just before the figure and about 1.2701 five minutes later, so there was almost no immediate reaction, and it was about 1.2694 by 17:39 Dubai.",
+   "when": "2026-12-31T13:30:00Z",
+   "t": "2026-12-31T13:40:26Z",
+   "rate": 1.26965
+  },
+  {
+   "title": "The dollar has firmed and sterling is back near 1.27 dollars",
+   "text": "GBP/USD slipped from about 1.2720 at 16:58 Dubai to about 1.2699 at 17:23, before the US jobless claims came out, so there are slightly fewer dirhams per pound. EUR/USD fell over the same period, which points to a stronger dollar and not to news about the pound. No report read names a trigger for the move at that time, but US ten year yields have risen to about 5.14% today and oil is up about 5% on talk of new US strikes on Iran, and both tend to support the dollar.",
+   "t": "2026-12-31T13:40:26Z",
+   "rate": 1.26965
+  },
   {
    "title": "The rate on this page is back in line with the wider market",
    "text": "GBP/USD on Kraken, which supplies the live price here, fell from about 1.2768 at 16:10 Dubai to about 1.2718 at 16:16, and was about 1.2714 at 16:38. Yahoo Finance stayed between about 1.2709 and 1.2719 throughout, and EUR/USD on Kraken was almost unchanged, so this was Kraken's price returning to the market level and not a general fall in the pound. The extra 0.4% or so of dirhams per pound shown here for much of the afternoon has therefore gone, and no report read explains why the gap opened or closed.",
@@ -270,18 +283,6 @@
    "text": "GBP/USD rose to about 1.2804 at 15:44 Dubai, fell to about 1.2783 by 16:19 and was near 1.2786 at 16:40, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell further over the same period, from about 1.0688 to about 1.0666, which shows that the dollar strengthened rather than the pound weakening. No report read names a cause for this move; FXStreet describes trading as thin, and in thin trading small orders can move the rate more than usual.",
    "t": "2026-12-29T12:40:26Z",
    "rate": 1.27853
-  },
-  {
-   "title": "The dollar has softened and sterling is back near 1.28 dollars",
-   "text": "GBP/USD rose from about 1.2781 at 14:45 Dubai to about 1.2799 at 15:39, so there are slightly more dirhams per pound than at the last update. EUR/USD rose by a similar proportion, from about 1.0671 to about 1.0686, which shows that it was mainly the dollar that weakened rather than the pound that strengthened. No report read explains this particular move, but Bloomberg said earlier today that a slightly lower dollar suggested the demand for safety that followed the strike on Cuba was fading, and less demand of that kind tends to weaken the dollar.",
-   "t": "2026-12-29T11:39:38Z",
-   "rate": 1.27999
-  },
-  {
-   "title": "Sterling has given back most of its late morning climb",
-   "text": "GBP/USD fell from about 1.2802 at 13:35 Dubai to about 1.2783 at 14:01, recovered to about 1.2794 by 14:19, then slipped again and was near 1.2780 at 14:39, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell alongside it at first, from about 1.0673 to about 1.0663, which points to a firmer dollar, but the euro then recovered while the pound did not, so the later part of the fall was weakness in the pound. No report read names a cause; FXStreet says trading volumes are thin ahead of the year end, and in thin trading small orders can move the rate more than usual.",
-   "t": "2026-12-29T10:40:00Z",
-   "rate": 1.27807
   }
  ]
 }
