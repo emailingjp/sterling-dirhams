@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T03:39:19Z",
- "headline": "Sterling is about 1.270 dollars on Thursday morning in Dubai, almost unchanged overnight and close to its lowest since March 2025. Expected US rate rises are keeping the dollar strong, and oil has risen about 3% after a missile was fired at Riyadh.",
+ "updated": "2026-12-31T08:39:34Z",
+ "headline": "Sterling is about 1.268 dollars at midday on Thursday in Dubai, after dipping to about 1.266, and Trading Economics puts it at its weakest since March 2025. Expected US rate rises are keeping the dollar at a 22 month high, and oil is up more than 4% on the risk of new US strikes on Iran.",
  "drivers": [
   {
    "title": "The Fed",
@@ -8,7 +8,7 @@
   },
   {
    "title": "The strong dollar",
-   "text": "The dollar index was about 107.0 on the morning of 31 December according to Trading Economics, close to a 22 month high and nearly 9% higher than a year ago. It is on course for its largest annual rise since 2015. A firm dollar means fewer dirhams per pound."
+   "text": "The dollar index was about 107.2 at midday Dubai on 31 December according to Trading Economics, its highest in 22 months and about 9% higher than a year ago. It is on course for its largest annual rise since 2015. A firm dollar means fewer dirhams per pound."
   },
   {
    "title": "The Bank of England",
@@ -16,7 +16,7 @@
   },
   {
    "title": "Oil and the Gulf",
-   "text": "Brent crude was near $86.90 (about £68) a barrel on the morning of 31 December, up about 3%, after the Houthis fired a missile at Riyadh and said they had attacked Saudi energy sites. Axios reports that President Trump is considering new strikes on Iran in the coming days and has not yet decided. Dearer oil and Gulf tension tend to support the dollar, while easing prices tend to weaken it."
+   "text": "Brent crude was near $88 (about £69) a barrel at midday Dubai on 31 December, up more than 4% on the day according to Trading Economics. President Trump is considering new strikes on Iran and has not yet decided, the Houthis have attacked Saudi Arabia, and Iranian state media says seven tankers hit mines near the Strait of Hormuz, which has not been independently verified. Dearer oil and Gulf tension tend to support the dollar, while easing prices tend to weaken it."
   },
   {
    "title": "Cuba, China and demand for safety",
@@ -38,6 +38,36 @@
  "watch": "US weekly jobless claims come out today, Thursday 31 December, at 17:30 Dubai, with 188,000 expected after 181,000 the week before. A higher figure would help someone selling pounds for dirhams, because signs of a weaker job market make further Fed rises less likely and tend to weaken the dollar.",
  "sources": [
   {
+   "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz-202612310707",
+   "date": "31 Dec"
+  },
+  {
+   "title": "Iran claims that seven oil tankers hit naval mines in the Strait of Hormuz",
+   "site": "investingLive",
+   "url": "https://investinglive.com/commodities/iran-claims-that-seven-oil-tankers-hit-naval-mines-in-the-strait-of-hormuz/",
+   "date": "31 Dec"
+  },
+  {
+   "title": "Brent crude rebounds as Trump weighs fresh strikes on Iran",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "date": "31 Dec"
+  },
+  {
+   "title": "United States Dollar",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/currency",
+   "date": "31 Dec"
+  },
+  {
+   "title": "Sterling suffers worst annual performance since 2022",
+   "site": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-kingdom/currency",
+   "date": "31 Dec"
+  },
+  {
    "title": "British Pound languishes near March 2025 lows as bears look to extend fall below 1.2700",
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/british-pound-languishes-near-march-2025-lows-as-bears-look-to-extend-fall-below-12700-202612310119",
@@ -53,12 +83,6 @@
    "title": "Oil rises more than 2% as Riyadh alert puts Saudi supply risk back in focus",
    "site": "investingLive",
    "url": "https://investinglive.com/commodities/oil-rises-more-than-2-as-riyadh-alert-puts-saudi-supply-risk-back-in-focus/",
-   "date": "31 Dec"
-  },
-  {
-   "title": "United States Dollar",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/united-states/currency",
    "date": "31 Dec"
   },
   {
@@ -83,30 +107,6 @@
    "title": "Dollar gains before Fed meeting minutes",
    "site": "Reuters via KFGO",
    "url": "https://kfgo.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/",
-   "date": "30 Dec"
-  },
-  {
-   "title": "British Pound tests 2026 lows as US Dollar hits fresh highs",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/british-pound-tests-2026-lows-as-dollar-hits-fresh-highs-202612301512",
-   "date": "30 Dec"
-  },
-  {
-   "title": "United States crude oil stocks change",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/united-states/crude-oil-stocks-change",
-   "date": "30 Dec"
-  },
-  {
-   "title": "Brent crude extends losses for 5th session",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
-   "date": "30 Dec"
-  },
-  {
-   "title": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
-   "site": "investingLive",
-   "url": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
    "date": "30 Dec"
   }
  ],
@@ -134,8 +134,20 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-31T03:39:19Z",
+ "calendarUpdated": "2026-12-31T08:39:34Z",
  "feed": [
+  {
+   "title": "Sterling fell sharply and has recovered part of the loss",
+   "text": "GBP/USD fell from about 1.2693 at 11:27 Dubai to about 1.2662 at 12:03, then rose to about 1.2690 by 12:24 and was about 1.2684 at 12:39, so there are slightly fewer dirhams per pound than at the last update. EUR/USD made the same dip and partial recovery, from about 1.0587 to about 1.0560 and back to about 1.0575, which points to the dollar and not to news about the pound. No report read names a cause for the sudden fall or the rebound; Trading Economics says expected Fed rises and demand for safety have taken the dollar to a 22 month high, and that thin year end trading is making currency moves larger.",
+   "t": "2026-12-31T08:39:34Z",
+   "rate": 1.26835
+  },
+  {
+   "title": "Oil is up more than 4% as Iran reports tankers hitting mines",
+   "text": "Iranian state media says seven tankers caught fire after hitting mines near the Strait of Hormuz, which Reuters could not verify, and Trading Economics had Brent near $88 (about £69) a barrel, mainly on reports that President Trump is considering new strikes on Iran. Dearer oil and Gulf tension tend to lift the dollar and mean fewer dirhams per pound. FXStreet saw no immediate effect on oil from the tanker report, and GBP/USD held near 1.2695 for about 20 minutes after FXStreet carried it at 11:07 Dubai, before the later fall.",
+   "t": "2026-12-31T08:39:34Z",
+   "rate": 1.26835
+  },
   {
    "title": "Sterling is steady near 1.27 dollars on the last day of 2026",
    "text": "GBP/USD was about 1.2704 at 23:38 Dubai last night and about 1.2698 at 07:30 this morning, so dirhams per pound are almost unchanged. It dipped briefly to about 1.2686 just after 02:00 and was down at about 1.2687 again at 06:18, close to its lowest since March 2025, before recovering each time. FXStreet says the Fed minutes, which pointed to more US rate rises in 2027, are keeping the dollar near its highest in 21 months, and that thin year end trading continues.",
@@ -271,18 +283,6 @@
    "when": "2026-12-28T07:08:00Z",
    "t": "2026-12-28T08:40:00Z",
    "rate": 1.27565
-  },
-  {
-   "title": "The dollar is slightly firmer as the new week opens",
-   "text": "GBP/USD slipped to about 1.2764 on Sunday afternoon in thin weekend trading, was back near 1.2788 at 05:00 Dubai today, then fell to about 1.2766 by 05:50 and has stayed close to that, so there are slightly fewer dirhams per pound than at the last update late on Christmas Day. EUR/USD fell by a similar proportion in that early morning move, from about 1.0703 to about 1.0684, so it was the dollar that strengthened; FXStreet puts this down to caution ahead of Wednesday's Fed minutes, with traders expecting another US rise in January. The weekend dip came without a cause in any report read, and London is closed for a bank holiday today, so trading is likely to stay thin.",
-   "t": "2026-12-28T03:39:29Z",
-   "rate": 1.27656
-  },
-  {
-   "title": "President Trump will let new limits on chip sales to China become law",
-   "text": "President Trump said on Sunday that he will allow the law tightening US chip exports to China to take effect without his signature, which could strain relations soon after the two countries extended their trade truce. Bloomberg reports that Asian shares fell and US government bonds rose as investors looked for safety, and that its dollar gauge gained 0.1%. Worry of this kind tends to support the dollar, which means fewer dirhams per pound, although no report read ties the size of this morning's fall in GBP/USD to the chip news alone.",
-   "t": "2026-12-28T03:39:29Z",
-   "rate": 1.27656
   }
  ]
 }
