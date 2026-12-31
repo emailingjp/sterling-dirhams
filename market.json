@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:40:26Z",
+ "updated": "2026-12-31T14:39:30Z",
  "headline": "Sterling is just under 1.27 dollars on Thursday evening in Dubai, slightly lower than an hour ago because the dollar has firmed, and US jobless claims close to forecast did little to change that. The pound is above its low of about 1.266 at midday, its lowest since March 2025, while expected US rate rises and the risk of new US strikes on Iran keep the dollar close to a 22 month high.",
  "drivers": [
   {
@@ -37,6 +37,24 @@
  ],
  "watch": "The next major US figure is the ISM survey of manufacturers on Tuesday 5 January at 19:00 Dubai, with about 55 expected after 55.4 the month before, followed by the US jobs report on Friday 8 January at 17:30 Dubai. Weaker figures than expected would help someone selling pounds for dirhams, because they make further Fed rises less likely and tend to weaken the dollar.",
  "sources": [
+  {
+   "title": "Euro heads for worst year since 2015 amid hawkish Fed outlook",
+   "site": "FXStreet",
+   "url": "https://www.fxstreet.com/news/euro-heads-for-worst-year-since-2015-amid-hawkish-fed-outlook-202612311352",
+   "date": "31 Dec"
+  },
+  {
+   "title": "US ten year Treasury yield, five minute prices",
+   "site": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5ETNX/",
+   "date": "31 Dec"
+  },
+  {
+   "title": "GBP/USD and EUR/USD minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
+   "date": "31 Dec"
+  },
   {
    "title": "US initial jobless claims 188K vs 190K estimate",
    "site": "investingLive",
@@ -80,12 +98,6 @@
    "date": "31 Dec"
   },
   {
-   "title": "GBP/USD and EUR/USD minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
-   "date": "31 Dec"
-  },
-  {
    "title": "British Pound",
    "site": "Trading Economics",
    "url": "https://tradingeconomics.com/united-kingdom/currency",
@@ -95,18 +107,6 @@
    "title": "Sterling today: Pound heads for worst year since 2022 as dollar dominates",
    "site": "Investing.com",
    "url": "https://in.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5776976",
-   "date": "31 Dec"
-  },
-  {
-   "title": "Forex Today: US Dollar extends rally to close out 2026 on a high note",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/forex-today-us-dollar-extends-rally-to-close-out-2026-on-a-high-note-202612310954",
-   "date": "31 Dec"
-  },
-  {
-   "title": "Brent crude oil",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
    "date": "31 Dec"
   }
  ],
@@ -134,8 +134,14 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-31T13:40:26Z",
+ "calendarUpdated": "2026-12-31T14:39:30Z",
  "feed": [
+  {
+   "title": "Sterling rose briefly and fell back as the dollar moved",
+   "text": "GBP/USD rose from about 1.2704 at 18:01 Dubai to about 1.2713 at 18:10, fell back to about 1.2695 by 18:28 and was about 1.2702 at 18:38, so there are about as many dirhams per pound as at the last update. EUR/USD rose and fell at the same times, which points to the dollar and not to news about the pound. No report read names a trigger, but the US ten year yield rose from about 5.14% to 5.17% between 18:00 and 18:23, which tends to support the dollar and fits the fall, and FXStreet describes trading as choppy in thin year end conditions.",
+   "t": "2026-12-31T14:39:30Z",
+   "rate": 1.27039
+  },
   {
    "title": "US jobless claims were close to forecast",
    "text": "New claims for unemployment benefit were 188,000 last week, against forecasts of 185,000 to 190,000 and a revised 182,000 the week before. Claims this low still point to a firm job market, so they give the Fed little reason to hold back from further rises and offer the pound no help against the dollar. GBP/USD was about 1.2702 just before the figure and about 1.2701 five minutes later, so there was almost no immediate reaction, and it was about 1.2694 by 17:39 Dubai.",
@@ -277,12 +283,6 @@
    "text": "GBP/USD fell from about 1.2798 at 19:47 Dubai to about 1.2741 at 20:34 and was near 1.2748 at 20:40, so there are fewer dirhams per pound than at the last update. EUR/USD fell at the same time, from about 1.0670 to about 1.0640, which shows that it was mainly a stronger dollar, although the pound fell by a little more than the euro. No report read names a fresh event behind the timing; FXStreet puts the dollar's strength down to demand for safety over the Middle East and the US strike on Cuba, the US bill limiting chip sales to China, and thin trading at the year end, which can exaggerate moves.",
    "t": "2026-12-29T16:41:40Z",
    "rate": 1.27463
-  },
-  {
-   "title": "The dollar has firmed and sterling has slipped back",
-   "text": "GBP/USD rose to about 1.2804 at 15:44 Dubai, fell to about 1.2783 by 16:19 and was near 1.2786 at 16:40, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell further over the same period, from about 1.0688 to about 1.0666, which shows that the dollar strengthened rather than the pound weakening. No report read names a cause for this move; FXStreet describes trading as thin, and in thin trading small orders can move the rate more than usual.",
-   "t": "2026-12-29T12:40:26Z",
-   "rate": 1.27853
   }
  ]
 }
