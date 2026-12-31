@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T11:39:17Z",
- "headline": "Sterling is about 1.272 dollars in the wider market on Thursday afternoon in Dubai, although the Kraken price used on this page is about 0.4% higher, near 1.277. The pound has recovered from about 1.266 at midday, its lowest since March 2025, while expected US rate rises keep the dollar close to a 22 month high and oil is up about 6% on the risk of new US strikes on Iran.",
+ "updated": "2026-12-31T12:39:28Z",
+ "headline": "Sterling is about 1.271 dollars on Thursday afternoon in Dubai, and the Kraken price used on this page is back in line with the wider market after running about 0.4% above it for much of the afternoon. The pound has recovered from about 1.266 at midday, its lowest since March 2025, while expected US rate rises keep the dollar close to a 22 month high and oil has risen on the risk of new US strikes on Iran.",
  "drivers": [
   {
    "title": "The Fed",
@@ -38,9 +38,15 @@
  "watch": "US weekly jobless claims come out today, Thursday 31 December, at 17:30 Dubai, with 188,000 expected after 181,000 the week before. A higher figure would help someone selling pounds for dirhams, because signs of a weaker job market make further Fed rises less likely and tend to weaken the dollar.",
  "sources": [
   {
-   "title": "GBP/USD live rate and five minute prices",
+   "title": "GBP/USD live rate and one minute prices",
    "site": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/GBPUSD=X/",
+   "date": "31 Dec"
+  },
+  {
+   "title": "GBP/USD and EUR/USD minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
    "date": "31 Dec"
   },
   {
@@ -102,12 +108,6 @@
    "site": "FXStreet",
    "url": "https://www.fxstreet.com/news/british-pound-languishes-near-march-2025-lows-as-bears-look-to-extend-fall-below-12700-202612310119",
    "date": "31 Dec"
-  },
-  {
-   "title": "Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
-   "site": "investingLive",
-   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-us-to-put-15-tariff-on-refined-copper-from-january-1/",
-   "date": "31 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,14 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2026-12-31T11:39:17Z",
+ "calendarUpdated": "2026-12-31T12:39:28Z",
  "feed": [
+  {
+   "title": "The rate on this page is back in line with the wider market",
+   "text": "GBP/USD on Kraken, which supplies the live price here, fell from about 1.2768 at 16:10 Dubai to about 1.2718 at 16:16, and was about 1.2714 at 16:38. Yahoo Finance stayed between about 1.2709 and 1.2719 throughout, and EUR/USD on Kraken was almost unchanged, so this was Kraken's price returning to the market level and not a general fall in the pound. The extra 0.4% or so of dirhams per pound shown here for much of the afternoon has therefore gone, and no report read explains why the gap opened or closed.",
+   "t": "2026-12-31T12:39:28Z",
+   "rate": 1.27166
+  },
   {
    "title": "The rate on this page is running above the wider market",
    "text": "Kraken, which supplies the live price here, had GBP/USD at about 1.2768 at 15:38 Dubai, while Yahoo Finance had about 1.2717, so this page is showing about 0.4% more dirhams per pound than the wider market. The two agreed until about 13:45, so most of the rise in the last update was particular to Kraken and was not general demand for the pound. Kraken's latest rise, from about 1.2753 to 1.2769 between 15:15 and 15:30, compares with about 1.2709 to 1.2716 on Yahoo Finance, and no report read names a cause for either the rise or the gap.",
@@ -276,12 +282,6 @@
    "text": "GBP/USD fell from about 1.2802 at 13:35 Dubai to about 1.2783 at 14:01, recovered to about 1.2794 by 14:19, then slipped again and was near 1.2780 at 14:39, so there are slightly fewer dirhams per pound than at the last update. EUR/USD fell alongside it at first, from about 1.0673 to about 1.0663, which points to a firmer dollar, but the euro then recovered while the pound did not, so the later part of the fall was weakness in the pound. No report read names a cause; FXStreet says trading volumes are thin ahead of the year end, and in thin trading small orders can move the rate more than usual.",
    "t": "2026-12-29T10:40:00Z",
    "rate": 1.27807
-  },
-  {
-   "title": "Sterling has climbed towards 1.28 dollars as London returns",
-   "text": "GBP/USD held between about 1.2753 and 1.2787 from yesterday afternoon until noon Dubai today, then climbed from about 1.2770 at 11:58 to about 1.2803 at 13:07 and was near 1.2800 at 13:25, so there are slightly more dirhams per pound than at the last update. EUR/USD rose over the same climb, but by less, from about 1.0660 to about 1.0677, so part of the move was a softer dollar and the rest was strength in the pound. London is trading again after the bank holiday and the UK 10 year bond yield has risen to about 5.12%, its highest in about three weeks, which tends to support the pound, but no report read names a cause for the climb, and FXStreet says trading volumes are low ahead of the year end.",
-   "t": "2026-12-29T09:29:51Z",
-   "rate": 1.28005
   }
  ]
 }
