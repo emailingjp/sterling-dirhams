@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:40:19Z",
+ "updated": "2027-01-01T08:39:17Z",
  "headline": "Sterling is near 1.268 dollars on New Year's Day, almost unchanged overnight, with London and New York closed for the holiday. The pound lost about 6% against the dollar in 2026 and remains close to its lowest since March 2025, as expected US rate rises, high US bond yields and the risk of new US strikes on Iran support the dollar.",
  "drivers": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "title": "Oil and the Gulf",
-   "text": "Brent crude closed at $90.33 (about £71) a barrel on 31 December, up 7% on the day and 48% over 2026, according to CNBC. President Trump is considering new strikes on Iran and has not made a final decision, and attacks on shipping in the Strait of Hormuz continue. Dearer oil and Gulf tension tend to support the dollar, while easing prices tend to weaken it."
+   "text": "Brent crude closed at $90.33 (about £71) a barrel on 31 December, up 7% on the day and 48% over 2026, according to CNBC. President Trump is considering new strikes on Iran but said on New Year's Eve that nothing was imminent, and attacks on shipping in the Strait of Hormuz continue. Dearer oil and Gulf tension tend to support the dollar, while easing prices tend to weaken it."
   },
   {
    "title": "Trade, Cuba and demand for safety",
@@ -37,6 +37,24 @@
  ],
  "watch": "The next major US figures are the ISM survey of manufacturers, with about 55.1 expected after 55.4 the month before, and US job openings, both on Tuesday 5 January at 19:00 Dubai. The US jobs report follows on Friday 8 January at 17:30 Dubai, with 80,000 new jobs expected after a loss of 6,000 in November. Weaker figures than expected would help someone selling pounds for dirhams, because they make further Fed rises less likely and tend to weaken the dollar.",
  "sources": [
+  {
+   "title": "Live: Trump says Iran strikes not imminent",
+   "site": "Iran International",
+   "url": "https://www.iranintl.com/en/liveblog/202612267802",
+   "date": "1 Jan"
+  },
+  {
+   "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+   "site": "Reuters via Yahoo News",
+   "url": "https://yahoo.com/news/articles/iran-says-us-attack-threaten-085154309.html",
+   "date": "31 Dec"
+  },
+  {
+   "title": "Dollar near 107.5 as holiday thinned forex trading tests market signals",
+   "site": "E8 Markets",
+   "url": "https://blog.e8markets.com/article/dollar-near-1075-as-holiday-thinned-forex-trading-tests-market-signals",
+   "date": "1 Jan"
+  },
   {
    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
    "site": "CNBC",
@@ -90,24 +108,6 @@
    "site": "Global View",
    "url": "https://global-view.com/market-desk/us-treasury-yields-up-sharply-at-years-ewnd/",
    "date": "31 Dec"
-  },
-  {
-   "title": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026",
-   "site": "Associated Press via CP24",
-   "url": "https://cp24.com/news/money/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026",
-   "date": "31 Dec"
-  },
-  {
-   "title": "US dollar index, one minute prices",
-   "site": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "date": "31 Dec"
-  },
-  {
-   "title": "Euro heads for worst year since 2015 amid hawkish Fed outlook",
-   "site": "FXStreet",
-   "url": "https://www.fxstreet.com/news/euro-heads-for-worst-year-since-2015-amid-hawkish-fed-outlook-202612311352",
-   "date": "31 Dec"
   }
  ],
  "calendar": [
@@ -134,8 +134,20 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2027-01-01T03:40:19Z",
+ "calendarUpdated": "2027-01-01T08:39:17Z",
  "feed": [
+  {
+   "title": "Sterling has barely moved in quiet holiday trading",
+   "text": "GBP/USD was about 1.2680 at 07:40 Dubai and about 1.2678 at 12:38, so dirhams per pound are almost unchanged. It has stayed between about 1.2674 and 1.2686 since this morning's update. Banks in London and New York are closed for New Year's Day and no major US or UK figures are due, so there is little to move either currency, and prices in such thin trading are a less reliable guide than usual.",
+   "t": "2027-01-01T08:39:17Z",
+   "rate": 1.26788
+  },
+  {
+   "title": "President Trump says strikes on Iran are not imminent",
+   "text": "Asked about new strikes ahead of his New Year's Eve party, President Trump said there was \"nothing imminent\" but that Iran was misbehaving, according to Iran International and Reuters. Axios reports that the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to visit Tehran on Sunday. A lower risk of strikes tends to ease oil prices and demand for the dollar, which would mean more dirhams per pound, but GBP/USD has shown no clear reaction in holiday trading.",
+   "t": "2027-01-01T08:39:17Z",
+   "rate": 1.26788
+  },
   {
    "title": "Sterling is steady near 1.268 dollars on New Year's Day",
    "text": "GBP/USD was about 1.2676 at 21:39 Dubai last night and about 1.2680 at 07:39 this morning, so dirhams per pound are almost unchanged. It dipped to about 1.2665 at 22:30, and a jump to 1.2740 on Kraken at 01:14 was gone within the same minute, so it was not a real change in the rate. London and New York are closed today for the holiday, so trading is thin and there are no major US or UK figures.",
@@ -270,19 +282,6 @@
    "text": "Industry figures showed US crude stocks rose by 8.5 million barrels last week, when a fall of 2.1 million was expected, and Engine had Brent at $88.17 (about £69) a barrel at 13:00 Dubai. Cheaper oil tends to weaken the dollar, although attacks claimed by the Houthis on Saudi energy sites are giving the price some support. GBP/USD has shown no clear reaction to the lower oil price.",
    "t": "2026-12-30T12:39:05Z",
    "rate": 1.27151
-  },
-  {
-   "title": "Sterling has slipped as the dollar firms ahead of the Fed minutes",
-   "text": "GBP/USD fell from about 1.2730 at 10:40 Dubai to about 1.2713 at 11:45, recovered to about 1.2726 by noon, then fell again to about 1.2711 at 12:25, so there are slightly fewer dirhams per pound than at the last update. EUR/USD barely moved during the first fall, which points to weakness in the pound, but it dropped from about 1.0624 to about 1.0607 during the second, which points to a stronger dollar. No report read names a cause for either fall; FXStreet says the dollar is holding near its highest in 21 months ahead of the Fed minutes at 23:00 Dubai, with markets putting the chance of a January rise above 80%, and expected US rises tend to strengthen the dollar.",
-   "t": "2026-12-30T08:40:24Z",
-   "rate": 1.27169
-  },
-  {
-   "title": "UK house prices have fallen by more than expected",
-   "text": "Nationwide said this morning that UK house prices fell 0.4% in December against a fall of 0.2% expected, and were 0.1% lower than a year earlier, the weakest annual figure since January 2024. Weaker UK figures tend to weigh on the pound because they make a Bank of England rise less likely. GBP/USD was already slipping before the release at 11:00 Dubai and went from about 1.2724 to about 1.2713 in the 45 minutes after it, but no report read links that fall to the figures.",
-   "when": "2026-12-30T07:00:00Z",
-   "t": "2026-12-30T08:40:24Z",
-   "rate": 1.27169
   }
  ]
 }
