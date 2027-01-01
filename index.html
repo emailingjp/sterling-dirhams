@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Sterling into dirhams</title>
-<meta name="build" content="2026-10-28.3">
+<meta name="build" content="2027-01-01.1">
 <!--webapp-->
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -603,7 +603,7 @@ details.older summary { cursor: pointer; color: var(--accent); font-size: 14px; 
 
   <p class="lede" id="lede">Figures are in pounds first, with dirhams in brackets, after the dealing charge.</p>
 
-  <nav class="jump" aria-label="On this page"><a href="#chartSec">Chart</a><a href="#prop" id="jumpProp" hidden>Property deal</a><a href="#order">Dealing with the bank</a><a href="#days">Day by day</a><a href="#market">What is moving the rate</a><a href="#settings" data-open-settings>Settings</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#chartSec">Chart</a><a href="#prop" id="jumpProp" hidden>Property deal</a><a href="#order" id="jumpOrder">Dealing with the bank</a><a href="#days">Day by day</a><a href="#market">What is moving the rate</a><a href="#settings" data-open-settings>Settings</a></nav>
 
   <section class="lower">
     <div class="days" id="days">
@@ -633,6 +633,8 @@ details.older summary { cursor: pointer; color: var(--accent); font-size: 14px; 
       <details class="panel" id="settings">
         <summary>Settings</summary>
         <div class="form">
+          <label for="setPaste">Paste your figures in one line</label><input id="setPaste" type="text" autocomplete="off" autocapitalize="off" spellcheck="false">
+          <p class="hint" id="pasteHint">For example: amount 1000000; rate 4.9000; when 2026-10-01T12:00; property 4500000; costs 250000</p>
           <label for="setAmount">Sterling to convert (£)</label><input id="setAmount" type="text" inputmode="decimal" autocomplete="off">
           <label for="setMargin">Dealing charge (%)</label><input id="setMargin" type="text" inputmode="decimal" autocomplete="off">
           <label for="setStartDate">Day to measure from</label><input id="setStartDate" type="date">
@@ -893,6 +895,7 @@ details.older summary { cursor: pointer; color: var(--accent); font-size: 14px; 
   function withGbpSigned(n) { return gbp(gbpOf(n), true) + ' (' + aedSigned(n) + ')'; }
   function aedWithGbp(n) { return aed(n) + ' (' + gbp(gbpOf(n)) + ')'; }
   function twoLine(n, signed) { return '<span>' + gbp(gbpOf(n), signed) + '</span><span class="eq">(' + (signed ? aedSigned(n) : aed(n)) + ')</span>'; }
+  function round1000(n) { return Math.round(n / 1000) * 1000; }
   function round100(n) { return Math.round(n / 100) * 100; }
   function pctSigned(x, dp) { var v = (x * 100).toFixed(dp == null ? 2 : dp); return (x < 0 ? MINUS + v.replace('-', '') : (x > 0 ? '+' : '') + v) + '%'; }
   function kNum(a) {
@@ -1499,7 +1502,7 @@ details.older summary { cursor: pointer; color: var(--accent); font-size: 14px; 
     $('axisLeft').textContent = (dealMode() ? 'Left scale: the comparison against dealing at each level, in pounds on ' : 'Left scale: pounds gained or lost on ') + gbpExact(cfg.amount) + (dealMode() ? '' : ' against the comparison') + (state.wide ? ', with dirhams in brackets' : '');
     $('marksBrought').textContent = amountShort() + ' brought';
     $('marksVs').textContent = dealMode() ? 'Your deal against it' : 'Now against it';
-    $('sinceLabel').textContent = (dealMode() ? 'Your deal against ' : 'Since ') + shortDay(s.date);
+    if (!dealMode()) $('sinceLabel').textContent = 'Since ' + shortDay(s.date);
     var e = ecbCache[startDate()];
     $('startHint').textContent = e ? 'Leave the rate blank to use the ECB reference rate for ' + dayName(e.date) + ', which was ' + e.rate + '.' : 'Leave the rate blank to use the ECB reference rate for that day.';
   }
@@ -1551,12 +1554,23 @@ details.older summary { cursor: pointer; color: var(--accent); font-size: 14px; 
     }
     return out;
   }
+  /* 1 January 2027: after a deal the page answers three questions. What would the same property cost in
+     pounds today; what would the converted sum come back as; and what is the property worth in pounds. */
   function renderDeal() {
-    var tile = $('tileLeft'), goal = $('goal'), get = getNow(), v = dealAed() - get, g = gbpOf(v), dt = dealTime(), dm = dealMidAed();
-    $('leftLabel').textContent = 'Your deal' + (dt ? ', ' + dxbDay(dt) + ',' : '') + ' against dealing today';
-    $('leftBig').textContent = gbp(g, true);
-    $('leftAed').textContent = '(' + aedSigned(v) + ')';
-    $('leftSub').textContent = (v >= 0 ? 'Ahead. ' : 'Behind. ') + gbpExact(cfg.amount) + ' brought ' + aed(dealAed()) + ' at ' + cfg.dealRate.toFixed(4) + '. Dealing today, at the live ' + basisWord() + ' less ' + pct() + ', would bring ' + aed(get) + ', at ' + (get / cfg.amount).toFixed(4) + '.';
+    var tile = $('tileLeft'), goal = $('goal'), get = getNow(), v = dealAed() - get, g = gbpOf(v), dt = dealTime(), dm = dealMidAed(), rNow = get / cfg.amount;
+    if (cfg.propertyAed > 0) {
+      var then = round1000(propCostGbp()), today = round1000(propCostAed() / rNow);
+      g = today - then;
+      $('leftLabel').textContent = 'Buying the same property today would cost you';
+      $('leftBig').textContent = gbpExact(Math.abs(g)) + (g >= 0 ? ' more' : ' less');
+      $('leftAed').textContent = gbpExact(then) + ' then, ' + gbpExact(today) + ' today';
+      $('leftSub').textContent = 'The full cost of ' + aed(propCostAed()) + ', with buying costs, ' + (cfg.costGbp > 0 ? 'against the pounds you entered' : 'at your rate of ' + cfg.dealRate.toFixed(4)) + ' and at ' + rNow.toFixed(4) + ' today, after the ' + pct() + ' charge.';
+    } else {
+      $('leftLabel').textContent = 'Your deal' + (dt ? ', ' + dxbDay(dt) + ',' : '') + ' against converting today';
+      $('leftBig').textContent = gbp(g, true);
+      $('leftAed').textContent = '(' + aedSigned(v) + ')';
+      $('leftSub').textContent = gbpExact(cfg.amount) + ' brought ' + aed(dealAed()) + ' at ' + cfg.dealRate.toFixed(4) + '. Today it would bring ' + aed(get) + ', at ' + rNow.toFixed(4) + '.';
+    }
     var r = dealRange(), html = '';
     if (r.lo && r.hi && r.hi.v > r.lo.v) {
       var lo = toAed(r.lo.v), hi = toAed(r.hi.v), at = function (x) { return Math.max(0, Math.min(100, (x - lo) / (hi - lo) * 100)).toFixed(1) + '%'; };
@@ -1566,30 +1580,24 @@ details.older summary { cursor: pointer; color: var(--accent); font-size: 14px; 
         (r.after ? ' Since your deal the rate has ranged from <b>' + toAed(r.after.lo.v).toFixed(4) + '</b> to <b>' + toAed(r.after.hi.v).toFixed(4) + '</b>.' : '') + '</p>';
     }
     if (goal.innerHTML !== html) goal.innerHTML = html;
-    tone(tile, roundGbp(g) === 0 ? 0 : v);
+    tone(tile, roundGbp(g) === 0 ? 0 : g);
   }
-  /* What the dirhams held are worth in pounds now, at the live mid, and at the deal's market rate */
+  /* The converted sum, turned back into pounds today at the bank's offer plus its charge */
   function renderHeld() {
-    /* 28 October: with a property entered, the tile shows what it would be worth in pounds if it sold at that
-       price, against the same price at the deal's market rate, so the difference is the currency alone */
-    if (cfg.propertyAed > 0) {
-      var m = toAed(state.mid), dm = dealMidAed(), pNow = cfg.propertyAed / m, pThen = cfg.propertyAed / dm, pCh = pNow - pThen, dt = dealTime();
-      $('yourLabel').textContent = 'Your property in pounds';
-      $('your').className = 'big';
-      $('your').innerHTML = '<span>' + gbpExact(round100(pNow)) + '</span><span class="eq">(' + aed(cfg.propertyAed) + ')</span>';
-      $('yourSub').innerHTML = 'Sold at ' + aed(cfg.propertyAed) + ' and valued at the live mid of ' + m.toFixed(4) + '. ' + (dt ? 'On ' + dxbDay(dt) + ', at' : 'At') + ' your deal\'s market rate of ' + dm.toFixed(4) + ', it was ' + gbpExact(round100(pThen)) + ', so <b>' + gbp(round100(pNow) - round100(pThen), true) + '</b> since.' +
-        (cfg.cashAed > 0 ? ' With your ' + aed(cfg.cashAed) + ' of cash, your dirhams are worth ' + gbpExact(round100(heldAed() / m)) + '.' : '') +
-        ' <a href="#prop">Up or down on the deal, after costs</a>';
-      tone($('tileRate'), roundGbp(pCh) === 0 ? 0 : pCh);
-      return;
-    }
-    var h = heldAed(), now = h / toAed(state.mid), then = h / dealMidAed(), ch = now - then, own = cfg.propertyAed + cfg.cashAed > 0;
-    $('yourLabel').textContent = own ? 'Your dirhams in pounds' : 'The dirhams from your deal, in pounds';
+    var back = round1000(dealAed() / backRate()), ch = back - cfg.amount;
+    $('yourLabel').textContent = 'If you turned your ' + amountShort() + ' back into pounds';
     $('your').className = 'big';
-    $('your').innerHTML = '<span>' + gbpExact(round100(now)) + '</span><span class="eq">(' + aed(h) + ')</span>';
-    $('yourSub').innerHTML = (own ? (cfg.propertyAed > 0 ? 'Property ' + aed(cfg.propertyAed) : '') + (cfg.propertyAed > 0 && cfg.cashAed > 0 ? ' and cash ' : cfg.cashAed > 0 ? 'Cash ' : '') + (cfg.cashAed > 0 ? aed(cfg.cashAed) : '') + ', at' : 'At') +
-      ' the live mid. At your deal\'s market rate they were worth ' + gbpExact(round100(then)) + ', so <b>' + gbp(round100(now) - round100(then), true) + '</b> since.';
-    tone($('tileRate'), roundGbp(ch) === 0 ? 0 : ch);
+    $('your').innerHTML = '<span>' + gbpExact(back) + '</span><span class="eq">' + (ch >= 0 ? 'up ' : 'down ') + gbpExact(Math.abs(ch)) + '</span>';
+    $('yourSub').innerHTML = 'The ' + aed(dealAed()) + ' it bought, at <b>' + backRate().toFixed(4) + '</b> today after the ' + pct() + ' charge.';
+    tone($('tileRate'), ch);
+  }
+  /* The property at the price paid, in pounds at the live mid and at the mid when the deal was done: the currency alone */
+  function renderWorth() {
+    var own = cfg.propertyAed > 0, h = own ? cfg.propertyAed : heldAed(), now = round1000(h / toAed(state.mid)), then = round1000(h / dealMidAed()), ch = now - then;
+    $('sinceLabel').textContent = own ? 'Your property in pounds, at the price you paid' : 'Your dirhams in pounds';
+    $('since').innerHTML = '<span>' + gbpExact(now) + '</span><span class="eq">' + (ch >= 0 ? 'up ' : 'down ') + gbpExact(Math.abs(ch)) + ' on currency</span>';
+    $('sinceSub').innerHTML = aed(h) + ', worth ' + gbpExact(then) + ' at the market rate when you converted.' + (own ? ' <a href="#prop">After the costs of selling</a>' : '');
+    tone($('tileSince'), ch);
   }
   /* ---------- the property deal, in pounds ---------- */
   /* 28 October: what a sale at an assumed price would leave in pounds, against what the property cost in
@@ -1726,6 +1734,10 @@ details.older summary { cursor: pointer; color: var(--accent); font-size: 14px; 
     } else {
       $('midSub').innerHTML = 'GBP/USD <b>' + state.mid.toFixed(5) + '</b>' + (state.bid ? ', bid ' + state.bid.toFixed(5) + ', offer ' + state.ask.toFixed(5) : '') + ', times ' + cfg.peg + ' dirhams to the dollar';
     }
+    if (dealMode()) {
+      var mv = a / dealMidAed() - 1;
+      $('midSub').innerHTML = 'You converted at <b>' + cfg.dealRate.toFixed(4) + '</b>' + (dealTime() ? ' on ' + dxbDay(dealTime()) : '') + '. The pound has ' + (mv < 0 ? 'fallen' : 'risen') + ' <b>' + Math.abs(mv * 100).toFixed(1) + '%</b> against the dirham since.<br>' + $('midSub').innerHTML;
+    }
     if (dealMode()) renderHeld();
     else {
     tone($('tileRate'), 0);
@@ -1757,12 +1769,8 @@ details.older summary { cursor: pointer; color: var(--accent); font-size: 14px; 
     } else { $('today').textContent = 'Waiting'; $('todaySub').textContent = 'Needs the hourly history from Kraken.'; }
 
     var ref = state.refs.get('start');
-    if (ref && dealMode()) {
-      var dv = dealVs(ref.usd), rg = dealRange(), dm = dealMidAed();
-      $('since').innerHTML = twoLine(dv, true);
-      $('sinceSub').innerHTML = toAed(ref.usd).toFixed(4) + ' on ' + shortDay(startDate()) + ' brought ' + aed(brings(ref.usd)) + '.' +
-        (rg.n ? ' Of the ' + rg.n + ' trading days from ' + shortDay(startDate()) + ' to ' + dxbDay(rg.lastDay).replace(/^\w+ /, '') + ', ' + rg.above + ' closed above your deal\'s market rate of ' + dm.toFixed(4) + '.' : '');
-      tone($('tileSince'), Math.round(dv) === 0 ? 0 : dv);
+    if (dealMode()) {
+      renderWorth();
     } else if (ref) {
       var d = diffVs(state.mid, ref.usd), need = ref.usd / state.mid - 1;
       $('since').innerHTML = twoLine(d, true);
@@ -2353,11 +2361,33 @@ details.older summary { cursor: pointer; color: var(--accent); font-size: 14px; 
     cfg.example = false;
     save(KEYS.cfg, cfg); fill(); settingsChanged();
   }
+  /* One pasted line sets up a finished deal, and clears the figures that only mattered before it */
+  var PASTE = { amount: 'amount', rate: 'dealRate', when: 'dealAt', from: 'startDate', property: 'propertyAed', costs: 'buyCostsAed' };
+  function onPaste() {
+    var got = {}, bad = false, raw = $('setPaste').value.trim();
+    if (!raw) return;
+    raw.split(';').forEach(function (part) {
+      part = part.trim(); if (!part) return;
+      var m = /^([a-z]+)\s+(\S+)$/i.exec(part), k = m && PASTE[m[1].toLowerCase()], v = m && m[2].replace(/,/g, '');
+      if (!k) { bad = true; return; }
+      if (k === 'dealAt') { if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(v)) got[k] = v; else bad = true; }
+      else if (k === 'startDate') { if (parseYmd(v)) got[k] = v; else bad = true; }
+      else if (/^\d+(\.\d+)?$/.test(v) && +v > 0) got[k] = +v;
+      else bad = true;
+    });
+    if (bad || !got.dealRate) { $('pasteHint').textContent = 'That line could not be read, so nothing has changed. Copy the whole line and try again.'; return; }
+    if (got.startDate && got.startDate !== cfg.startDate) { got.startRate = null; got.startIsEcb = false; }
+    Object.assign(cfg, { need: 0, target: 0, orderRate: null, cashAed: 0, costGbp: 0, saleAed: 0, example: false }, got);
+    if (!parseYmd(cfg.startDate)) cfg.startDate = startDate();
+    save(KEYS.cfg, cfg); $('setPaste').value = ''; $('pasteHint').textContent = 'Done. Your figures are in.';
+    $('orderIn').value = ''; state.orderDraft = null;
+    fill(); fetchEcb(startDate()); settingsChanged(); window.scrollTo(0, 0);
+  }
   /* The dealing sheet starts folded once a deal is in, and open before one */
   var foldedFor = null;
   /* After a deal, the order and target lines show only while the dealing sheet is open */
   function orderLines() { return cfg.orderShow && (!dealMode() || $('order').open); }
-  function foldDealing() { if (foldedFor !== dealMode()) { foldedFor = dealMode(); $('order').open = !foldedFor; } }
+  function foldDealing() { if (foldedFor !== dealMode()) { foldedFor = dealMode(); $('order').open = !foldedFor; $('order').hidden = foldedFor; $('jumpOrder').hidden = foldedFor; } }
   function settingsChanged() {
     foldDealing(); buildRefs(); renderProp(); renderCompareOptions(); renderLabels(); redraw(true); renderDays(); renderMarks();
     state.dirty = true; frame(); renderGauges();
@@ -2418,6 +2448,8 @@ details.older summary { cursor: pointer; color: var(--accent); font-size: 14px; 
     $('quoteIn').addEventListener('input', function () { if (state.mid) renderQuote(); });
     fill();
     FIELDS.forEach(function (f) { $(f.id).addEventListener('change', function () { onField(f); }); });
+    $('setPaste').addEventListener('input', function (e) { if (e.inputType === 'insertFromPaste') onPaste(); });
+    $('setPaste').addEventListener('change', onPaste);
     $('resetSettings').addEventListener('click', function () {
       Object.keys(cfg).forEach(function (k) { delete cfg[k]; });
       Object.assign(cfg, DEFAULTS); save(KEYS.cfg, cfg); fill(); fetchEcb(startDate());
