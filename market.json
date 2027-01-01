@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:39:23Z",
+ "updated": "2027-01-01T16:39:14Z",
  "headline": "Sterling is near 1.268 dollars on New Year's Day, almost unchanged overnight, with London and New York closed for the holiday. The pound lost about 6% against the dollar in 2026 and remains close to its lowest since March 2025, as expected US rate rises, high US bond yields and the risk of new US strikes on Iran support the dollar.",
  "drivers": [
   {
@@ -38,15 +38,27 @@
  "watch": "The next major US figures are the ISM survey of manufacturers, with about 55.1 expected after 55.4 the month before, and US job openings, both on Tuesday 5 January at 19:00 Dubai. The US jobs report follows on Friday 8 January at 17:30 Dubai, with 80,000 new jobs expected after a loss of 6,000 in November. Weaker figures than expected would help someone selling pounds for dirhams, because they make further Fed rises less likely and tend to weaken the dollar.",
  "sources": [
   {
-   "title": "Iran war live: 4 tankers reported hit around Hormuz; Tehran to host talks",
-   "site": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
-   "date": "1 Jan"
-  },
-  {
    "title": "Live: Trump says Iran strikes not imminent",
    "site": "Iran International",
    "url": "https://www.iranintl.com/en/liveblog/202612267802",
+   "date": "1 Jan"
+  },
+  {
+   "title": "Dollar strength meets thin holiday trading",
+   "site": "E8 Markets",
+   "url": "https://blog.e8markets.com/article/dollar-strength-meets-thin-holiday-trading-what-fx-traders-should-know",
+   "date": "1 Jan"
+  },
+  {
+   "title": "GBP/USD and EUR/USD minute prices",
+   "site": "Kraken",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
+   "date": "1 Jan"
+  },
+  {
+   "title": "Iran war live: 4 tankers reported hit around Hormuz; Tehran to host talks",
+   "site": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
    "date": "1 Jan"
   },
   {
@@ -96,18 +108,6 @@
    "site": "CNBC",
    "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
    "date": "31 Dec"
-  },
-  {
-   "title": "US ISM Manufacturing PMI",
-   "site": "Trading Economics",
-   "url": "https://tradingeconomics.com/united-states/business-confidence",
-   "date": "1 Jan"
-  },
-  {
-   "title": "GBP/USD and EUR/USD minute prices",
-   "site": "Kraken",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=GBPUSD&interval=1",
-   "date": "1 Jan"
   }
  ],
  "calendar": [
@@ -134,8 +134,14 @@
    "why": "Minutes showing less appetite for rate rises weaken the dollar and lift GBP/USD."
   }
  ],
- "calendarUpdated": "2027-01-01T12:39:23Z",
+ "calendarUpdated": "2027-01-01T16:39:14Z",
  "feed": [
+  {
+   "title": "Sterling is slightly lower in thin holiday trading",
+   "text": "GBP/USD was about 1.2676 at 16:39 Dubai and about 1.2672 at 20:38, so there are very slightly fewer dirhams per pound. Most of the fall came in one minute at 17:11, from about 1.2676 to 1.2671, and no report we found explains it; the euro did not move against the dollar at that moment, so it does not look like news about the dollar. Apart from momentary jumps to 1.2665 and 1.2682 on Kraken, the rate has since stayed close to 1.2670, with London and New York closed and no new US strikes on Iran in the reports we read.",
+   "t": "2027-01-01T16:39:14Z",
+   "rate": 1.26714
+  },
   {
    "title": "Sterling is still steady as Iran reports more tankers hit",
    "text": "GBP/USD was about 1.2679 at 12:39 Dubai and about 1.2677 at 16:38, so dirhams per pound are almost unchanged, and it stayed between about 1.2670 and 1.2688 in between. Iranian naval forces say four oil tankers have exploded after hitting mines around the Strait of Hormuz, according to Al Jazeera, while Iran's foreign ministry expects five regional foreign ministers in Tehran this week for talks. Danger to shipping tends to lift oil and the dollar and talks tend to ease both, but neither has moved the rate clearly in thin trading, with London and New York closed for New Year's Day.",
@@ -276,12 +282,6 @@
    "text": "GBP/USD fell from about 1.2714 at 17:00 Dubai to about 1.2699 at 17:08, then recovered to about 1.2721 by 17:39, so there are slightly more dirhams per pound than at the last update. EUR/USD made the same dip and recovery, from about 1.0604 to about 1.0593 and back to about 1.0605, which points to the dollar and not the pound. No report read names a cause, and the next scheduled test for the dollar is the Fed minutes at 23:00 Dubai.",
    "t": "2026-12-30T13:40:05Z",
    "rate": 1.27194
-  },
-  {
-   "title": "Sterling has touched its lowest since March 2025 and steadied",
-   "text": "GBP/USD fell from about 1.2721 at 12:50 Dubai to about 1.2702 at 14:07, then recovered to about 1.2714 by 16:38, so dirhams per pound are almost unchanged from the last update. Reuters says the pound is at its lowest since March 2025 because the dollar is firmer ahead of the Fed minutes at 23:00 Dubai, and expected US rate rises draw money into the dollar. EUR/USD slipped only slightly over the same four hours, from about 1.0611 to about 1.0604, and no report read names a separate cause for the pound's dip.",
-   "t": "2026-12-30T12:39:05Z",
-   "rate": 1.27151
   }
  ]
 }
